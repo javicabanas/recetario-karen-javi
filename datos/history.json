@@ -385,5 +385,25 @@
     "recipe": "ensalada-de-escarola-con-granada",
     "slot": "Comida",
     "text": "Ensalada de escarola con granada"
+  },
+  "2026-11-28-cena-crema-de-esparragos-blancos-y-avellanas": {
+    "createdAt": "2026-11-28T20:07:10.265Z",
+    "date": "2026-11-28",
+    "recipe": "crema-de-esparragos-blancos-y-avellanas",
+    "slot": "Cena",
+    "text": "Crema de espárragos blancos y avellanas"
+  },
+  "2026-11-28-cena-tortilla-francesa-2-huevos-por-persona": {
+    "createdAt": "2026-11-28T20:07:11.494Z",
+    "date": "2026-11-28",
+    "slot": "Cena",
+    "text": "Tortilla francesa (2 huevos por persona)"
+  },
+  "2026-11-28-comida-arroz-caldoso-de-rape-y-alcachofas": {
+    "createdAt": "2026-11-28T15:01:59.108Z",
+    "date": "2026-11-28",
+    "recipe": "arroz-caldoso-de-rape-y-alcachofas",
+    "slot": "Comida",
+    "text": "Arroz caldoso de rape y alcachofas, con el fumet del congelador y el de la pescadería"
   }
 }

@@ -997,7 +997,7 @@
     "days": [
       {
         "date": "2026-11-28",
-        "errand": "Compra de la semana en El Corte Inglés: toda la lista «Compra Súper». Rape y fumet, en la pescadería.",
+        "errand": "Compra de la semana en El Corte Inglés: toda la lista «Compra Súper». Rape, fumet y bacalao desalado, en la pescadería.",
         "meals": [
           {
             "items": [
@@ -1022,7 +1022,7 @@
             "slot": "Cena"
           }
         ],
-        "night": "Fabes en remojo en agua fría; lacón y panceta, en otro cuenco con agua templada."
+        "night": "La ración de arroz que sobró, al congelador; la de crema de espárragos, a la nevera. Son la comida de Karen del martes."
       },
       {
         "date": "2026-11-29",
@@ -1030,8 +1030,8 @@
           {
             "items": [
               {
-                "recipe": "fabada-asturiana",
-                "text": "Fabada asturiana"
+                "recipe": "potaje-de-garbanzos-espinacas-y-bacalao",
+                "text": "Potaje de garbanzos con acelgas, espinacas y bacalao, para 2"
               },
               {
                 "recipe": "ensalada-de-escarola-con-granada",
@@ -1064,7 +1064,7 @@
             "items": [
               {
                 "recipe": "solomillo-de-cerdo-con-salsa-de-granada",
-                "text": "Solomillo de cerdo con salsa de granada y patata cocida"
+                "text": "Solomillo de cerdo con salsa de granada, con judías verdes y patata cocidas (250 g de judías y 300 g de patata: la patata en trozos 20 minutos a nivel 5 en agua con sal, y las judías los últimos 10)"
               }
             ],
             "slot": "Comida"
@@ -1084,7 +1084,8 @@
             ],
             "slot": "Cena"
           }
-        ]
+        ],
+        "night": "Arroz caldoso del congelador a la nevera, para la comida de Karen de mañana."
       },
       {
         "date": "2026-12-01",
@@ -1093,8 +1094,13 @@
             "items": [
               {
                 "leftover": true,
-                "recipe": "fabada-asturiana",
-                "text": "Solo Karen: fabada del domingo, táper individual con el compango troceado; 3 minutos de microondas, tapado"
+                "recipe": "crema-de-esparragos-blancos-y-avellanas",
+                "text": "Solo Karen: crema de espárragos del sábado; 2 minutos de microondas, tapada"
+              },
+              {
+                "leftover": true,
+                "recipe": "arroz-caldoso-de-rape-y-alcachofas",
+                "text": "Solo Karen: arroz caldoso de rape del sábado, descongelado; con 2-3 cucharadas de agua, 3 minutos de microondas tapado, remover y 1 minuto más, hasta que humee en el centro"
               }
             ],
             "slot": "Comida"
@@ -1102,8 +1108,8 @@
           {
             "items": [
               {
-                "protein": 15,
-                "text": "Tortilla de calabacín (4 huevos, los 2 calabacines de la nevera) con ensalada de lechuga y tomate"
+                "protein": 17,
+                "text": "Tortilla de calabacín (4 huevos, los 2 calabacines de la nevera) con judías verdes salteadas con ajo (250 g: cocidas 8 minutos a nivel 7 y salteadas 2 minutos a nivel 7 con 2 ajos laminados)"
               }
             ],
             "slot": "Cena"
@@ -1200,7 +1206,7 @@
         "title": "Martes y viernes"
       },
       {
-        "text": "Del congelador: fumet, crema de zanahorias, pechuga y carne picada. De la nevera: los 2 calabacines. De la despensa: arroz bomba, ventresca, bonito, pan rallado y harina.",
+        "text": "Del congelador: fumet, crema de zanahorias, pechuga y carne picada. De la nevera: los 2 calabacines. De la despensa: arroz bomba, ventresca, bonito, pan rallado, harina y los 500 g de judías verdes (mitad el lunes, mitad el martes).",
         "title": "Aprovechado"
       },
       {
@@ -1208,12 +1214,16 @@
         "title": "Entre semana"
       },
       {
-        "text": "Comidas de 38-55 g por persona y cenas de 15-30 g.",
+        "text": "Comidas de 38-48 g por persona y cenas de 15-30 g.",
         "title": "Proteína"
       },
       {
-        "text": "El domingo entra 1 ración de fabada sin compango: apúntala en «Despensa».",
-        "title": "Congelador"
+        "text": "El potaje de garbanzos sustituye a la fabada del domingo. Lleva acelgas además de espinacas.",
+        "title": "Cambio del viernes 27"
+      },
+      {
+        "text": "Sobró una ración de arroz caldoso y otra de crema de espárragos: son la comida de Karen del martes. El arroz se congela el sábado por la noche, porque arroz y pescado no deben pasar de 2 días en la nevera. El potaje del domingo baja a 2 raciones y sobra un tarro de garbanzos para la despensa.",
+        "title": "Cambio del sábado 28"
       }
     ],
     "origin": "Proyecto Cocina y recetas · menú del 28 de noviembre al 4 de diciembre de 2026",
@@ -1224,8 +1234,8 @@
             "text": "Toda la lista «Compra Súper», en El Corte Inglés."
           },
           {
-            "how": "Pide que retiren piel y telilla. Con los 400 ml de fumet del congelador (sácalo al llegar) completas el litro del arroz.",
-            "text": "En la pescadería: cola de rape de 500 g en tacos, con la espina, y 600 ml de fumet."
+            "how": "Pide que retiren piel y telilla del rape. Con los 400 ml de fumet del congelador (sácalo al llegar) completas el litro del arroz. El bacalao, ya desalado y refrigerado, mejor lomo que migas.",
+            "text": "En la pescadería: cola de rape de 500 g en tacos, con la espina, 600 ml de fumet y 375 g de bacalao desalado en tacos."
           }
         ],
         "title": "Compra",
@@ -1241,11 +1251,6 @@
           {
             "how": "Mientras hierve la crema: 10 minutos en agua hirviendo a nivel 7 y a agua fría. Con cáscara, a la nevera.",
             "text": "2 huevos duros para el lunes."
-          },
-          {
-            "how": "Paso «Víspera» de la receta: fabes en agua fría (3 veces su volumen) y, aparte, lacón y panceta en agua templada. 12 horas.",
-            "recipe": "fabada-asturiana",
-            "text": "Fabes, lacón y panceta en remojo."
           }
         ],
         "title": "Adelanto, 45 minutos",
@@ -1254,21 +1259,17 @@
       {
         "steps": [
           {
-            "how": "Receta entera desde «Cocción»: 2 h 30 min a temblor (nivel 3) y 45 minutos de reposo.",
-            "recipe": "fabada-asturiana",
-            "text": "Fabada para 4, para comer a las 14:00."
+            "how": "Receta tal cual (1 tarro de garbanzos, 2 huevos, 600 ml de agua), con dos cambios. El bacalao, todo el que compraste. La verdura: 150 g de acelgas y 150 g de espinacas; pencas de la acelga en tiras de 1 cm, 4 minutos a nivel 6 en el aceite del majado antes que las hojas, y luego hojas de acelga y espinacas en tandas, como en el paso 4. La verdura que sobre, salteada con ajo otro día.",
+            "recipe": "potaje-de-garbanzos-espinacas-y-bacalao",
+            "text": "Potaje de garbanzos con acelgas, espinacas y bacalao para 2."
           },
           {
             "how": "Agua muy fría 10 minutos, centrifugadora y a un táper con papel debajo y encima. Aguanta hasta el jueves.",
             "text": "Escarola lavada y seca, en táper con papel de cocina."
-          },
-          {
-            "how": "Táper de Karen para el martes: 1 ración con su compango cortado en trozos de bocado, a la nevera. La otra ración, sin compango, al congelador con nombre y fecha.",
-            "text": "Guardar lo que sobra, antes de 2 horas."
           }
         ],
-        "title": "Fabada, 30 minutos de trabajo",
-        "when": "Domingo 29 · 10:00"
+        "title": "Potaje, 35 minutos",
+        "when": "Domingo 29 · 13:15"
       }
     ],
     "servings": 2,
@@ -1285,8 +1286,8 @@
       }
     ],
     "start": "2026-11-28",
-    "summary": "Arroz caldoso el sábado, fabada el domingo y carne y pollo entre semana. Martes y viernes Javier come en el trabajo: Karen tiene su táper hecho, solo calentar. Gasta el fumet, la pechuga, la carne picada y la crema de zanahorias del congelador.",
+    "summary": "Arroz caldoso el sábado, potaje de garbanzos con acelgas, espinacas y bacalao el domingo, y carne y pollo entre semana. Martes y viernes Javier come en el trabajo: Karen tiene su táper hecho, solo calentar. Gasta el fumet, la pechuga, la carne picada y la crema de zanahorias del congelador.",
     "title": "Semana del 28 de noviembre al 4 de diciembre",
-    "updatedAt": "2026-11-27T23:40:00+01:00"
+    "updatedAt": "2026-11-28T21:45:00+01:00"
   }
 }

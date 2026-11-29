@@ -97,13 +97,6 @@
     "servings": 1,
     "text": "Alioli (tarro)"
   },
-  "2026-11-21-arroz-bomba": {
-    "createdAt": "2026-11-21T12:45:00+01:00",
-    "date": "2026-11-21",
-    "place": "despensa",
-    "servings": 1,
-    "text": "Arroz bomba (500 g)"
-  },
   "2026-11-21-bonito-en-aceite-de-oliva": {
     "createdAt": "2026-11-21T12:45:00+01:00",
     "date": "2026-11-21",
@@ -237,6 +230,29 @@
     "place": "despensa",
     "servings": 1,
     "text": "Vino tinto (para cocinar)"
+  },
+  "2026-11-28-arroz-caldoso-de-rape-y-alcachofas": {
+    "createdAt": "2026-11-28T21:45:00+01:00",
+    "date": "2026-11-28",
+    "place": "congelador",
+    "recipe": "arroz-caldoso-de-rape-y-alcachofas",
+    "servings": 1,
+    "text": "Arroz caldoso de rape y alcachofas (para Karen, martes)"
+  },
+  "2026-11-28-crema-de-esparragos-blancos-y-avellanas": {
+    "createdAt": "2026-11-28T21:45:00+01:00",
+    "date": "2026-11-28",
+    "place": "nevera",
+    "recipe": "crema-de-esparragos-blancos-y-avellanas",
+    "servings": 1,
+    "text": "Crema de espárragos blancos y avellanas (para Karen, martes)"
+  },
+  "2026-11-28-judias-verdes": {
+    "createdAt": "2026-11-28T09:55:00+01:00",
+    "date": "2026-11-28",
+    "place": "despensa",
+    "servings": 1,
+    "text": "Judías verdes (500 g)"
   },
   "mwnvhonx-apse1v": {
     "createdAt": "2026-11-19T18:17:40.125Z",
