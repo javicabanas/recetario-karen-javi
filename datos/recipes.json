@@ -4228,6 +4228,223 @@
     "title": "Fritos de pixín",
     "updatedAt": "2026-11-13T13:20:00+01:00"
   },
+  "hojaldras-de-guayaba": {
+    "equipment": [
+      "Horno",
+      "Bandeja de horno",
+      "Bol grande",
+      "Batidora de mano o vaso",
+      "Rejilla"
+    ],
+    "ingredients": [
+      {
+        "group": "Masa",
+        "items": [
+          {
+            "name": "Harina de fuerza",
+            "qty": 250,
+            "unit": "g"
+          },
+          {
+            "name": "Azúcar",
+            "qty": 75,
+            "unit": "g"
+          },
+          {
+            "name": "Sal",
+            "qty": 4,
+            "unit": "g"
+          },
+          {
+            "name": "Levadura fresca de panadería",
+            "note": "o 3 g de levadura seca de panadería",
+            "qty": 6,
+            "unit": "g"
+          },
+          {
+            "name": "Canela molida",
+            "note": "1 cdta rasa",
+            "qty": 2,
+            "unit": "g"
+          },
+          {
+            "name": "Pulpa de guayaba",
+            "note": "sin piel ni semillas; unas 2 guayabas medianas",
+            "qty": 75,
+            "unit": "g"
+          },
+          {
+            "name": "Agua",
+            "qty": 15,
+            "unit": "ml"
+          },
+          {
+            "name": "Huevo L",
+            "note": "a temperatura ambiente",
+            "qty": 1,
+            "unit": "ud"
+          },
+          {
+            "name": "Yema de huevo",
+            "qty": 1,
+            "unit": "ud"
+          },
+          {
+            "name": "Manteca de cerdo",
+            "note": "a temperatura ambiente",
+            "qty": 25,
+            "unit": "g"
+          },
+          {
+            "name": "Mantequilla sin sal",
+            "note": "en pomada",
+            "qty": 25,
+            "unit": "g"
+          },
+          {
+            "name": "Pasas",
+            "note": "opcional; o arándanos secos",
+            "qty": 12,
+            "unit": "g"
+          }
+        ]
+      },
+      {
+        "group": "Acabado",
+        "items": [
+          {
+            "name": "Huevo",
+            "note": "batido, para pincelar",
+            "qty": 1,
+            "unit": "ud"
+          },
+          {
+            "name": "Azúcar",
+            "note": "para espolvorear",
+            "qty": 20,
+            "unit": "g"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "text": "El vídeo (Los Laureles Panadería, Puebla) da la fórmula para 1 kg de harina y 17 piezas; aquí está a 250 g, para 4. Correcciones, todas por kilo de harina: sal de 5 g a 15 g (el vídeo lleva 0,5 %, un pan soso; la descripción dice «1 cda», que sí son unos 15 g, así que los gramos están mal); levadura fresca de 45 g a 25 g (con 4,5 % el pan sabe a levadura y además la fruta ya acelera la fermentación); canela de 15 g a 8 g para que no tape la guayaba; margarina cambiada por mantequilla; amasado de 5 minutos a máquina pasado a 12-15 a mano con prueba de membrana y harina de fuerza, que el vídeo no especifica. La segunda fermentación corta y la vigilancia del azúcar son nuestras: el vídeo dice que con la fruta hay que esperar menos, pero no por qué.",
+        "title": "Cambios respecto al vídeo"
+      },
+      {
+        "text": "Levadura seca de panadería: 3 g, mezclada con la harina. Sin guayaba fresca ni congelada: 60 g de ate o pasta de guayaba aflojada con 25 ml de agua caliente y triturada; baja el azúcar de la masa a 60 g, porque el ate ya es dulce. Sin manteca de cerdo: 50 g de mantequilla en total, pero la miga queda menos tierna.",
+        "title": "Sustituciones"
+      },
+      {
+        "text": "La primera fermentación puede hacerse en la nevera, de 8 a 10 horas, con el bol tapado; con la fruta no conviene alargarla más. Al día siguiente, forma en frío y cuenta 1 h de segunda fermentación.",
+        "title": "Adelantar"
+      },
+      {
+        "text": "2 días en una bolsa cerrada, a temperatura ambiente; se recuperan con 5 minutos de horno a 150 °C. Se congelan 1 mes ya horneadas; descongela a temperatura ambiente y pásalas 5 minutos por el horno.",
+        "title": "Conservación"
+      },
+      {
+        "text": "Con chocolate caliente o café. Saben más a guayaba al día siguiente.",
+        "title": "Cómo se toman"
+      },
+      {
+        "text": "Receta que nos pasó Ximena, del vídeo «Hojaldras (Pan de muerto) de guayaba» de Los Laureles Panadería (YouTube, 26 de octubre de 2019). Variante de guayaba de las hojaldras tlaxcaltecas del recetario.",
+        "title": "Origen"
+      }
+    ],
+    "origin": "Proyecto Cocina y recetas · chat del 1 de diciembre de 2026, a petición de Ximena. Adaptada del vídeo «Hojaldras (Pan de muerto) de guayaba» de Los Laureles Panadería (YouTube), con las proporciones corregidas.",
+    "phases": [
+      {
+        "name": "Masa",
+        "steps": [
+          {
+            "text": "Pela las guayabas, pártelas y saca con una cucharilla el centro con las semillas; quédate solo con la pulpa (75 g). Tritúrala con el agua hasta un puré fino sin grumos. Si usas pulpa congelada, descongélala y tritúrala igual."
+          },
+          {
+            "text": "En un bol grande mezcla la harina, el azúcar, la sal, la canela y la levadura desmenuzada. Añade el puré de guayaba, el huevo y la yema. Mezcla y amasa 5 minutos sobre la encimera, sin harina: es pegajosa, ayúdate de la rasqueta.",
+            "timer": 300
+          },
+          {
+            "text": "Añade la manteca y la mantequilla en tres veces, integrando cada parte antes de la siguiente. Amasa 12-15 minutos: estira la masa alejándola de ti, pliégala sobre sí misma y gírala un cuarto; no añadas harina. Queda más blanda que la tlaxcalteca por la fruta; está cuando se despega de la mesa y un trozo se estira hasta casi transparentar sin romperse (prueba de la membrana). Al final, incorpora las pasas con dos o tres pliegues.",
+            "timer": 780
+          },
+          {
+            "text": "Haz una bola, ponla en un bol untado con aceite y tapa. Fermenta 1 h 15 min - 1 h 30 min a 26-28 °C (dentro del horno apagado con la luz encendida), hasta que doble: el azúcar y el ácido de la guayaba la hacen subir más rápido que una masa normal.",
+            "timer": 4800
+          }
+        ]
+      },
+      {
+        "name": "Formado",
+        "steps": [
+          {
+            "text": "Vuelca la masa y aplástala para sacar el gas. Separa 100 g para los huesos. Divide el resto en 4 partes de unos 115 g y boléalas: con la mano en forma de cuenco, gira cada porción sobre la mesa sin harina hasta que la superficie quede tensa. Ponlas en la bandeja con papel de horno, separadas 8 cm, y aplástalas un poco dejándolas más gorditas en el centro."
+          },
+          {
+            "text": "Huesos: de los 100 g saca 4 bolitas de 6 g y 12 tiras de unos 6 g. Rueda cada tira sobre la mesa con tres dedos separados, apretando, para que queden marcados los nudillos. Pincela cada hojaldra con huevo batido, coloca 3 tiras desde el centro hacia el borde, como radios, y pega la bolita en el centro."
+          },
+          {
+            "text": "Tapa con un paño y fermenta 35-45 minutos, solo hasta que casi doblen: al hundir un dedo enharinado, la marca vuelve despacio. No esperes a que doblen del todo: con la fruta la masa se pasa y se desinfla en el horno. Los últimos 15 minutos, precalienta el horno a 180 °C, calor arriba y abajo.",
+            "timer": 2400
+          }
+        ]
+      },
+      {
+        "name": "Horneado",
+        "steps": [
+          {
+            "text": "Pincela otra vez con huevo batido y espolvorea el azúcar por encima. Hornea a 180 °C a media altura 15-18 minutos, hasta un dorado uniforme. El azúcar se tuesta rápido: mira a partir del minuto 12 y, si se oscurecen, tápalas con papel de aluminio.",
+            "timer": 1020
+          },
+          {
+            "text": "Deja enfriar 15 minutos sobre una rejilla antes de comerlas: la miga con fruta queda húmeda y se asienta al enfriar.",
+            "timer": 900
+          }
+        ]
+      }
+    ],
+    "protein": 10,
+    "scaleWarning": "La masa se escala sin problema, pero el tiempo de fermentación no cambia. En una bandeja caben 6 hojaldras; para más, hornea en dos tandas y guarda la segunda bandeja en la nevera mientras tanto.",
+    "servings": 4,
+    "servingsNote": "una hojaldra individual de unos 120 g por persona",
+    "shopping": [
+      {
+        "detail": "Fresca, en otoño, en fruterías latinas o grandes mercados: que ceda un poco al apretar y huela fuerte; si está verde, dos días en la encimera. Fuera de temporada, pulpa de guayaba congelada (tiendas latinas): es la mejor alternativa y no cambia la receta. Último recurso: ate o pasta de guayaba (ver Sustituciones).",
+        "item": "Guayaba"
+      },
+      {
+        "detail": "De fuerza (12-13 % de proteína en la tabla nutricional). La masa lleva mucha grasa, huevo y fruta ácida: con harina floja no sube.",
+        "item": "Harina"
+      },
+      {
+        "detail": "Blanca y sin aroma, en la sección de grasas del supermercado (Mercadona la tiene en tarrina). No usar manteca «colorá» ni margarina.",
+        "item": "Manteca de cerdo"
+      },
+      {
+        "detail": "Fresca de panadería, en dados de 25 g, en la nevera del supermercado. No vale la levadura química (tipo Royal).",
+        "item": "Levadura"
+      },
+      {
+        "detail": "Molida; si la tienes en rama, muele una rama pequeña en el molinillo. Mejor Ceilán, más suave, que no tape la guayaba.",
+        "item": "Canela"
+      },
+      {
+        "detail": "Sin sal, de 82 % de grasa.",
+        "item": "Mantequilla"
+      }
+    ],
+    "short": "Hojaldras guayaba",
+    "summary": "Variante poblana del pan de muerto: la masa lleva pulpa de guayaba y canela, manteca de cerdo y mantequilla, con los «huesos» encima y una costra de azúcar horneada. Adaptada del vídeo de Los Laureles Panadería que nos pasó Ximena, con las proporciones corregidas.",
+    "tags": [
+      "mexicana",
+      "postre",
+      "pan"
+    ],
+    "time": "45 min de trabajo + 2 h 15 min de fermentación y horno",
+    "title": "Hojaldras de guayaba (pan de muerto poblano)",
+    "updatedAt": "2026-12-01T15:10:00Z"
+  },
   "hojaldras-tlaxcaltecas": {
     "equipment": [
       "Horno",
