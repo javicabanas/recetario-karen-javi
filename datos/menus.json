@@ -1032,10 +1032,6 @@
               {
                 "recipe": "potaje-de-garbanzos-espinacas-y-bacalao",
                 "text": "Potaje de garbanzos con acelgas, espinacas y bacalao, para 2"
-              },
-              {
-                "recipe": "ensalada-de-escarola-con-granada",
-                "text": "Ensalada de escarola con granada"
               }
             ],
             "slot": "Comida"
@@ -1288,6 +1284,6 @@
     "start": "2026-11-28",
     "summary": "Arroz caldoso el sábado, potaje de garbanzos con acelgas, espinacas y bacalao el domingo, y carne y pollo entre semana. Martes y viernes Javier come en el trabajo: Karen tiene su táper hecho, solo calentar. Gasta el fumet, la pechuga, la carne picada y la crema de zanahorias del congelador.",
     "title": "Semana del 28 de noviembre al 4 de diciembre",
-    "updatedAt": "2026-11-28T21:45:00+01:00"
+    "updatedAt": "2026-11-29T14:31:26.170Z"
   }
 }
