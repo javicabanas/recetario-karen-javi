@@ -419,5 +419,19 @@
     "recipe": "solomillo-de-cerdo-con-salsa-de-granada",
     "slot": "Comida",
     "text": "Solomillo de cerdo con salsa de granada, con judías verdes y patata cocidas (250 g de judías y 300 g de patata: la patata en trozos 20 minutos a nivel 5 en agua con sal, y las judías los últimos 10)"
+  },
+  "2026-12-01-comida-arroz-caldoso-de-rape-y-alcachofas": {
+    "createdAt": "2026-12-01T19:34:42.629Z",
+    "date": "2026-12-01",
+    "recipe": "arroz-caldoso-de-rape-y-alcachofas",
+    "slot": "Comida",
+    "text": "Solo Karen: arroz caldoso de rape del sábado, descongelado; con 2-3 cucharadas de agua, 3 minutos de microondas tapado, remover y 1 minuto más, hasta que humee en el centro"
+  },
+  "2026-12-01-comida-crema-de-esparragos-blancos-y-avellanas": {
+    "createdAt": "2026-12-01T19:34:36.317Z",
+    "date": "2026-12-01",
+    "recipe": "crema-de-esparragos-blancos-y-avellanas",
+    "slot": "Comida",
+    "text": "Solo Karen: crema de espárragos del sábado; 2 minutos de microondas, tapada"
   }
 }
