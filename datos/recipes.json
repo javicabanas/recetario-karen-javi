@@ -8930,8 +8930,8 @@
         "group": "Armado",
         "items": [
           {
-            "name": "Panecillos de corteza fina",
-            "note": "de unos 15 cm",
+            "name": "Pan de chapata",
+            "note": "chapatas individuales, de unos 15 cm",
             "qty": 2,
             "unit": "ud"
           },
@@ -8993,7 +8993,7 @@
     ],
     "notes": [
       {
-        "text": "De 4 a 2 raciones. Los cortes mexicanos (bola, aguayón) pasan a tapa o cadera; el bolillo, a un panecillo de corteza fina; la crema ácida mexicana, a crème fraîche; la cebolla blanca, a cebolla tierna. La harina del empanado no estaba en la lista de ingredientes del original y aquí sí. Fuera la nota de altitud: no afecta a la fritura.",
+        "text": "De 4 a 2 raciones. Los cortes mexicanos (bola, aguayón) pasan a tapa o cadera; el bolillo, a pan de chapata, que es el que preferimos en casa; la crema ácida mexicana, a crème fraîche; la cebolla blanca, a cebolla tierna. La harina del empanado no estaba en la lista de ingredientes del original y aquí sí. Fuera la nota de altitud: no afecta a la fritura.",
         "title": "Cambios respecto al original"
       },
       {
@@ -9047,7 +9047,7 @@
           },
           {
             "level": "7",
-            "text": "Abre los panecillos sin separarlos del todo, quita un poco de miga y tuesta las caras de dentro en la sartén de hierro seca: así no se empapan.",
+            "text": "Abre las chapatas sin separarlas del todo y tuesta las caras de dentro en la sartén de hierro seca: así no se empapan.",
             "timer": 30
           },
           {
@@ -9073,7 +9073,7 @@
         "item": "Ternera"
       },
       {
-        "detail": "El bolillo es un pan blanco de miga tierna y corteza fina. Lo más parecido aquí: un panecillo tipo Viena grande, una pistola pequeña o un trozo de barra de 15 cm. Evita la chapata y la masa madre: demasiado correosas.",
+        "detail": "Chapata individual de unos 15 cm, o un trozo de barra de chapata de ese largo. Del día: corteza fina y crujiente, que cruja al apretar, y miga tierna. Evita la de masa madre muy tostada: queda correosa. Alternativa más blanda, más parecida al bolillo mexicano: panecillo tipo Viena grande o pistola pequeña.",
         "item": "Pan"
       },
       {
@@ -9098,7 +9098,7 @@
     ],
     "time": "35 min",
     "title": "Torta de milanesa estilo Tlaxcala",
-    "updatedAt": "2026-11-12T19:10:00+01:00"
+    "updatedAt": "2026-12-02T12:00:00+01:00"
   },
   "tostas-de-escalivada-con-ventresca": {
     "equipment": [

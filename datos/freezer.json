@@ -161,13 +161,6 @@
     "servings": 2,
     "text": "Crema de zanahorias (raciones pequeñas)"
   },
-  "2026-11-23-filetes-de-pechuga-de-pollo": {
-    "createdAt": "2026-11-23T23:24:00+01:00",
-    "date": "2026-11-23",
-    "place": "congelador",
-    "servings": 1,
-    "text": "Filetes de pechuga de pollo (200 g)"
-  },
   "2026-11-27-aceite-de-girasol": {
     "createdAt": "2026-11-27T23:40:00+01:00",
     "date": "2026-11-27",
@@ -181,13 +174,6 @@
     "place": "despensa",
     "servings": 1,
     "text": "Ajo en polvo"
-  },
-  "2026-11-27-cebolla-en-polvo": {
-    "createdAt": "2026-11-27T23:40:00+01:00",
-    "date": "2026-11-27",
-    "place": "despensa",
-    "servings": 1,
-    "text": "Cebolla en polvo"
   },
   "2026-11-27-comino-molido": {
     "createdAt": "2026-11-27T23:40:00+01:00",
@@ -252,20 +238,6 @@
     "place": "congelador",
     "servings": 1,
     "text": "Solomillo de cerdo (300 g)"
-  },
-  "mwnvhonx-apse1v": {
-    "createdAt": "2026-11-19T18:17:40.125Z",
-    "date": "2026-11-19",
-    "place": "congelador",
-    "servings": 1,
-    "text": "Filete pechuga crudo fino (unos 180 g)"
-  },
-  "mwzjdfgf-ctzn0v": {
-    "createdAt": "2026-11-27T22:11:40.287Z",
-    "date": "2026-11-27",
-    "place": "nevera",
-    "servings": 2,
-    "text": "Calabacín"
   },
   "mwzjewul-mvsze3": {
     "createdAt": "2026-11-27T22:12:49.485Z",

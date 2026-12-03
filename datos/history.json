@@ -433,5 +433,12 @@
     "recipe": "crema-de-esparragos-blancos-y-avellanas",
     "slot": "Comida",
     "text": "Solo Karen: crema de espárragos del sábado; 2 minutos de microondas, tapada"
+  },
+  "2026-12-02-comida-torta-de-milanesa": {
+    "createdAt": "2026-12-02T14:35:13.736Z",
+    "date": "2026-12-02",
+    "recipe": "torta-de-milanesa",
+    "slot": "Comida",
+    "text": "Torta de milanesa con la pechuga del congelador (3 minutos por cara)"
   }
 }
