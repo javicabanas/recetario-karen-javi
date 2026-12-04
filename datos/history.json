@@ -440,5 +440,12 @@
     "recipe": "torta-de-milanesa",
     "slot": "Comida",
     "text": "Torta de milanesa con la pechuga del congelador (3 minutos por cara)"
+  },
+  "2026-12-03-comida-potaje-de-garbanzos-espinacas-y-bacalao": {
+    "createdAt": "2026-12-03T13:13:38.206Z",
+    "date": "2026-12-03",
+    "recipe": "potaje-de-garbanzos-espinacas-y-bacalao",
+    "slot": "Comida",
+    "text": "Potaje de garbanzos, espinacas y bacalao"
   }
 }

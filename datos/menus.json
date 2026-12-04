@@ -1148,8 +1148,8 @@
           {
             "items": [
               {
-                "recipe": "pollo-al-horno-con-granada",
-                "text": "Muslos de pollo al horno con granada y cebolla, hechos para 3 (1 kg de pollo, 3 cebollas, 3 granadas)"
+                "recipe": "potaje-de-garbanzos-espinacas-y-bacalao",
+                "text": "Potaje de garbanzos, espinacas y bacalao"
               }
             ],
             "slot": "Comida"
@@ -1168,7 +1168,7 @@
             "slot": "Cena"
           }
         ],
-        "night": "Táper de Karen para mañana: pollo deshuesado y troceado, con cebolla y salsa. Carne picada del congelador a la nevera."
+        "night": "Táper de Karen para mañana: lomo de cerdo del congelador (300 g), descongelado en el microondas y guisado con cebolla y tomate, en trozos de bocado (30 minutos, mientras se hace la cena). Crema de zanahorias del congelador a la nevera. Carne picada del congelador a la nevera. Si el pollo del miércoles está en la nevera, al congelador: es para el sábado."
       },
       {
         "date": "2026-12-04",
@@ -1177,8 +1177,13 @@
             "items": [
               {
                 "leftover": true,
-                "recipe": "pollo-al-horno-con-granada",
-                "text": "Solo Karen: pollo al horno con granada del jueves, deshuesado y troceado; 2-3 minutos de microondas, tapado"
+                "protein": 4,
+                "recipe": "crema-de-zanahorias",
+                "text": "Solo Karen: crema de zanahorias del congelador (las 2 raciones pequeñas); 2 minutos de microondas, tapada"
+              },
+              {
+                "protein": 32,
+                "text": "Solo Karen: lomo de cerdo guisado con cebolla y tomate, del jueves, en trozos; 2-3 minutos de microondas, tapado, remover a la mitad"
               }
             ],
             "slot": "Comida"
@@ -1192,7 +1197,8 @@
             ],
             "slot": "Cena"
           }
-        ]
+        ],
+        "night": "Pollo del congelador a la nevera, para el sábado."
       }
     ],
     "end": "2026-12-04",
@@ -1220,6 +1226,10 @@
       {
         "text": "Sobró una ración de arroz caldoso y otra de crema de espárragos: son la comida de Karen del martes. El arroz se congela el sábado por la noche, porque arroz y pescado no deben pasar de 2 días en la nevera. El potaje del domingo baja a 2 raciones y sobra un tarro de garbanzos para la despensa.",
         "title": "Cambio del sábado 28"
+      },
+      {
+        "text": "El pollo al horno con granada pasa al sábado 5, comida con invitados (Ximena, Marcos y la madre de Marcos: 5 comensales, 1,8 kg de pollo). El jueves se comió el potaje. La comida de Karen del viernes sale del congelador: crema de zanahorias y lomo de cerdo guisado con cebolla y tomate, hecho el jueves por la noche.",
+        "title": "Cambio del jueves 3"
       }
     ],
     "origin": "Proyecto Cocina y recetas · menú del 28 de noviembre al 4 de diciembre de 2026",
@@ -1284,6 +1294,6 @@
     "start": "2026-11-28",
     "summary": "Arroz caldoso el sábado, potaje de garbanzos con acelgas, espinacas y bacalao el domingo, y carne y pollo entre semana. Martes y viernes Javier come en el trabajo: Karen tiene su táper hecho, solo calentar. Gasta el fumet, la pechuga, la carne picada y la crema de zanahorias del congelador.",
     "title": "Semana del 28 de noviembre al 4 de diciembre",
-    "updatedAt": "2026-11-29T14:31:26.170Z"
+    "updatedAt": "2026-12-03T13:30:00.000Z"
   }
 }
