@@ -447,5 +447,18 @@
     "recipe": "potaje-de-garbanzos-espinacas-y-bacalao",
     "slot": "Comida",
     "text": "Potaje de garbanzos, espinacas y bacalao"
+  },
+  "2026-12-05-comida-pollo-al-horno-con-granada": {
+    "createdAt": "2026-12-05T16:52:35.675Z",
+    "date": "2026-12-05",
+    "recipe": "pollo-al-horno-con-granada",
+    "slot": "Comida",
+    "text": "Pollo al horno con granada para 5: todo el pollo de la nevera (666 g de contramuslos y 743 g de muslo deshuesado), con patatas en gajos en la misma fuente; ensalada verde con granada"
+  },
+  "2026-12-05-comida-solo-marcos-salmon-al-horno-con-el-mismo-glaseado-de-granada": {
+    "createdAt": "2026-12-05T16:52:50.020Z",
+    "date": "2026-12-05",
+    "slot": "Comida",
+    "text": "Solo Marcos: salmón al horno con el mismo glaseado de granada (12-14 minutos a 200 °C)"
   }
 }

@@ -7570,15 +7570,40 @@
             "unit": "g"
           },
           {
+            "name": "Tomillo",
+            "qty": 2,
+            "unit": "rama"
+          },
+          {
+            "amount": "al gusto",
+            "name": "Sal y pimienta"
+          }
+        ]
+      },
+      {
+        "group": "Panadera",
+        "items": [
+          {
+            "name": "Patata monalisa",
+            "note": "en rodajas de 3-4 mm",
+            "qty": 400,
+            "unit": "g"
+          },
+          {
             "name": "Cebolla morada",
-            "note": "2 medianas, en gajos",
+            "note": "2 medianas, en juliana",
             "qty": 250,
             "unit": "g"
           },
           {
-            "name": "Tomillo",
-            "qty": 2,
-            "unit": "rama"
+            "name": "AOVE",
+            "qty": 30,
+            "unit": "ml"
+          },
+          {
+            "name": "Agua",
+            "qty": 50,
+            "unit": "ml"
           },
           {
             "amount": "al gusto",
@@ -7621,27 +7646,37 @@
         "title": "Si la piel se oscurece pronto"
       },
       {
-        "text": "Arroz blanco, cuscús o patata asada en la misma fuente (en gajos, desde el principio).",
+        "text": "La patata va primero 20 minutos sola, como en la panadera de la dorada, y luego termina debajo del pollo empapándose de su jugo. Si al final queda caldosa, saca el pollo y déjala 5-10 minutos más a 220 °C mientras reduces la salsa. Para muchos, la panadera en dos fuentes, cada una con su parte de pollo.",
         "title": "Guarnición"
       },
       {
-        "text": "3 días en nevera, con su salsa y sin los granos. Calienta tapado 10 minutos a 180 °C. Congela bien.",
+        "text": "3 días en nevera, con su salsa y sin los granos. Calienta tapado 10 minutos a 180 °C. Congela bien (la patata, mejor no).",
         "title": "Conservación"
       }
     ],
     "origin": "Proyecto Cocina y recetas · recetas con granada, 21 de noviembre de 2026",
     "phases": [
       {
-        "name": "Preparación",
+        "name": "Panadera",
         "steps": [
           {
-            "text": "Precalienta el horno a 200 °C, calor arriba y abajo. Saca el pollo de la nevera, sécalo con papel y salpimiéntalo."
+            "text": "Precalienta el horno a 200 °C, calor arriba y abajo. Saca el pollo de la nevera, sécalo con papel y salpimiéntalo.",
+            "timer": 600
           },
           {
-            "text": "Zumo: corta una granada por el ecuador y exprímela como una naranja; cuela el zumo (unos 100 ml). Desgrana la otra y resérvala."
+            "text": "Patata en rodajas de 3-4 mm y cebolla en juliana. Mézclalas en la fuente con el AOVE, el agua, sal y pimienta, y extiende en una capa de no más de 2 cm. Al horno, hasta que la patata empiece a ablandarse.",
+            "timer": 1200
+          }
+        ]
+      },
+      {
+        "name": "Glaseado",
+        "steps": [
+          {
+            "text": "Mientras: corta una granada por el ecuador y exprímela como una naranja; cuela el zumo (unos 100 ml). Desgrana la otra y resérvala."
           },
           {
-            "text": "Glaseado: mezcla el zumo con la miel, el ajo rallado, el AOVE y una pizca de sal."
+            "text": "Mezcla el zumo con la miel, el ajo rallado, el AOVE y una pizca de sal."
           }
         ]
       },
@@ -7649,11 +7684,11 @@
         "name": "Horno",
         "steps": [
           {
-            "text": "Cebolla en gajos y tomillo en la fuente; encima el pollo, con la piel hacia arriba. Riegálo con la mitad del glaseado. Al horno.",
+            "text": "Saca la fuente, pon el tomillo y el pollo sobre la panadera, con la piel hacia arriba, y ríegalo con la mitad del glaseado. Al horno.",
             "timer": 1500
           },
           {
-            "text": "Píntalo con el resto del glaseado y sigue hasta que la piel esté lacada y oscura y el jugo salga claro al pinchar junto al hueso (75 °C).",
+            "text": "Píntalo con el resto del glaseado y sigue hasta que la piel esté lacada y oscura y el jugo salga claro al pinchar junto al hueso (75 °C). La patata termina de hacerse con el jugo del pollo.",
             "timer": 1200
           }
         ]
@@ -7663,11 +7698,11 @@
         "steps": [
           {
             "level": "7",
-            "text": "Pasa el jugo de la fuente a un cazo y redúcelo hasta que nape la cuchara.",
+            "text": "Escurre el jugo que quede suelto en la fuente a un cazo y redúcelo hasta que nape la cuchara.",
             "timer": 180
           },
           {
-            "text": "Sirve el pollo con la cebolla, la salsa y los granos de granada por encima."
+            "text": "Sirve el pollo sobre la panadera, con la salsa y los granos de granada por encima."
           }
         ]
       }
@@ -7685,19 +7720,23 @@
         "item": "Granada"
       },
       {
-        "detail": "Firme y seca. Alternativa: cebolla blanca dulce o chalotas enteras.",
+        "detail": "Firme y seca. Alternativa: cebolla blanca dulce o chalotas.",
         "item": "Cebolla morada"
+      },
+      {
+        "detail": "Monalisa o Kennebec: aguantan en rodajas sin deshacerse. Firmes, sin brotes ni zonas verdes.",
+        "item": "Patata"
       }
     ],
     "short": "Pollo con granada",
-    "summary": "Muslos y contramuslos asados sobre cebolla morada y lacados con zumo de granada y miel; el horno hace casi todo el trabajo.",
+    "summary": "Muslos y contramuslos lacados con zumo de granada y miel, asados sobre una cama de patata panadera con cebolla morada; el horno hace casi todo el trabajo.",
     "tags": [
       "carne",
       "pollo"
     ],
-    "time": "1 h",
+    "time": "1 h 10 min",
     "title": "Muslos de pollo al horno con granada y cebolla",
-    "updatedAt": "2026-11-21T17:25:00+01:00"
+    "updatedAt": "2026-12-05T09:00:00+01:00"
   },
   "pollo-guisado-con-cerveza-y-cebolla": {
     "equipment": [

@@ -1295,5 +1295,289 @@
     "summary": "Arroz caldoso el sábado, potaje de garbanzos con acelgas, espinacas y bacalao el domingo, y carne y pollo entre semana. Martes y viernes Javier come en el trabajo: Karen tiene su táper hecho, solo calentar. Gasta el fumet, la pechuga, la carne picada y la crema de zanahorias del congelador.",
     "title": "Semana del 28 de noviembre al 4 de diciembre",
     "updatedAt": "2026-12-03T13:30:00.000Z"
+  },
+  "2026-12-05": {
+    "days": [
+      {
+        "date": "2026-12-05",
+        "errand": "Compra de la semana en El Corte Inglés: toda la lista «Compra Súper».",
+        "meals": [
+          {
+            "items": [
+              {
+                "recipe": "pollo-al-horno-con-granada",
+                "text": "Pollo al horno con granada para 5: todo el pollo de la nevera (666 g de contramuslos y 743 g de muslo deshuesado), con patatas en gajos en la misma fuente; ensalada verde con granada"
+              },
+              {
+                "protein": 30,
+                "text": "Solo Marcos: salmón al horno con el mismo glaseado de granada (12-14 minutos a 200 °C)"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
+                "recipe": "tostas-de-escalivada-con-ventresca",
+                "text": "Tostas de escalivada con ventresca (sin la ensalada de escarola)"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ],
+        "night": "Si sobra pollo, a la nevera en táper con su salsa: vale para el lunes."
+      },
+      {
+        "date": "2026-12-06",
+        "meals": [
+          {
+            "items": [
+              {
+                "recipe": "carne-guisada-con-vino-tinto",
+                "text": "Carne guisada con vino tinto, con judías verdes rehogadas con ajo"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
+                "recipe": "crema-de-calabaza-y-puerro",
+                "text": "Crema de calabaza y puerro"
+              },
+              {
+                "protein": 13,
+                "text": "Tortilla francesa (2 huevos por persona)"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ],
+        "night": "Del congelador a la nevera: la ración de carne guisada del 13 de noviembre (comida de Karen del lunes) y el bacalao desalado (cena del lunes)."
+      },
+      {
+        "date": "2026-12-07",
+        "meals": [
+          {
+            "items": [
+              {
+                "leftover": true,
+                "recipe": "carne-guisada-con-vino-tinto",
+                "text": "Solo Karen: carne guisada del congelador (la ración del 13 de noviembre); 2-3 minutos de microondas, tapada, removiendo a la mitad"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
+                "protein": 26,
+                "text": "Bacalao desalado del congelador (280 g) con ajos: sartén con 30 ml de AOVE y 3 ajos laminados a nivel 4 hasta que bailen; fuera los ajos, bacalao piel arriba 4 minutos a nivel 5, vuelta 3 minutos, y los ajos por encima. Con el resto de las judías verdes salteadas en ese aceite"
+              },
+              {
+                "leftover": true,
+                "recipe": "crema-de-calabaza-y-puerro",
+                "text": "Crema de calabaza y puerro, del domingo"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "meals": [
+          {
+            "items": [
+              {
+                "recipe": "lentejas-de-la-tia-ameli",
+                "text": "Lentejas de la tía Ameli, con ensalada de lechuga y tomate"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
+                "recipe": "revuelto-de-setas",
+                "text": "Revuelto de setas con ensalada"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ],
+        "night": "Muslos de pollo confitado del congelador a la nevera. Táper de lentejas para Karen y 1 ración al congelador."
+      },
+      {
+        "date": "2026-12-09",
+        "meals": [
+          {
+            "items": [
+              {
+                "leftover": true,
+                "recipe": "lentejas-de-la-tia-ameli",
+                "text": "Solo Karen: lentejas del martes; 2-3 minutos de microondas, tapadas"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
+                "protein": 28,
+                "text": "Muslos de pollo confitado (los 2 del congelador), con la piel dorada en sartén sin aceite (8-10 minutos a nivel 6, piel abajo), y ensalada"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ],
+        "night": "Las 2 raciones de carne guisada del congelador a la nevera, para mañana."
+      },
+      {
+        "date": "2026-12-10",
+        "meals": [
+          {
+            "items": [
+              {
+                "leftover": true,
+                "recipe": "carne-guisada-con-vino-tinto",
+                "text": "Carne guisada del domingo, del congelador, con patata cocida"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
+                "protein": 15,
+                "text": "Tortilla de calabacín y cebolleta (4 huevos) con ensalada"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ],
+        "night": "Gambas del congelador a la nevera (unos 200 g)."
+      },
+      {
+        "date": "2026-12-11",
+        "meals": [
+          {
+            "items": [
+              {
+                "recipe": "ensalada-de-garbanzos-con-bonito-y-huevo",
+                "text": "Ensalada de garbanzos con bonito y huevo"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
+                "protein": 20,
+                "text": "Gambas rojas del congelador a la plancha con ajo y perejil (unos 100 g por persona; 1-2 minutos a nivel 8) y ensalada"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ]
+      }
+    ],
+    "end": "2026-12-11",
+    "notes": [
+      {
+        "text": "Javier va a la oficina. Karen tiene táper individual: la carne guisada del congelador el lunes y lentejas el miércoles.",
+        "title": "Lunes y miércoles"
+      },
+      {
+        "text": "Pollo para 5: Javier, Karen, Ximena, Abril y la madre de Marcos. Marcos es vegetariano pero come pescado: salmón aparte, comprado por Javier.",
+        "title": "Sábado con invitados"
+      },
+      {
+        "text": "Coméis menos de lo calculado: las cantidades van algo por debajo de las de las recetas.",
+        "title": "Raciones"
+      },
+      {
+        "text": "De la nevera: el pollo (1,4 kg, todo el sábado) y las judías verdes. Del congelador: carne guisada del 13 de noviembre, bacalao desalado, muslos de pollo confitado y gambas. De la despensa: ventresca, bonito, lentejas, garbanzos y tomate.",
+        "title": "Aprovechado"
+      },
+      {
+        "text": "Comidas de 30-40 g por persona y cenas de 15-30 g.",
+        "title": "Proteína"
+      }
+    ],
+    "origin": "Proyecto Cocina y recetas · menú del 5 al 11 de diciembre de 2026",
+    "prep": [
+      {
+        "steps": [
+          {
+            "text": "Toda la lista «Compra Súper», en El Corte Inglés."
+          }
+        ],
+        "title": "Compra",
+        "when": "Sábado 5 · mañana"
+      },
+      {
+        "steps": [
+          {
+            "how": "11:30, horno a 200 °C, calor arriba y abajo. 11:35, panadera en dos fuentes: 1 kg de patata en rodajas de 3-4 mm y 400 g de cebolla morada en juliana, con 70 ml de AOVE, 120 ml de agua, sal y pimienta; 20 minutos (paso 2). Mientras, el glaseado doble (200 ml de zumo: 2 granadas, 30 g de miel, 4 ajos, 40 ml de AOVE). 11:55, los contramuslos (666 g) repartidos sobre las dos fuentes con la mitad del glaseado: 25 minutos. 12:20, segunda pintada: entra el muslo deshuesado (743 g) con la piel arriba y cambias las fuentes de altura; 20 minutos más (75 °C en el centro). 12:40, fuera.",
+            "recipe": "pollo-al-horno-con-granada",
+            "text": "Pollo al horno con granada para 5, sobre panadera."
+          },
+          {
+            "how": "En una fuente pequeña, con sal y pintado con 2 cucharadas del glaseado. Entra al horno a las 12:27, hasta que se separe en lascas por el centro (12-14 minutos). Si no cabe, al sacar el pollo, 12 minutos a 200 °C mientras reduces la salsa.",
+            "text": "Salmón de Marcos."
+          },
+          {
+            "how": "Lechuga lavada y seca, granos de una granada, AOVE, vinagre de Jerez y sal; se aliña al servir.",
+            "text": "Ensalada verde con granada."
+          }
+        ],
+        "title": "Comida para 6 a las 13:00, 1 hora 30 minutos",
+        "when": "Sábado 5 · 11:30"
+      },
+      {
+        "steps": [
+          {
+            "how": "Receta con 650 g de morcillo (el resto de ingredientes, igual); sin cebollitas francesas, chalotas enteras peladas. Salen 4 raciones pequeñas: 2 para hoy y 2 al congelador para el jueves (enfriadas antes).",
+            "recipe": "carne-guisada-con-vino-tinto",
+            "text": "Carne guisada con vino tinto, 4 raciones."
+          },
+          {
+            "how": "Empiézala en el otro fuego cuando la carne ya esté cubierta de líquido y guisando a fuego suave. 2 raciones para la cena y 2 para el lunes, a la nevera.",
+            "recipe": "crema-de-calabaza-y-puerro",
+            "text": "Crema de calabaza y puerro para 4."
+          },
+          {
+            "how": "Despuntadas y en trozos de 4 cm, 8 minutos en agua hirviendo con sal a nivel 9 y a agua fría. La mitad, rehogadas 2 minutos a nivel 7 con 2 ajos laminados, para la carne de hoy; la otra mitad, en táper a la nevera para el lunes.",
+            "text": "Judías verdes de la nevera."
+          }
+        ],
+        "title": "Adelanto, 3 horas (casi todo solo)",
+        "when": "Domingo 6 · 11:00"
+      },
+      {
+        "steps": [
+          {
+            "how": "Receta tal cual. Vigila el caldo a los 30 minutos (la última vez hubo que añadir unos 200 ml). 2 raciones para hoy, 1 táper para Karen el miércoles y 1 al congelador.",
+            "recipe": "lentejas-de-la-tia-ameli",
+            "text": "Lentejas de la tía Ameli, 4 raciones."
+          }
+        ],
+        "title": "Lentejas, 1 hora 20 minutos",
+        "when": "Martes 8 · 12:30"
+      }
+    ],
+    "servings": 2,
+    "shopping": [
+      {
+        "what": "Toda la lista (Javier la revisa y la ajusta él).",
+        "when": "Sábado 5",
+        "where": "El Corte Inglés"
+      }
+    ],
+    "start": "2026-12-05",
+    "summary": "Sábado, pollo al horno con granada para 5 (Javier, Karen, Ximena, Abril y la madre de Marcos) y salmón para Marcos. Domingo se adelantan la carne guisada y la crema de calabaza; el martes, festivo, lentejas. Lunes y miércoles Javier va a la oficina: Karen tiene táper. Raciones algo más pequeñas que las de las recetas.",
+    "title": "Semana del 5 al 11 de diciembre",
+    "updatedAt": "2026-12-05T10:10:00.000Z"
   }
 }

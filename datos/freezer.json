@@ -1,4 +1,19 @@
 {
+  "2026-11-13-carne-guisada-con-vino-tinto": {
+    "createdAt": "2026-12-04T23:00:00+01:00",
+    "date": "2026-11-13",
+    "place": "congelador",
+    "recipe": "carne-guisada-con-vino-tinto",
+    "servings": 1,
+    "text": "Carne guisada con vino tinto (ración pequeña)"
+  },
+  "2026-11-15-muslos-de-pollo-confitado": {
+    "createdAt": "2026-12-04T23:00:00+01:00",
+    "date": "2026-11-15",
+    "place": "congelador",
+    "servings": 2,
+    "text": "Muslos de pollo confitado (2 ud, 314 g)"
+  },
   "2026-11-19-aceite-de-sesamo": {
     "createdAt": "2026-11-19T17:30:00+01:00",
     "date": "2026-11-19",
@@ -153,14 +168,6 @@
     "servings": 1,
     "text": "Fumet de pescado (400 ml)"
   },
-  "2026-11-23-crema-de-zanahorias": {
-    "createdAt": "2026-11-23T23:24:00+01:00",
-    "date": "2026-11-23",
-    "place": "congelador",
-    "recipe": "crema-de-zanahorias",
-    "servings": 2,
-    "text": "Crema de zanahorias (raciones pequeñas)"
-  },
   "2026-11-27-aceite-de-girasol": {
     "createdAt": "2026-11-27T23:40:00+01:00",
     "date": "2026-11-27",
@@ -203,21 +210,6 @@
     "servings": 1,
     "text": "Tomillo"
   },
-  "2026-11-28-arroz-caldoso-de-rape-y-alcachofas": {
-    "createdAt": "2026-11-28T21:45:00+01:00",
-    "date": "2026-11-28",
-    "place": "congelador",
-    "recipe": "arroz-caldoso-de-rape-y-alcachofas",
-    "servings": 1,
-    "text": "Arroz caldoso de rape y alcachofas (para Karen, martes)"
-  },
-  "2026-11-28-judias-verdes": {
-    "createdAt": "2026-11-28T09:55:00+01:00",
-    "date": "2026-11-28",
-    "place": "despensa",
-    "servings": 1,
-    "text": "Judías verdes (500 g)"
-  },
   "2026-11-29-bacalao-desalado": {
     "createdAt": "2026-11-29T12:31:00Z",
     "date": "2026-11-29",
@@ -225,19 +217,61 @@
     "servings": 2,
     "text": "Bacalao desalado Pairó (280 g)"
   },
-  "2026-11-30-lomo-de-cerdo": {
-    "createdAt": "2026-11-30T12:54:00.000Z",
-    "date": "2026-11-30",
-    "place": "congelador",
-    "servings": 1,
-    "text": "Lomo de cerdo (300 g)"
-  },
   "2026-11-30-solomillo-de-cerdo": {
     "createdAt": "2026-11-30T12:54:00.000Z",
     "date": "2026-11-30",
     "place": "congelador",
     "servings": 1,
     "text": "Solomillo de cerdo (300 g)"
+  },
+  "2026-12-04-aove": {
+    "createdAt": "2026-12-04T22:55:00+01:00",
+    "date": "2026-12-04",
+    "place": "despensa",
+    "servings": 1,
+    "text": "AOVE"
+  },
+  "2026-12-04-gamba-roja-pelada": {
+    "createdAt": "2026-12-04T23:00:00+01:00",
+    "date": "2026-12-04",
+    "place": "congelador",
+    "servings": 1,
+    "text": "Gamba roja del Índico pelada Pescanova (bolsa)"
+  },
+  "2026-12-04-garbanzo-cocido": {
+    "createdAt": "2026-12-04T22:55:00+01:00",
+    "date": "2026-12-04",
+    "place": "despensa",
+    "servings": 1,
+    "text": "Garbanzo cocido (tarro)"
+  },
+  "2026-12-04-lentejas-pardinas": {
+    "createdAt": "2026-12-04T22:55:00+01:00",
+    "date": "2026-12-04",
+    "place": "despensa",
+    "servings": 1,
+    "text": "Lentejas pardinas"
+  },
+  "2026-12-04-nuez-moscada": {
+    "createdAt": "2026-12-04T22:55:00+01:00",
+    "date": "2026-12-04",
+    "place": "despensa",
+    "servings": 1,
+    "text": "Nuez moscada"
+  },
+  "2026-12-04-pimienta-negra": {
+    "createdAt": "2026-12-04T22:55:00+01:00",
+    "date": "2026-12-04",
+    "place": "despensa",
+    "servings": 1,
+    "text": "Pimienta negra"
+  },
+  "2026-12-04-vinagre-de-jerez": {
+    "createdAt": "2026-12-04T22:55:00+01:00",
+    "date": "2026-12-04",
+    "place": "despensa",
+    "servings": 1,
+    "text": "Vinagre de Jerez"
   },
   "mwzjewul-mvsze3": {
     "createdAt": "2026-11-27T22:12:49.485Z",
