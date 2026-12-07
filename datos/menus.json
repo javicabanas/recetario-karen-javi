@@ -1300,32 +1300,21 @@
     "days": [
       {
         "date": "2026-12-05",
-        "errand": "Compra de la semana en El Corte Inglés: toda la lista «Compra Súper».",
         "meals": [
           {
             "items": [
               {
                 "recipe": "pollo-al-horno-con-granada",
-                "text": "Pollo al horno con granada para 5: todo el pollo de la nevera (666 g de contramuslos y 743 g de muslo deshuesado), con patatas en gajos en la misma fuente; ensalada verde con granada"
+                "text": "Pollo al horno con granada para 5, sobre panadera"
               },
               {
                 "protein": 30,
-                "text": "Solo Marcos: salmón al horno con el mismo glaseado de granada (12-14 minutos a 200 °C)"
+                "text": "Solo Marcos: salmón al horno con el mismo glaseado de granada"
               }
             ],
             "slot": "Comida"
-          },
-          {
-            "items": [
-              {
-                "recipe": "tostas-de-escalivada-con-ventresca",
-                "text": "Tostas de escalivada con ventresca (sin la ensalada de escarola)"
-              }
-            ],
-            "slot": "Cena"
           }
-        ],
-        "night": "Si sobra pollo, a la nevera en táper con su salsa: vale para el lunes."
+        ]
       },
       {
         "date": "2026-12-06",
@@ -1333,8 +1322,8 @@
           {
             "items": [
               {
-                "recipe": "carne-guisada-con-vino-tinto",
-                "text": "Carne guisada con vino tinto, con judías verdes rehogadas con ajo"
+                "protein": 35,
+                "text": "Pollo asado y croquetas de pollo compradas, con ensalada de lechuga, tomate y granada"
               }
             ],
             "slot": "Comida"
@@ -1342,18 +1331,18 @@
           {
             "items": [
               {
-                "recipe": "crema-de-calabaza-y-puerro",
-                "text": "Crema de calabaza y puerro"
+                "protein": 4,
+                "text": "Crema de calabaza y puerro hecha en el microondas (4 raciones; ver plan)"
               },
               {
-                "protein": 13,
-                "text": "Tortilla francesa (2 huevos por persona)"
+                "protein": 15,
+                "text": "La pechuga que sobró del pollo asado, desmigada por encima o en tosta"
               }
             ],
             "slot": "Cena"
           }
         ],
-        "night": "Del congelador a la nevera: la ración de carne guisada del 13 de noviembre (comida de Karen del lunes) y el bacalao desalado (cena del lunes)."
+        "night": "Carne guisada lista para la olla lenta (pasos 1-3 de la receta), tapada en la nevera."
       },
       {
         "date": "2026-12-07",
@@ -1363,7 +1352,7 @@
               {
                 "leftover": true,
                 "recipe": "carne-guisada-con-vino-tinto",
-                "text": "Solo Karen: carne guisada del congelador (la ración del 13 de noviembre); 2-3 minutos de microondas, tapada, removiendo a la mitad"
+                "text": "Solo Karen: la ración de carne guisada del congelador; 2-3 minutos de microondas, tapada, removiendo a la mitad"
               }
             ],
             "slot": "Comida"
@@ -1371,18 +1360,14 @@
           {
             "items": [
               {
-                "protein": 26,
-                "text": "Bacalao desalado del congelador (280 g) con ajos: sartén con 30 ml de AOVE y 3 ajos laminados a nivel 4 hasta que bailen; fuera los ajos, bacalao piel arriba 4 minutos a nivel 5, vuelta 3 minutos, y los ajos por encima. Con el resto de las judías verdes salteadas en ese aceite"
-              },
-              {
-                "leftover": true,
-                "recipe": "crema-de-calabaza-y-puerro",
-                "text": "Crema de calabaza y puerro, del domingo"
+                "recipe": "carne-guisada-con-vino-tinto-en-olla-lenta",
+                "text": "Carne guisada en olla lenta (puesta a las 8:00), con judías verdes y patata al vapor en el microondas"
               }
             ],
             "slot": "Cena"
           }
-        ]
+        ],
+        "night": "2 raciones de carne guisada a la nevera, para el jueves."
       },
       {
         "date": "2026-12-08",
@@ -1391,7 +1376,7 @@
             "items": [
               {
                 "recipe": "lentejas-de-la-tia-ameli",
-                "text": "Lentejas de la tía Ameli, con ensalada de lechuga y tomate"
+                "text": "Lentejas de la tía Ameli en la olla lenta (puestas a las 9:30), con ensalada de lechuga y tomate"
               }
             ],
             "slot": "Comida"
@@ -1400,7 +1385,7 @@
             "items": [
               {
                 "recipe": "revuelto-de-setas",
-                "text": "Revuelto de setas con ensalada"
+                "text": "Revuelto de setas hecho en el microondas, con ensalada"
               }
             ],
             "slot": "Cena"
@@ -1425,13 +1410,18 @@
             "items": [
               {
                 "protein": 28,
-                "text": "Muslos de pollo confitado (los 2 del congelador), con la piel dorada en sartén sin aceite (8-10 minutos a nivel 6, piel abajo), y ensalada"
+                "text": "Muslos de pollo confitado al grill del microondas: 2 minutos de microondas y 8-10 minutos de grill, piel arriba, hasta que cruja"
+              },
+              {
+                "leftover": true,
+                "recipe": "crema-de-calabaza-y-puerro",
+                "text": "Crema de calabaza del domingo"
               }
             ],
             "slot": "Cena"
           }
         ],
-        "night": "Las 2 raciones de carne guisada del congelador a la nevera, para mañana."
+        "night": "Bacalao desalado del congelador a la nevera."
       },
       {
         "date": "2026-12-10",
@@ -1440,8 +1430,8 @@
             "items": [
               {
                 "leftover": true,
-                "recipe": "carne-guisada-con-vino-tinto",
-                "text": "Carne guisada del domingo, del congelador, con patata cocida"
+                "recipe": "carne-guisada-con-vino-tinto-en-olla-lenta",
+                "text": "Carne guisada del lunes, con patata al vapor en el microondas"
               }
             ],
             "slot": "Comida"
@@ -1449,8 +1439,8 @@
           {
             "items": [
               {
-                "protein": 15,
-                "text": "Tortilla de calabacín y cebolleta (4 huevos) con ensalada"
+                "protein": 26,
+                "text": "Bacalao desalado (280 g) al microondas con ajo: 40 ml de AOVE con 3 ajos laminados en fuente de cristal, 1 minuto; bacalao piel arriba, tapado, 3-4 minutos a 600-700 W; con ensalada de tomate"
               }
             ],
             "slot": "Cena"
@@ -1465,7 +1455,7 @@
             "items": [
               {
                 "recipe": "ensalada-de-garbanzos-con-bonito-y-huevo",
-                "text": "Ensalada de garbanzos con bonito y huevo"
+                "text": "Ensalada de garbanzos con bonito y huevo (huevos duros hechos en la olla lenta el martes)"
               }
             ],
             "slot": "Comida"
@@ -1474,7 +1464,7 @@
             "items": [
               {
                 "protein": 20,
-                "text": "Gambas rojas del congelador a la plancha con ajo y perejil (unos 100 g por persona; 1-2 minutos a nivel 8) y ensalada"
+                "text": "Gambas al ajillo en el microondas: 40 ml de AOVE con 3 ajos y una guindilla, 1 minuto; gambas, 1-2 minutos más, removiendo; con ensalada"
               }
             ],
             "slot": "Cena"
@@ -1485,19 +1475,19 @@
     "end": "2026-12-11",
     "notes": [
       {
-        "text": "Javier va a la oficina. Karen tiene táper individual: la carne guisada del congelador el lunes y lentejas el miércoles.",
-        "title": "Lunes y miércoles"
+        "text": "Error E05 31 desde el sábado; el técnico quizá pasa el miércoles 9. Hasta entonces, olla lenta y microondas con grill. El horno, mejor no usarlo hasta que el técnico revise la instalación. Si la placa vuelve antes, el menú sirve igual.",
+        "title": "Sin placa"
       },
       {
-        "text": "Pollo para 5: Javier, Karen, Ximena, Abril y la madre de Marcos. Marcos es vegetariano pero come pescado: salmón aparte, comprado por Javier.",
-        "title": "Sábado con invitados"
+        "text": "Javier va a la oficina. Karen: carne guisada del congelador el lunes y lentejas el miércoles.",
+        "title": "Lunes y miércoles"
       },
       {
         "text": "Coméis menos de lo calculado: las cantidades van algo por debajo de las de las recetas.",
         "title": "Raciones"
       },
       {
-        "text": "De la nevera: el pollo (1,4 kg, todo el sábado) y las judías verdes. Del congelador: carne guisada del 13 de noviembre, bacalao desalado, muslos de pollo confitado y gambas. De la despensa: ventresca, bonito, lentejas, garbanzos y tomate.",
+        "text": "Lo comprado el sábado (morcillo, panceta, chorizo, setas, calabaza, judías verdes, huevos) y la pechuga del pollo asado. Del congelador: carne guisada del 13 de noviembre, muslos de pollo confitado, bacalao y gambas.",
         "title": "Aprovechado"
       },
       {
@@ -1510,61 +1500,44 @@
       {
         "steps": [
           {
-            "text": "Toda la lista «Compra Súper», en El Corte Inglés."
-          }
-        ],
-        "title": "Compra",
-        "when": "Sábado 5 · mañana"
-      },
-      {
-        "steps": [
-          {
-            "how": "11:30, horno a 200 °C, calor arriba y abajo. 11:35, panadera en dos fuentes: 1 kg de patata en rodajas de 3-4 mm y 400 g de cebolla morada en juliana, con 70 ml de AOVE, 120 ml de agua, sal y pimienta; 20 minutos (paso 2). Mientras, el glaseado doble (200 ml de zumo: 2 granadas, 30 g de miel, 4 ajos, 40 ml de AOVE). 11:55, los contramuslos (666 g) repartidos sobre las dos fuentes con la mitad del glaseado: 25 minutos. 12:20, segunda pintada: entra el muslo deshuesado (743 g) con la piel arriba y cambias las fuentes de altura; 20 minutos más (75 °C en el centro). 12:40, fuera.",
-            "recipe": "pollo-al-horno-con-granada",
-            "text": "Pollo al horno con granada para 5, sobre panadera."
-          },
-          {
-            "how": "En una fuente pequeña, con sal y pintado con 2 cucharadas del glaseado. Entra al horno a las 12:27, hasta que se separe en lascas por el centro (12-14 minutos). Si no cabe, al sacar el pollo, 12 minutos a 200 °C mientras reduces la salsa.",
-            "text": "Salmón de Marcos."
-          },
-          {
-            "how": "Lechuga lavada y seca, granos de una granada, AOVE, vinagre de Jerez y sal; se aliña al servir.",
-            "text": "Ensalada verde con granada."
-          }
-        ],
-        "title": "Comida para 6 a las 13:00, 1 hora 30 minutos",
-        "when": "Sábado 5 · 11:30"
-      },
-      {
-        "steps": [
-          {
-            "how": "Receta con 650 g de morcillo (el resto de ingredientes, igual); sin cebollitas francesas, chalotas enteras peladas. Salen 4 raciones pequeñas: 2 para hoy y 2 al congelador para el jueves (enfriadas antes).",
-            "recipe": "carne-guisada-con-vino-tinto",
-            "text": "Carne guisada con vino tinto, 4 raciones."
-          },
-          {
-            "how": "Empiézala en el otro fuego cuando la carne ya esté cubierta de líquido y guisando a fuego suave. 2 raciones para la cena y 2 para el lunes, a la nevera.",
+            "how": "Ingredientes de la receta (puedes añadir el calabacín en dados). Calabaza, puerro y zanahoria en dados de 2 cm en un bol grande de cristal con 30 ml de AOVE, sal y 100 ml de agua; tapado con un plato, 15-18 minutos a máxima potencia, removiendo cada 5, hasta que se aplaste con un tenedor. Añade 300 ml de agua caliente y tritura. 2 raciones para hoy y 2 para el miércoles.",
             "recipe": "crema-de-calabaza-y-puerro",
-            "text": "Crema de calabaza y puerro para 4."
+            "text": "Crema de calabaza y puerro en el microondas, 4 raciones."
           },
           {
-            "how": "Despuntadas y en trozos de 4 cm, 8 minutos en agua hirviendo con sal a nivel 9 y a agua fría. La mitad, rehogadas 2 minutos a nivel 7 con 2 ajos laminados, para la carne de hoy; la otra mitad, en táper a la nevera para el lunes.",
-            "text": "Judías verdes de la nevera."
+            "how": "Pasos 1-3 de la receta (el dorado al grill es opcional). El recipiente, tapado, a la nevera.",
+            "recipe": "carne-guisada-con-vino-tinto-en-olla-lenta",
+            "text": "Carne guisada preparada para la olla lenta."
           }
         ],
-        "title": "Adelanto, 3 horas (casi todo solo)",
-        "when": "Domingo 6 · 11:00"
+        "title": "Crema y carne para la olla, 45 minutos",
+        "when": "Domingo 6 · 20:00"
       },
       {
         "steps": [
           {
-            "how": "Receta tal cual. Vigila el caldo a los 30 minutos (la última vez hubo que añadir unos 200 ml). 2 raciones para hoy, 1 táper para Karen el miércoles y 1 al congelador.",
-            "recipe": "lentejas-de-la-tia-ameli",
-            "text": "Lentejas de la tía Ameli, 4 raciones."
+            "how": "Paso 4 de la receta: vino, laurel, nuez moscada y pimienta, sin agua ni sal, 8 horas en baja. Por la noche, pasos 5-8: salsa reducida en el microondas y patata al vapor. Las judías verdes en trozos, con 3 cucharadas de agua y tapadas, 5-6 minutos de microondas.",
+            "recipe": "carne-guisada-con-vino-tinto-en-olla-lenta",
+            "text": "Carne guisada en la olla lenta, 8 horas en baja."
           }
         ],
-        "title": "Lentejas, 1 hora 20 minutos",
-        "when": "Martes 8 · 12:30"
+        "title": "Olla lenta, 5 minutos",
+        "when": "Lunes 7 · 8:00"
+      },
+      {
+        "steps": [
+          {
+            "how": "Todo crudo en la olla: lentejas lavadas, cebolla, zanahoria, ajo y pimiento picados, el tomate, el chorizo entero, 30 ml de AOVE, sal y 1 L de agua (menos que en la receta: en la olla lenta no se evapora). 4 horas en alta (HIGH); a las 3 horas mira el caldo y la sal. Al servir, el chorizo en rodajas.",
+            "recipe": "lentejas-de-la-tia-ameli",
+            "text": "Lentejas de la tía Ameli en la olla lenta, 4 horas en alta."
+          },
+          {
+            "how": "Sin placa no hay cazo: mete 2 huevos enteros, con cáscara y bien lavados, dentro de las lentejas la última hora. Luego a agua fría y a la nevera, con cáscara.",
+            "text": "Huevos duros para el viernes."
+          }
+        ],
+        "title": "Lentejas en la olla lenta, 15 minutos",
+        "when": "Martes 8 · 9:30"
       }
     ],
     "servings": 2,
@@ -1576,8 +1549,8 @@
       }
     ],
     "start": "2026-12-05",
-    "summary": "Sábado, pollo al horno con granada para 5 (Javier, Karen, Ximena, Abril y la madre de Marcos) y salmón para Marcos. Domingo se adelantan la carne guisada y la crema de calabaza; el martes, festivo, lentejas. Lunes y miércoles Javier va a la oficina: Karen tiene táper. Raciones algo más pequeñas que las de las recetas.",
+    "summary": "Sin placa desde el sábado (error E05 31) hasta que pase el técnico, quizá el miércoles 9: todo con olla lenta y microondas con grill, sin tocar el horno. Carne guisada y lentejas en la olla lenta; cremas, verdura, pescado y huevos en el microondas.",
     "title": "Semana del 5 al 11 de diciembre",
-    "updatedAt": "2026-12-05T10:10:00.000Z"
+    "updatedAt": "2026-12-06T19:25:00.000Z"
   }
 }

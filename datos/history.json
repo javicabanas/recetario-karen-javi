@@ -460,5 +460,11 @@
     "date": "2026-12-05",
     "slot": "Comida",
     "text": "Solo Marcos: salmón al horno con el mismo glaseado de granada (12-14 minutos a 200 °C)"
+  },
+  "2026-12-06-comida-pollo-asado-y-croquetas-de-pollo-compradas-con-ensalada-de-l": {
+    "createdAt": "2026-12-06T18:05:09.287Z",
+    "date": "2026-12-06",
+    "slot": "Comida",
+    "text": "Pollo asado y croquetas de pollo compradas, con ensalada de lechuga, tomate y granada"
   }
 }

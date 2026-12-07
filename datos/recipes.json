@@ -1857,6 +1857,176 @@
     "title": "Carne guisada con vino tinto",
     "updatedAt": "2026-11-13T19:55:00+01:00"
   },
+  "carne-guisada-con-vino-tinto-en-olla-lenta": {
+    "equipment": [
+      "Olla lenta",
+      "Microondas con grill",
+      "Colador"
+    ],
+    "ingredients": [
+      {
+        "group": "Guiso",
+        "items": [
+          {
+            "name": "Morcillo o aguja de ternera",
+            "note": "en dados de 3 cm",
+            "qty": 650,
+            "unit": "g"
+          },
+          {
+            "name": "Panceta veteada",
+            "note": "en dados pequeños",
+            "qty": 100,
+            "unit": "g"
+          },
+          {
+            "name": "Harina",
+            "note": "1 cda colmada",
+            "qty": 15,
+            "unit": "g"
+          },
+          {
+            "name": "Cebolla",
+            "note": "1 mediana, picada",
+            "qty": 100,
+            "unit": "g"
+          },
+          {
+            "name": "Zanahoria",
+            "note": "en rodajas de 1 cm",
+            "qty": 200,
+            "unit": "g"
+          },
+          {
+            "name": "Chalotas",
+            "note": "peladas y enteras",
+            "qty": 150,
+            "unit": "g"
+          },
+          {
+            "name": "Vino tinto joven",
+            "qty": 300,
+            "unit": "ml"
+          },
+          {
+            "name": "Laurel",
+            "qty": 1,
+            "unit": "hoja"
+          },
+          {
+            "amount": "una pizca",
+            "name": "Nuez moscada"
+          },
+          {
+            "amount": "al gusto",
+            "name": "Sal y pimienta negra"
+          }
+        ]
+      },
+      {
+        "group": "Guarnición",
+        "items": [
+          {
+            "name": "Patata",
+            "note": "para las raciones del día",
+            "qty": 400,
+            "unit": "g"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "text": "Sin placa: la carne no se dora en la cocotte (opcional al grill del microondas), el vino baja de 500 a 300 ml y no lleva agua, porque la olla lenta no evapora; la salsa se reduce al final en el microondas en vez de en el guiso; chalotas en lugar de las cebollitas glaseadas; 650 g de carne para 4 raciones algo más pequeñas.",
+        "title": "Cambios respecto a la receta en cocotte"
+      },
+      {
+        "text": "8 horas en baja (LOW) o 5 horas en alta (HIGH). En baja la carne queda más jugosa; en alta, la zanahoria puede quedar más blanda.",
+        "title": "Alta o baja"
+      },
+      {
+        "text": "Mejora de un día para otro. 4 días en nevera; congela bien, sin la patata. Calienta tapada en el microondas 2-3 minutos, removiendo a la mitad.",
+        "title": "Conservación"
+      }
+    ],
+    "origin": "Proyecto Cocina y recetas · adaptación a olla lenta de la carne guisada con vino tinto (1080 recetas de cocina, Simone Ortega, n.º 731), 6 de diciembre de 2026",
+    "phases": [
+      {
+        "name": "La víspera o por la mañana",
+        "steps": [
+          {
+            "text": "Seca la carne con papel, salpimiéntala y rebózala en la harina. Pica la cebolla, corta la panceta en dados y la zanahoria en rodajas de 1 cm; pela las chalotas."
+          },
+          {
+            "text": "Opcional, para más sabor: la carne enharinada en una sola capa en una fuente apta para grill, bajo el grill del microondas, dándole la vuelta a la mitad, hasta que tome color.",
+            "timer": 540
+          },
+          {
+            "text": "Todo al recipiente de la olla: cebolla, zanahoria y chalotas abajo, y la carne y la panceta encima. Si lo dejas preparado la víspera, tapado a la nevera."
+          }
+        ]
+      },
+      {
+        "name": "Olla lenta",
+        "steps": [
+          {
+            "text": "Recipiente a la olla. Vierte el vino, añade el laurel, la nuez moscada y pimienta. Sin agua y sin sal todavía: la olla lenta no evapora y la verdura suelta su líquido. Tapa y en baja (LOW). No levantes la tapa: cada vez se pierden 15-20 minutos.",
+            "timer": 28800
+          },
+          {
+            "text": "Está cuando la carne se deshace al apretarla con un tenedor. Si aún ofrece resistencia, 1 hora más."
+          }
+        ]
+      },
+      {
+        "name": "Salsa y servicio",
+        "steps": [
+          {
+            "text": "Patata pelada y en dados, con 3 cucharadas de agua en un bol tapado, en el microondas a máxima potencia hasta que esté tierna.",
+            "timer": 420
+          },
+          {
+            "text": "Cuela el líquido de la olla a un bol ancho de cristal y redúcelo en el microondas, destapado y a máxima potencia, hasta que nape la cuchara. Sala ahora, al final, cuando ya está concentrado.",
+            "timer": 540
+          },
+          {
+            "text": "Devuelve la salsa a la carne y sirve en plato hondo con la patata. Lo que sobre, sin patata, en tápers: enfría destapado y a la nevera antes de 2 horas."
+          }
+        ]
+      }
+    ],
+    "protein": 33,
+    "servings": 4,
+    "servingsNote": "160 g de carne en crudo por persona",
+    "shopping": [
+      {
+        "detail": "Morcillo (jarrete) o aguja, con vetas de gelatina; pídela en dados de 3 cm. La carne magra de filete queda seca y fibrosa en la olla lenta.",
+        "item": "Carne"
+      },
+      {
+        "detail": "Tinto joven con cuerpo (garnacha, tempranillo) que te beberías. Ni reservas ni vino «para cocinar».",
+        "item": "Vino"
+      },
+      {
+        "detail": "Firmes y secas, sin brotes. Sustituyen a las cebollitas francesas, que no se encuentran fácilmente; también vale cebolla en gajos gruesos.",
+        "item": "Chalotas"
+      },
+      {
+        "detail": "En un trozo, curada y sin ahumar.",
+        "item": "Panceta"
+      }
+    ],
+    "short": "Carne guisada (olla lenta)",
+    "summary": "La carne guisada de siempre sin placa: todo crudo en la olla lenta, 8 horas en baja, y la salsa reducida al final en el microondas.",
+    "tags": [
+      "guiso",
+      "carne",
+      "plato único"
+    ],
+    "time": "8 h 30 min",
+    "title": "Carne guisada con vino tinto en olla lenta",
+    "updatedAt": "2026-12-06T19:20:00+01:00"
+  },
   "chilaquiles-verdes": {
     "equipment": [
       "Sartén De Buyer 28 cm",
