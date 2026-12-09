@@ -466,5 +466,18 @@
     "date": "2026-12-06",
     "slot": "Comida",
     "text": "Pollo asado y croquetas de pollo compradas, con ensalada de lechuga, tomate y granada"
+  },
+  "2026-12-07-cena-cena-india-a-domicilio-de-chai-indian-cuisine-sabadell-con-a": {
+    "createdAt": "2026-12-08T09:59:00.000Z",
+    "date": "2026-12-07",
+    "slot": "Cena",
+    "text": "Cena india a domicilio de Chai Indian Cuisine (Sabadell), con Abril: Chicken Biryani, Garlic Rice, Chicken Balti, Chicken Kadai, 2 naan y 2 kulcha de cebolla"
+  },
+  "2026-12-07-comida-carne-guisada-con-vino-tinto": {
+    "createdAt": "2026-12-08T10:00:53.891Z",
+    "date": "2026-12-07",
+    "recipe": "carne-guisada-con-vino-tinto",
+    "slot": "Comida",
+    "text": "Solo Karen: la ración de carne guisada del congelador; 2-3 minutos de microondas, tapada, removiendo a la mitad"
   }
 }

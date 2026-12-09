@@ -1327,22 +1327,8 @@
               }
             ],
             "slot": "Comida"
-          },
-          {
-            "items": [
-              {
-                "protein": 4,
-                "text": "Crema de calabaza y puerro hecha en el microondas (4 raciones; ver plan)"
-              },
-              {
-                "protein": 15,
-                "text": "La pechuga que sobró del pollo asado, desmigada por encima o en tosta"
-              }
-            ],
-            "slot": "Cena"
           }
-        ],
-        "night": "Carne guisada lista para la olla lenta (pasos 1-3 de la receta), tapada en la nevera."
+        ]
       },
       {
         "date": "2026-12-07",
@@ -1360,14 +1346,13 @@
           {
             "items": [
               {
-                "recipe": "carne-guisada-con-vino-tinto-en-olla-lenta",
-                "text": "Carne guisada en olla lenta (puesta a las 8:00), con judías verdes y patata al vapor en el microondas"
+                "protein": 30,
+                "text": "Cena india a domicilio de Chai Indian Cuisine (Sabadell), con Abril: Chicken Biryani, Garlic Rice, Chicken Balti, Chicken Kadai, 2 naan y 2 kulcha de cebolla"
               }
             ],
             "slot": "Cena"
           }
-        ],
-        "night": "2 raciones de carne guisada a la nevera, para el jueves."
+        ]
       },
       {
         "date": "2026-12-08",
@@ -1376,7 +1361,7 @@
             "items": [
               {
                 "recipe": "lentejas-de-la-tia-ameli",
-                "text": "Lentejas de la tía Ameli en la olla lenta (puestas a las 9:30), con ensalada de lechuga y tomate"
+                "text": "Lentejas de la tía Ameli, con ensalada de lechuga y tomate"
               }
             ],
             "slot": "Comida"
@@ -1385,13 +1370,17 @@
             "items": [
               {
                 "recipe": "revuelto-de-setas",
-                "text": "Revuelto de setas hecho en el microondas, con ensalada"
+                "text": "Revuelto de setas (si las setas siguen firmes; si no, tortilla francesa)"
+              },
+              {
+                "recipe": "crema-de-calabaza-y-puerro",
+                "text": "Crema de calabaza y puerro, hecha esta tarde"
               }
             ],
             "slot": "Cena"
           }
         ],
-        "night": "Muslos de pollo confitado del congelador a la nevera. Táper de lentejas para Karen y 1 ración al congelador."
+        "night": "Muslos de pollo confitado del congelador a la nevera. Táper de lentejas para Karen; 1 ración al congelador. 2 raciones de carne guisada a la nevera (jueves) y 2 al congelador."
       },
       {
         "date": "2026-12-09",
@@ -1410,12 +1399,12 @@
             "items": [
               {
                 "protein": 28,
-                "text": "Muslos de pollo confitado al grill del microondas: 2 minutos de microondas y 8-10 minutos de grill, piel arriba, hasta que cruja"
+                "text": "Muslos de pollo confitado (los 2 del congelador), con la piel dorada en sartén sin aceite (8-10 minutos a nivel 6, piel abajo), y ensalada"
               },
               {
                 "leftover": true,
                 "recipe": "crema-de-calabaza-y-puerro",
-                "text": "Crema de calabaza del domingo"
+                "text": "Crema de calabaza del martes"
               }
             ],
             "slot": "Cena"
@@ -1430,8 +1419,8 @@
             "items": [
               {
                 "leftover": true,
-                "recipe": "carne-guisada-con-vino-tinto-en-olla-lenta",
-                "text": "Carne guisada del lunes, con patata al vapor en el microondas"
+                "recipe": "carne-guisada-con-vino-tinto",
+                "text": "Carne guisada del martes, con patata cocida o las judías verdes si siguen bien"
               }
             ],
             "slot": "Comida"
@@ -1440,7 +1429,7 @@
             "items": [
               {
                 "protein": 26,
-                "text": "Bacalao desalado (280 g) al microondas con ajo: 40 ml de AOVE con 3 ajos laminados en fuente de cristal, 1 minuto; bacalao piel arriba, tapado, 3-4 minutos a 600-700 W; con ensalada de tomate"
+                "text": "Bacalao desalado (280 g) con ajos: 30 ml de AOVE y 3 ajos laminados a nivel 4 hasta que bailen; fuera los ajos, bacalao piel arriba 4 minutos a nivel 5, vuelta 3 minutos, y los ajos por encima; con ensalada de tomate"
               }
             ],
             "slot": "Cena"
@@ -1455,7 +1444,7 @@
             "items": [
               {
                 "recipe": "ensalada-de-garbanzos-con-bonito-y-huevo",
-                "text": "Ensalada de garbanzos con bonito y huevo (huevos duros hechos en la olla lenta el martes)"
+                "text": "Ensalada de garbanzos con bonito y huevo (huevos duros cocidos el martes)"
               }
             ],
             "slot": "Comida"
@@ -1464,7 +1453,7 @@
             "items": [
               {
                 "protein": 20,
-                "text": "Gambas al ajillo en el microondas: 40 ml de AOVE con 3 ajos y una guindilla, 1 minuto; gambas, 1-2 minutos más, removiendo; con ensalada"
+                "text": "Gambas rojas al ajillo (unos 100 g por persona): 40 ml de AOVE con 3 ajos y una guindilla a nivel 5 hasta que bailen, gambas 1-2 minutos a nivel 7; con ensalada"
               }
             ],
             "slot": "Cena"
@@ -1475,19 +1464,19 @@
     "end": "2026-12-11",
     "notes": [
       {
-        "text": "Error E05 31 desde el sábado; el técnico quizá pasa el miércoles 9. Hasta entonces, olla lenta y microondas con grill. El horno, mejor no usarlo hasta que el técnico revise la instalación. Si la placa vuelve antes, el menú sirve igual.",
-        "title": "Sin placa"
+        "text": "Error E05 31 del sábado al lunes; desde el martes funciona encendida, aunque apagada a veces da errores. Si vuelve a fallar, la carne guisada tiene versión en olla lenta.",
+        "title": "Placa"
       },
       {
-        "text": "Javier va a la oficina. Karen: carne guisada del congelador el lunes y lentejas el miércoles.",
-        "title": "Lunes y miércoles"
+        "text": "Javier va a la oficina. Karen come el táper de lentejas.",
+        "title": "Miércoles"
       },
       {
         "text": "Coméis menos de lo calculado: las cantidades van algo por debajo de las de las recetas.",
         "title": "Raciones"
       },
       {
-        "text": "Lo comprado el sábado (morcillo, panceta, chorizo, setas, calabaza, judías verdes, huevos) y la pechuga del pollo asado. Del congelador: carne guisada del 13 de noviembre, muslos de pollo confitado, bacalao y gambas.",
+        "text": "Lo comprado el sábado (morcillo, panceta, chorizo, setas, calabaza, huevos). Del congelador: muslos de pollo confitado, bacalao y gambas. De la despensa: lentejas, garbanzos, bonito y tomate.",
         "title": "Aprovechado"
       },
       {
@@ -1500,44 +1489,33 @@
       {
         "steps": [
           {
-            "how": "Ingredientes de la receta (puedes añadir el calabacín en dados). Calabaza, puerro y zanahoria en dados de 2 cm en un bol grande de cristal con 30 ml de AOVE, sal y 100 ml de agua; tapado con un plato, 15-18 minutos a máxima potencia, removiendo cada 5, hasta que se aplaste con un tenedor. Añade 300 ml de agua caliente y tritura. 2 raciones para hoy y 2 para el miércoles.",
-            "recipe": "crema-de-calabaza-y-puerro",
-            "text": "Crema de calabaza y puerro en el microondas, 4 raciones."
-          },
-          {
-            "how": "Pasos 1-3 de la receta (el dorado al grill es opcional). El recipiente, tapado, a la nevera.",
-            "recipe": "carne-guisada-con-vino-tinto-en-olla-lenta",
-            "text": "Carne guisada preparada para la olla lenta."
-          }
-        ],
-        "title": "Crema y carne para la olla, 45 minutos",
-        "when": "Domingo 6 · 20:00"
-      },
-      {
-        "steps": [
-          {
-            "how": "Paso 4 de la receta: vino, laurel, nuez moscada y pimienta, sin agua ni sal, 8 horas en baja. Por la noche, pasos 5-8: salsa reducida en el microondas y patata al vapor. Las judías verdes en trozos, con 3 cucharadas de agua y tapadas, 5-6 minutos de microondas.",
-            "recipe": "carne-guisada-con-vino-tinto-en-olla-lenta",
-            "text": "Carne guisada en la olla lenta, 8 horas en baja."
-          }
-        ],
-        "title": "Olla lenta, 5 minutos",
-        "when": "Lunes 7 · 8:00"
-      },
-      {
-        "steps": [
-          {
-            "how": "Todo crudo en la olla: lentejas lavadas, cebolla, zanahoria, ajo y pimiento picados, el tomate, el chorizo entero, 30 ml de AOVE, sal y 1 L de agua (menos que en la receta: en la olla lenta no se evapora). 4 horas en alta (HIGH); a las 3 horas mira el caldo y la sal. Al servir, el chorizo en rodajas.",
+            "how": "Receta tal cual, en la placa. Vigila el caldo a los 30 minutos (la última vez hubo que añadir unos 200 ml). 2 raciones para hoy, 1 táper para Karen mañana y 1 al congelador.",
             "recipe": "lentejas-de-la-tia-ameli",
-            "text": "Lentejas de la tía Ameli en la olla lenta, 4 horas en alta."
-          },
-          {
-            "how": "Sin placa no hay cazo: mete 2 huevos enteros, con cáscara y bien lavados, dentro de las lentejas la última hora. Luego a agua fría y a la nevera, con cáscara.",
-            "text": "Huevos duros para el viernes."
+            "text": "Lentejas de la tía Ameli, 4 raciones."
           }
         ],
-        "title": "Lentejas en la olla lenta, 15 minutos",
-        "when": "Martes 8 · 9:30"
+        "title": "Lentejas, 1 hora 20 minutos",
+        "when": "Martes 8 · 12:00"
+      },
+      {
+        "steps": [
+          {
+            "how": "Receta de cocotte con los 650 g de morcillo (el resto de ingredientes, igual) y chalotas en lugar de cebollitas. El morcillo lleva desde el sábado en la nevera: hazlo hoy sin falta; si huele raro o está pegajoso, no lo uses. Sin patata: la del jueves se cuece ese día. 2 raciones a la nevera para el jueves y 2 al congelador.",
+            "recipe": "carne-guisada-con-vino-tinto",
+            "text": "Carne guisada con vino tinto en la cocotte, 4 raciones."
+          },
+          {
+            "how": "Empiézala en el otro fuego cuando la carne ya esté tapada y guisando a nivel 2-3 (paso 7). 2 raciones para la cena de hoy y 2 para mañana.",
+            "recipe": "crema-de-calabaza-y-puerro",
+            "text": "Crema de calabaza y puerro para 4."
+          },
+          {
+            "how": "Mientras hierve la crema: 10 minutos en agua hirviendo a nivel 7 y a agua fría. Con cáscara, a la nevera.",
+            "text": "2 huevos duros para el viernes."
+          }
+        ],
+        "title": "Carne guisada y crema, 2 horas 45 minutos",
+        "when": "Martes 8 · 17:30"
       }
     ],
     "servings": 2,
@@ -1549,8 +1527,8 @@
       }
     ],
     "start": "2026-12-05",
-    "summary": "Sin placa desde el sábado (error E05 31) hasta que pase el técnico, quizá el miércoles 9: todo con olla lenta y microondas con grill, sin tocar el horno. Carne guisada y lentejas en la olla lenta; cremas, verdura, pescado y huevos en el microondas.",
+    "summary": "La placa estuvo estropeada del sábado al lunes y no se cocinó nada. Desde el martes 8, con la placa de vuelta: lentejas a mediodía y carne guisada y crema de calabaza por la tarde; el resto de la semana, platos rápidos con lo del congelador.",
     "title": "Semana del 5 al 11 de diciembre",
-    "updatedAt": "2026-12-06T19:25:00.000Z"
+    "updatedAt": "2026-12-08T10:15:00.000Z"
   }
 }
