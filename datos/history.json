@@ -479,5 +479,12 @@
     "recipe": "carne-guisada-con-vino-tinto",
     "slot": "Comida",
     "text": "Solo Karen: la ración de carne guisada del congelador; 2-3 minutos de microondas, tapada, removiendo a la mitad"
+  },
+  "2026-12-09-comida-lentejas-de-la-tia-ameli": {
+    "createdAt": "2026-12-09T16:21:38.404Z",
+    "date": "2026-12-09",
+    "recipe": "lentejas-de-la-tia-ameli",
+    "slot": "Comida",
+    "text": "Solo Karen: lentejas del martes; 2-3 minutos de microondas, tapadas"
   }
 }
