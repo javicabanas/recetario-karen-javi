@@ -1419,8 +1419,16 @@
             "items": [
               {
                 "leftover": true,
-                "recipe": "carne-guisada-con-vino-tinto",
-                "text": "Carne guisada del martes, con patata cocida o las judías verdes si siguen bien"
+                "recipe": "lentejas-de-la-tia-ameli",
+                "text": "Solo Javier: lentejas sobrantes, con el chorizo cocido aparte hoy"
+              },
+              {
+                "protein": 12,
+                "text": "Solo Karen: empanadillas de la madre de Marcos, recalentadas en sartén tapada a nivel 4, 4-5 minutos por cada lado"
+              },
+              {
+                "recipe": "ensalada-de-escarola-con-granada",
+                "text": "Solo Karen: ensalada de escarola con naranja y granada"
               }
             ],
             "slot": "Comida"
@@ -1428,14 +1436,18 @@
           {
             "items": [
               {
-                "protein": 26,
-                "text": "Bacalao desalado (280 g) con ajos: 30 ml de AOVE y 3 ajos laminados a nivel 4 hasta que bailen; fuera los ajos, bacalao piel arriba 4 minutos a nivel 5, vuelta 3 minutos, y los ajos por encima; con ensalada de tomate"
+                "recipe": "tortilla-de-patatas-betanzos-con-cebolla",
+                "text": "Para 3, con Abril: tortilla de patatas estilo Betanzos, con cebolla"
+              },
+              {
+                "recipe": "ensalada-de-tomate-con-arzua",
+                "text": "Ensalada de tomate con ajo y Arzúa-Ulloa, aliño en mortero"
               }
             ],
             "slot": "Cena"
           }
         ],
-        "night": "Gambas del congelador a la nevera (unos 200 g)."
+        "night": "Carne guisada (600 g de morcillo) hecha esta tarde: enfriar destapada como mucho 2 horas; 1 ración a la nevera para la cena de Karen de mañana y el resto al congelador (o 3 a la nevera si el sábado se come la carne guisada). El bacalao se queda en el congelador."
       },
       {
         "date": "2026-12-11",
@@ -1452,8 +1464,9 @@
           {
             "items": [
               {
-                "protein": 20,
-                "text": "Gambas rojas al ajillo (unos 100 g por persona): 40 ml de AOVE con 3 ajos y una guindilla a nivel 5 hasta que bailen, gambas 1-2 minutos a nivel 7; con ensalada"
+                "leftover": true,
+                "recipe": "carne-guisada-con-vino-tinto",
+                "text": "Solo Karen: una ración de la carne guisada del jueves; 2-3 minutos de microondas, tapada, removiendo a la mitad; con pan o una ensalada"
               }
             ],
             "slot": "Cena"
@@ -1482,6 +1495,14 @@
       {
         "text": "Comidas de 30-40 g por persona y cenas de 15-30 g.",
         "title": "Proteína"
+      },
+      {
+        "text": "El bacalao desalado (280 g) y las gambas siguen en el congelador: pasan al menú de la semana que viene. Sin horno hasta que lo cambien.",
+        "title": "Para la semana que viene"
+      },
+      {
+        "text": "Javier cena fuera (cena de empresa). Karen cena sola.",
+        "title": "Viernes"
       }
     ],
     "origin": "Proyecto Cocina y recetas · menú del 5 al 11 de diciembre de 2026",
@@ -1529,6 +1550,6 @@
     "start": "2026-12-05",
     "summary": "La placa estuvo estropeada del sábado al lunes y no se cocinó nada. Desde el martes 8, con la placa de vuelta: lentejas a mediodía y carne guisada y crema de calabaza por la tarde; el resto de la semana, platos rápidos con lo del congelador.",
     "title": "Semana del 5 al 11 de diciembre",
-    "updatedAt": "2026-12-08T10:15:00.000Z"
+    "updatedAt": "2026-12-10T19:10:00.000Z"
   }
 }

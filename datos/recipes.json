@@ -4090,6 +4090,142 @@
     "title": "Ensalada de garbanzos con bonito y huevo",
     "updatedAt": "2026-11-13T13:30:00+01:00"
   },
+  "ensalada-de-tomate-con-arzua": {
+    "equipment": [
+      "Mortero"
+    ],
+    "ingredients": [
+      {
+        "group": "Ensalada",
+        "items": [
+          {
+            "name": "Tomate",
+            "note": "3 medianos",
+            "qty": 450,
+            "unit": "g"
+          },
+          {
+            "name": "Queso Arzúa-Ulloa",
+            "note": "sin corteza",
+            "qty": 80,
+            "unit": "g"
+          }
+        ]
+      },
+      {
+        "group": "Aliño",
+        "items": [
+          {
+            "name": "Ajo",
+            "qty": 2,
+            "unit": "dientes"
+          },
+          {
+            "amount": "una pizca",
+            "name": "Sal gorda"
+          },
+          {
+            "name": "AOVE",
+            "qty": 40,
+            "unit": "ml"
+          },
+          {
+            "amount": "unas gotas",
+            "name": "Vinagre de Jerez",
+            "note": "opcional"
+          },
+          {
+            "amount": "al gusto",
+            "name": "Orégano y pimienta negra"
+          }
+        ]
+      },
+      {
+        "group": "Opcional",
+        "items": [
+          {
+            "amount": "un puñado",
+            "name": "Nueces o albahaca"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "text": "Quítale el germen central antes de machacarlo, o usa solo 1 diente.",
+        "title": "Si el ajo resulta fuerte"
+      },
+      {
+        "text": "Se monta en el momento. El aliño de mortero aguanta 1 día en la nevera en un tarro cerrado; sácalo un rato antes para que el aceite no esté espeso.",
+        "title": "Guardar"
+      },
+      {
+        "text": "Unos 10 g por ración: va bien como entrante o cena ligera. Para una cena completa, súmale un huevo cocido o una lata de ventresca.",
+        "title": "Proteína"
+      }
+    ],
+    "origin": "Proyecto Cocina y recetas · ensalada de casa con el aliño en mortero de Javier, 10 de diciembre de 2026",
+    "phases": [
+      {
+        "name": "Tomate",
+        "steps": [
+          {
+            "text": "Corta el tomate en rodajas de 1 cm y sálalo ligeramente 5 minutos antes de aliñarlo: suelta jugo y sabe más.",
+            "timer": 300
+          }
+        ]
+      },
+      {
+        "name": "Aliño en mortero",
+        "steps": [
+          {
+            "text": "Machaca los 2 dientes de ajo con la sal gorda en el mortero hasta que quede una pasta fina. La sal hace de abrasivo y deshace el ajo."
+          },
+          {
+            "text": "Ve añadiendo el AOVE poco a poco sin dejar de remover con la mano del mortero, para que se integre con la pasta. Si quieres, unas gotas de vinagre de Jerez al final."
+          }
+        ]
+      },
+      {
+        "name": "Montaje",
+        "steps": [
+          {
+            "text": "Corta el queso, sin corteza, en dados de 1 cm o en láminas finas."
+          },
+          {
+            "text": "Monta las rodajas de tomate, reparte el aliño por encima y pon el Arzúa. Termina con orégano y pimienta, y deja reposar 5 minutos antes de servir.",
+            "timer": 300
+          }
+        ]
+      }
+    ],
+    "protein": 10,
+    "servings": 2,
+    "servingsNote": "como entrante o cena ligera",
+    "shopping": [
+      {
+        "detail": "En diciembre, tomate de colgar, raf o en rama. Firme, que pese bastante y que huela en la parte del tallo. Guárdalo a temperatura ambiente, nunca en la nevera.",
+        "item": "Tomate"
+      },
+      {
+        "detail": "Cabezas duras y sin brote verde: el brote amarga y repite en crudo.",
+        "item": "Ajo"
+      },
+      {
+        "detail": "Con DOP, de pasta blanda y cremosa, color marfil. Alternativa: Tetilla o un queso fresco de vaca.",
+        "item": "Queso Arzúa-Ulloa"
+      }
+    ],
+    "short": "Tomate con Arzúa",
+    "summary": "Tomate en rodajas con un aliño de ajo machacado en mortero con sal y aceite, y dados de queso Arzúa-Ulloa por encima. Sin fuego, en 15 minutos.",
+    "tags": [
+      "ensalada",
+      "verdura"
+    ],
+    "time": "15 min",
+    "title": "Ensalada de tomate con ajo y Arzúa-Ulloa",
+    "updatedAt": "2026-12-10T20:10:00+01:00"
+  },
   "fabada-asturiana": {
     "equipment": [
       "Cocotte Le Creuset",
@@ -9308,6 +9444,182 @@
     "time": "35 min",
     "title": "Torta de milanesa estilo Tlaxcala",
     "updatedAt": "2026-12-02T12:00:00+01:00"
+  },
+  "tortilla-de-patatas-betanzos-con-cebolla": {
+    "equipment": [
+      "Sartén antiadherente 24 cm",
+      "Segunda sartén para la cebolla",
+      "Inducción"
+    ],
+    "ingredients": [
+      {
+        "group": "Cebolla",
+        "items": [
+          {
+            "name": "Cebolla",
+            "note": "dulce, en juliana fina",
+            "qty": 150,
+            "unit": "g"
+          },
+          {
+            "name": "AOVE",
+            "qty": 40,
+            "unit": "ml"
+          },
+          {
+            "amount": "una pizca",
+            "name": "Sal"
+          }
+        ]
+      },
+      {
+        "group": "Patata y huevo",
+        "items": [
+          {
+            "name": "Patata",
+            "note": "Agria o Kennebec",
+            "qty": 450,
+            "unit": "g"
+          },
+          {
+            "name": "AOVE",
+            "note": "para confitar; se recupera casi todo",
+            "qty": 250,
+            "unit": "ml"
+          },
+          {
+            "name": "Huevos L",
+            "note": "camperos, muy frescos",
+            "qty": 6,
+            "unit": "ud"
+          },
+          {
+            "amount": "al gusto",
+            "name": "Sal"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "text": "La de Betanzos lleva solo patata, huevo y sal, y se sirve muy poco cuajada. Esta añade cebolla pochada, que la hace más dulce y jugosa.",
+        "title": "Estilo Betanzos"
+      },
+      {
+        "text": "La cebolla suelta agua y azúcar: enfría el aceite, la patata se cuece en vez de confitarse y el azúcar se pega y se dora antes de tiempo. Además cada una pide su tiempo: la cebolla, fuego suave y largo hasta quedar melosa; la patata, algo más de fuego y menos rato.",
+        "title": "Por qué en dos sartenes"
+      },
+      {
+        "text": "Con el interior casi líquido el huevo no llega a cocerse del todo. Usa huevos muy frescos y guardados en la nevera, y cómela al momento, sin guardar sobras. Si a la mesa se sienta alguien embarazada, un niño pequeño, una persona mayor o alguien con las defensas bajas, dale 1 minuto más por cada cara para que cuaje entera.",
+        "title": "Huevo poco cuajado"
+      },
+      {
+        "text": "Vuelve a meterla en la sartén y recógela con la espátula: en una tortilla tan jugosa no se nota.",
+        "title": "Si se rompe al darle la vuelta"
+      },
+      {
+        "text": "Colado y en un tarro, sirve para 2 o 3 frituras más. No se congela la tortilla.",
+        "title": "Aceite sobrante"
+      }
+    ],
+    "origin": "Proyecto Cocina y recetas · cena del 10 de diciembre de 2026",
+    "phases": [
+      {
+        "name": "Confitar (dos sartenes a la vez)",
+        "steps": [
+          {
+            "text": "Pela la patata, sécala y córtala en láminas finas de 2-3 mm (mandolina o cuchillo). Sálala. Cebolla en juliana fina."
+          },
+          {
+            "level": "3",
+            "text": "**Cebolla**, en la sartén pequeña, con 40 ml de AOVE y una pizca de sal: **pochar** a fuego suave, removiendo de vez en cuando, hasta que esté melosa y dorada clara, sin quemarse. Empézala primero: tarda más.",
+            "timer": 1680
+          },
+          {
+            "level": "5",
+            "text": "**Patata**, en la sartén de 24 cm con 250 ml de AOVE: cuando unas burbujas finas suban alrededor de una lámina de prueba (unos 3 minutos), añade la patata; tiene que quedar cubierta.",
+            "timer": 180
+          },
+          {
+            "level": "4-5",
+            "text": "**Confitar** la patata: que se cueza en el aceite a borbotón suave, sin dorarse. Remueve de vez en cuando con cuidado. Está cuando una lámina se rompe al apretarla con la espátula.",
+            "timer": 1080
+          },
+          {
+            "text": "Escurre la patata en un colador sobre un bol y la cebolla aparte. Cuela el aceite y guárdalo; deja solo 15 ml en la sartén de 24 cm."
+          }
+        ]
+      },
+      {
+        "name": "Mezclar",
+        "steps": [
+          {
+            "text": "Casca los huevos en un bol grande con una pizca de sal y bátelos **poco**, solo hasta romper las yemas: hebras de clara a la vista es lo que se busca."
+          },
+          {
+            "text": "Añade la patata y la cebolla aún calientes, aplasta algunas láminas con el tenedor y deja reposar 5 minutos: el calor empieza a cuajar el huevo por dentro y la mezcla se liga.",
+            "timer": 300
+          }
+        ]
+      },
+      {
+        "name": "Cuajar",
+        "steps": [
+          {
+            "level": "7",
+            "text": "Sartén con los 15 ml de aceite muy caliente. Echa la mezcla, remueve 10 segundos en el centro y despega los bordes con la espátula para darles forma.",
+            "timer": 30
+          },
+          {
+            "level": "6",
+            "text": "Cuaja la primera cara sin tocarla. La superficie debe seguir líquida.",
+            "timer": 60
+          },
+          {
+            "text": "**Darle la vuelta**: plato llano más grande que la sartén encima, una mano firme sobre el plato y gira de golpe, sin dudar. Desliza la tortilla de nuevo en la sartén."
+          },
+          {
+            "level": "6",
+            "text": "Segunda cara, y fuera. Al tocar el centro debe ceder: el interior queda casi líquido.",
+            "timer": 40
+          },
+          {
+            "text": "Al plato y a la mesa enseguida, sin reposar: se sigue cuajando sola."
+          }
+        ]
+      }
+    ],
+    "protein": 17,
+    "servings": 3,
+    "servingsNote": "2 huevos por persona, algo menos de patata que la tortilla clásica",
+    "shopping": [
+      {
+        "detail": "Agria o Kennebec (la gallega de Bergantiños, si la encuentras): harinosa, aguanta el confitado y se deshace un poco en el huevo. Firmes, sin brotes ni zonas verdes. Alternativa: Monalisa, que queda más entera.",
+        "item": "Patata"
+      },
+      {
+        "detail": "Dulce (de Fuentes de Ebro o cebolla blanca dulce): pesada para su tamaño, piel seca y brillante, sin brotes. Una cebolla mediana basta.",
+        "item": "Cebolla"
+      },
+      {
+        "detail": "Camperos o ecológicos, categoría A, con la fecha de puesta más reciente que haya: aquí el huevo queda poco cuajado, así que la frescura es lo más importante. Al cascarlos, la yema abombada y la clara recogida.",
+        "item": "Huevos"
+      },
+      {
+        "detail": "AOVE suave (arbequina u hojiblanca): un picual muy intenso tapa el sabor del huevo. Se cuela y se reutiliza para otra fritura.",
+        "item": "Aceite"
+      }
+    ],
+    "short": "Tortilla Betanzos",
+    "summary": "Patata confitada sola y cebolla pochada aparte hasta quedar melosa, huevo apenas batido y cuajado mínimo: por fuera hecha y por dentro jugosa, casi líquida.",
+    "tags": [
+      "huevo",
+      "cena",
+      "gallega"
+    ],
+    "time": "50 min",
+    "title": "Tortilla de patatas estilo Betanzos, con cebolla",
+    "updatedAt": "2026-12-10T18:05:00+01:00"
   },
   "tostas-de-escalivada-con-ventresca": {
     "equipment": [

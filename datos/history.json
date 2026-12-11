@@ -486,5 +486,25 @@
     "recipe": "lentejas-de-la-tia-ameli",
     "slot": "Comida",
     "text": "Solo Karen: lentejas del martes; 2-3 minutos de microondas, tapadas"
+  },
+  "2026-12-10-comida-ensalada-de-escarola-con-granada": {
+    "createdAt": "2026-12-10T16:57:26.015Z",
+    "date": "2026-12-10",
+    "recipe": "ensalada-de-escarola-con-granada",
+    "slot": "Comida",
+    "text": "Solo Karen: ensalada de escarola con naranja y granada"
+  },
+  "2026-12-10-comida-lentejas-de-la-tia-ameli": {
+    "createdAt": "2026-12-10T16:57:10.757Z",
+    "date": "2026-12-10",
+    "recipe": "lentejas-de-la-tia-ameli",
+    "slot": "Comida",
+    "text": "Solo Javier: lentejas sobrantes, con el chorizo cocido aparte hoy"
+  },
+  "2026-12-10-comida-solo-karen-empanadillas-de-la-madre-de-marcos-recalentadas-e": {
+    "createdAt": "2026-12-10T16:57:23.753Z",
+    "date": "2026-12-10",
+    "slot": "Comida",
+    "text": "Solo Karen: empanadillas de la madre de Marcos, recalentadas en sartén tapada a nivel 4, 4-5 minutos por cada lado"
   }
 }
