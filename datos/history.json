@@ -506,5 +506,18 @@
     "date": "2026-12-10",
     "slot": "Comida",
     "text": "Solo Karen: empanadillas de la madre de Marcos, recalentadas en sartén tapada a nivel 4, 4-5 minutos por cada lado"
+  },
+  "2026-12-11-comida-ensalada-de-granada": {
+    "createdAt": "2026-12-11T17:20:00.000Z",
+    "date": "2026-12-11",
+    "slot": "Comida",
+    "text": "Ensalada de granada"
+  },
+  "2026-12-11-comida-lentejas-de-la-tia-ameli": {
+    "createdAt": "2026-12-11T17:20:00.000Z",
+    "date": "2026-12-11",
+    "recipe": "lentejas-de-la-tia-ameli",
+    "slot": "Comida",
+    "text": "Las lentejas que sobraban"
   }
 }
