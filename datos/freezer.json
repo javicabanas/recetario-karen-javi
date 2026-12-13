@@ -4,7 +4,7 @@
     "date": "2026-11-15",
     "place": "congelador",
     "servings": 2,
-    "text": "Muslos de pollo confitado (2 ud, 314 g)"
+    "text": "Muslos de pollo crudos con piel (2 ud, 314 g)"
   },
   "2026-11-19-aceite-de-sesamo": {
     "createdAt": "2026-11-19T17:30:00+01:00",
@@ -264,6 +264,62 @@
     "place": "despensa",
     "servings": 1,
     "text": "Vinagre de Jerez"
+  },
+  "2026-12-12-arroz-bomba-calasparra": {
+    "createdAt": "2026-12-12T12:15:00+01:00",
+    "date": "2026-12-12",
+    "place": "despensa",
+    "servings": 1,
+    "text": "Arroz bomba D.O. Calasparra (saco de tela, casi vacío)"
+  },
+  "2026-12-12-calamares-rebozados": {
+    "createdAt": "2026-12-12T11:40:00+01:00",
+    "date": "2026-12-12",
+    "place": "congelador",
+    "servings": 1,
+    "text": "Anillas de calamar rebozadas (bolsa)"
+  },
+  "2026-12-12-chalotas": {
+    "createdAt": "2026-12-12T12:20:00+01:00",
+    "date": "2026-12-12",
+    "place": "despensa",
+    "servings": 1,
+    "text": "Chalotas"
+  },
+  "2026-12-12-fideo-fino": {
+    "createdAt": "2026-12-12T11:45:00+01:00",
+    "date": "2026-12-12",
+    "place": "despensa",
+    "servings": 1,
+    "text": "Fideo fino (tarro grande)"
+  },
+  "2026-12-12-fideo-gallo-n2": {
+    "createdAt": "2026-12-12T11:45:00+01:00",
+    "date": "2026-12-12",
+    "place": "despensa",
+    "servings": 1,
+    "text": "Fideo Gallo n.º 2 (450 g, abierto)"
+  },
+  "2026-12-12-guisante-fino": {
+    "createdAt": "2026-12-12T11:40:00+01:00",
+    "date": "2026-12-12",
+    "place": "congelador",
+    "servings": 1,
+    "text": "Guisante fino congelado (bolsa de 300 g)"
+  },
+  "2026-12-12-maicena": {
+    "createdAt": "2026-12-12T11:42:00+01:00",
+    "date": "2026-12-12",
+    "place": "despensa",
+    "servings": 1,
+    "text": "Maicena"
+  },
+  "2026-12-12-sal-gorda": {
+    "createdAt": "2026-12-12T11:45:00+01:00",
+    "date": "2026-12-12",
+    "place": "despensa",
+    "servings": 1,
+    "text": "Sal gorda"
   },
   "mwzjewul-mvsze3": {
     "createdAt": "2026-11-27T22:12:49.485Z",

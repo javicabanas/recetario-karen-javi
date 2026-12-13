@@ -8723,6 +8723,132 @@
     "title": "Revuelto de setas con ensalada",
     "updatedAt": "2026-11-13T13:30:00+01:00"
   },
+  "salmon-a-la-plancha-con-lima": {
+    "equipment": [
+      "Sartén De Buyer 28 cm",
+      "Espátula",
+      "Inducción"
+    ],
+    "ingredients": [
+      {
+        "group": "Salmón",
+        "items": [
+          {
+            "name": "Lomos de salmón (con piel, de unos 2,5 cm de grosor)",
+            "qty": 300,
+            "unit": "g"
+          },
+          {
+            "name": "AOVE",
+            "qty": 10,
+            "unit": "ml"
+          },
+          {
+            "amount": "al gusto",
+            "name": "Sal fina"
+          }
+        ]
+      },
+      {
+        "group": "Al servir",
+        "items": [
+          {
+            "name": "Lima",
+            "note": "en gajos",
+            "qty": 1,
+            "unit": "ud"
+          },
+          {
+            "amount": "al gusto",
+            "name": "Sal en escamas"
+          },
+          {
+            "amount": "un poco",
+            "name": "Perejil",
+            "note": "picado"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "text": "Si los lomos son más gruesos de 3 cm, 1 minuto más por la cara de la piel. Si son finos (cola), 3 minutos + 1.",
+        "title": "Punto"
+      },
+      {
+        "text": "Para darle más gracia: el refrito de ajo del rape a la plancha (ajo laminado a nivel 3 en la misma sartén, el vinagre fuera del fuego) por encima.",
+        "title": "Con refrito"
+      },
+      {
+        "text": "A Karen no le gusta el salmón: es plato para invitados (Marcos, pescetariano).",
+        "title": "Gustos de casa"
+      },
+      {
+        "text": "Proyecto Cocina y recetas · comida del sábado 12 de diciembre de 2026, para Marcos, cuando no hubo rape.",
+        "title": "Origen"
+      }
+    ],
+    "origin": "Proyecto Cocina y recetas · comida del sábado 12 de diciembre de 2026",
+    "phases": [
+      {
+        "name": "Preparación",
+        "steps": [
+          {
+            "text": "Saca el salmón de la nevera 30 minutos antes: frío del centro, se pasa por fuera antes de hacerse por dentro.",
+            "timer": 1800
+          },
+          {
+            "text": "Sécalo muy bien con papel por todas las caras, sobre todo la piel. Sala justo antes de cocinarlo: si se sala antes, suelta agua."
+          }
+        ]
+      },
+      {
+        "name": "Plancha",
+        "steps": [
+          {
+            "level": "8",
+            "text": "Precalienta la sartén en seco hasta que una gota de agua ruede por la superficie sin evaporarse.",
+            "timer": 150
+          },
+          {
+            "level": "7",
+            "text": "10 ml de AOVE y el salmón con la piel abajo. Presiona con la espátula los primeros 30 segundos para que la piel no se encoja y se dore por igual; luego no lo toques. Está listo para dar la vuelta cuando el color opaco ha subido dos tercios por el lateral. Sin piel: 3 minutos.",
+            "timer": 270
+          },
+          {
+            "level": "7",
+            "text": "Dale la vuelta y termina por la otra cara. Tiene que quedar rosado en el centro: pasado, se seca.",
+            "timer": 105
+          },
+          {
+            "text": "Al plato con la piel arriba, para que siga crujiente. Unas gotas de lima, sal en escamas y perejil picado."
+          }
+        ]
+      }
+    ],
+    "protein": 30,
+    "servings": 2,
+    "servingsNote": "unos 150 g de salmón por persona",
+    "shopping": [
+      {
+        "detail": "Lomo de la parte central, de grosor parejo (2,5-3 cm) y con piel: se hace por igual y la piel protege la carne. Carne naranja brillante, firme, sin láminas que se separen ni manchas pardas; sin líquido en la bandeja. Si es de pescadería, pide que le quiten las espinas.",
+        "item": "Salmón"
+      },
+      {
+        "detail": "Pesada para su tamaño y de piel fina y lisa: tiene más zumo. Alternativa: limón.",
+        "item": "Lima"
+      }
+    ],
+    "short": "Salmón plancha",
+    "summary": "Lomos de salmón marcados en sartén de hierro muy caliente, con la piel crujiente y el centro rosado; con lima, sal en escamas y perejil.",
+    "tags": [
+      "pescado",
+      "plancha"
+    ],
+    "time": "15 min",
+    "title": "Salmón a la plancha con lima",
+    "updatedAt": "2026-12-12T11:20:00.000Z"
+  },
   "sofrito-de-tomate": {
     "equipment": [
       "Sartén 24-28 cm",

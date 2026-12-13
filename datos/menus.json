@@ -1552,21 +1552,200 @@
     "days": [
       {
         "date": "2026-12-12",
-        "errand": "Por la mañana, en la pescadería: una cola de rape de 600-700 g, limpia (unos 350 g de lomo). Y un limón.",
+        "errand": "El Corte Inglés: toda la lista «Compra Súper». Para Marcos, salmón en bandeja (la pescadería tenía mucha cola).",
         "meals": [
           {
             "items": [
+              {
+                "protein": 6,
+                "text": "Entremés para todos: la escalivada de la nevera (con un hilo de AOVE y sal en escamas) y las empanadillas de la madre de Marcos, recalentadas en sartén tapada a nivel 4, 4-5 minutos por cada lado"
+              },
               {
                 "leftover": true,
                 "recipe": "carne-guisada-con-vino-tinto",
                 "text": "Para 3 (Javier, Karen y Ximena): carne guisada con vino tinto ya hecha; recalentar en cazuela tapada a nivel 3, 10-15 minutos, removiendo de vez en cuando"
               },
               {
-                "recipe": "fritos-de-pixin",
-                "text": "Para Marcos (y para Ximena si no le apetece la carne): fritos de pixín, 2 raciones (350 g de rape limpio, 2 huevos, 80 g de harina). Cazo de 20 cm con 3 cm de aceite (unos 700 ml); fríelo justo antes de servir, en 3 tandas. Si sobra, al táper para llevárselo"
+                "recipe": "salmon-a-la-plancha-con-lima",
+                "text": "Para Marcos (y para Ximena si no le apetece la carne): salmón a la plancha con lima"
               }
             ],
             "slot": "Comida"
+          },
+          {
+            "items": [
+              {
+                "recipe": "crema-de-calabaza-y-puerro",
+                "text": "Crema de calabaza y puerro, hecha esta tarde con la media calabaza y los 2 puerros más gruesos"
+              },
+              {
+                "protein": 16,
+                "text": "Tosta de ventresca con huevo duro picado (1 huevo por persona)"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ],
+        "night": "Fumet de pescado (400 ml) y unos 100 g de gambas del congelador a la nevera, para el arroz de mañana."
+      },
+      {
+        "date": "2026-12-13",
+        "meals": [
+          {
+            "items": [
+              {
+                "recipe": "arroz-a-banda",
+                "text": "Arroz a banda para 2 (mitad de la receta): 180 g de arroz bomba, 200 g de sepia, 100 g de gambas, los 400 ml de fumet del congelador + 200 ml de agua, y 1 cdta rasa de carne de pimiento choricero en lugar de las ñoras"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
+                "recipe": "revuelto-de-setas",
+                "text": "Revuelto de setas (las dos bandejas Laumont) con ensalada de lechuga, tomate y pepino"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ],
+        "night": "Muslos de pollo (los 314 g del congelador) a la nevera, para el martes."
+      },
+      {
+        "date": "2026-12-14",
+        "meals": [
+          {
+            "items": [
+              {
+                "leftover": true,
+                "recipe": "albondigas-en-salsa",
+                "text": "Albóndigas en salsa del domingo, con arroz blanco recién hecho"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
+                "leftover": true,
+                "recipe": "sopa-de-verduras",
+                "text": "Sopa de verduras del domingo, con fideo"
+              },
+              {
+                "protein": 13,
+                "text": "Tortilla francesa (2 huevos por persona)"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ],
+        "night": "Solomillo de cerdo (300 g) del congelador a la nevera, para mañana."
+      },
+      {
+        "date": "2026-12-15",
+        "meals": [
+          {
+            "items": [
+              {
+                "recipe": "pollo-guisado-con-cerveza-y-cebolla",
+                "text": "Pollo guisado con cerveza y cebolla, 3 raciones (los 314 g del congelador + 600 g comprados): con chalotas de la despensa en lugar de cebolla (unos 350 g, en rodajas de 3 mm), y 300 ml de cerveza. 2 para hoy con arroz blanco y 1 táper para Karen el viernes"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
+                "protein": 30,
+                "text": "Solomillo de cerdo a la plancha (300 g, en medallones de 3 cm; sartén precalentada a nivel 8, 2-3 minutos por cara a nivel 7, reposo 3 minutos) con calabacín, pimiento verde y cebolleta dulce en tiras salteados 6-7 minutos a nivel 7, sal al final"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ],
+        "night": "Bacalao desalado (280 g) del congelador a la nevera, en un colador sobre un plato."
+      },
+      {
+        "date": "2026-12-16",
+        "meals": [
+          {
+            "items": [
+              {
+                "protein": 26,
+                "recipe": "rape-a-la-plancha-con-refrito-de-ajo",
+                "text": "Bacalao desalado del congelador a la plancha con refrito de ajo, patata y guisantes (el método del rape): bien seco, piel abajo 3-4 minutos a nivel 7 sin tocarlo, vuelta 2 minutos; guisantes del congelador"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
+                "recipe": "alcachofas-salteadas-con-huevo-escalfado",
+                "text": "Alcachofas salteadas con huevo escalfado (las 2 de casa + 3 compradas), con lima en lugar de limón"
+              },
+              {
+                "leftover": true,
+                "recipe": "sopa-de-verduras",
+                "text": "Lo que queda de la sopa de verduras"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "meals": [
+          {
+            "items": [
+              {
+                "leftover": true,
+                "recipe": "albondigas-en-salsa",
+                "text": "Solo Karen (Javier come en la oficina): táper de albóndigas; 2-3 minutos de microondas, tapadas, removiendo a la mitad"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
+                "protein": 20,
+                "text": "Ensalada de lechuga y tomate con bonito en aceite, huevo duro (1 por persona) y granada"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ],
+        "night": "Crema de calabaza del congelador y unos 200 g de gambas a la nevera, para mañana."
+      },
+      {
+        "date": "2026-12-18",
+        "meals": [
+          {
+            "items": [
+              {
+                "leftover": true,
+                "recipe": "pollo-guisado-con-cerveza-y-cebolla",
+                "text": "Solo Karen (Javier come en la oficina): táper de pollo guisado del martes; 3 minutos de microondas, tapado, con un chorrito de agua"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
+                "protein": 20,
+                "text": "Gambas rojas a la plancha con ajo y perejil (unos 100 g por persona; sartén muy caliente, 1-2 minutos a nivel 8)"
+              },
+              {
+                "leftover": true,
+                "recipe": "crema-de-calabaza-y-puerro",
+                "text": "Crema de calabaza y puerro del sábado, del congelador"
+              }
+            ],
+            "slot": "Cena"
           }
         ]
       }
@@ -1582,15 +1761,85 @@
         "title": "Sin horno"
       },
       {
-        "text": "El bacalao desalado (280 g) se queda en el congelador para la semana.",
-        "title": "Congelador"
+        "text": "Javier come en la oficina: Karen tiene táper (albóndigas el jueves, pollo guisado el viernes).",
+        "title": "Jueves y viernes"
+      },
+      {
+        "text": "De casa: calabaza, puerros, zanahorias, calabacín, pimiento verde, cebolleta, setas, lechuga, tomates, pepino, alcachofas, limas, granadas, escalivada, empanadillas y carne de pimiento choricero. Del congelador: muslos, carne picada de añojo, fumet, gambas, bacalao, solomillo y guisantes. De la despensa: fideo, bonito, ventresca, tomate de lata, maicena.",
+        "title": "Aprovechado"
+      },
+      {
+        "text": "Si sobra crema de calabaza el sábado y queda 1 ración de albóndigas el domingo, apúntalas en «Despensa y congelador».",
+        "title": "Al congelador"
+      },
+      {
+        "text": "Coméis menos de lo calculado: las cantidades van algo por debajo de las de las recetas.",
+        "title": "Raciones"
+      },
+      {
+        "text": "Comidas de 30-40 g por persona y cenas de 15-30 g.",
+        "title": "Proteína"
       }
     ],
-    "origin": "Proyecto Cocina y recetas · comida del sábado 12 de diciembre de 2026",
+    "origin": "Proyecto Cocina y recetas · menú del 12 al 18 de diciembre de 2026",
+    "prep": [
+      {
+        "steps": [
+          {
+            "text": "El Corte Inglés: toda la lista «Compra Súper», y salmón para Marcos."
+          }
+        ],
+        "title": "Compra",
+        "when": "Sábado 12 · mañana"
+      },
+      {
+        "steps": [
+          {
+            "how": "Receta tal cual, con lo de casa: toda la media calabaza (unos 500 g limpia), los 2 puerros más gruesos (lo blanco y lo verde tierno) y 2 zanahorias; agua hasta dos tercios de la altura de las verduras. 2 raciones para la cena; lo que sobre, frío, al congelador para el viernes.",
+            "recipe": "crema-de-calabaza-y-puerro",
+            "text": "Crema de calabaza y puerro, unas 3 raciones."
+          },
+          {
+            "how": "4 huevos L en agua hirviendo a nivel 9; al volver a hervir, nivel 6 y 10 minutos. A agua con hielo 5 minutos. 2 para la tosta de hoy; 2 sin pelar a la nevera, para el jueves.",
+            "text": "Huevos duros para la cena y el jueves."
+          }
+        ],
+        "title": "Crema para esta noche y el viernes, 45 minutos",
+        "when": "Sábado 12 · 17:30"
+      },
+      {
+        "steps": [
+          {
+            "how": "Receta con estos cambios: carne de 200 g de añojo (del congelador, descongelada el sábado por la noche en la nevera) + 400 g de cerdo; 45 ml de agua o leche en vez del vino blanco; 1 cdta de carne de pimiento choricero con el tomate (paso 5). 2 raciones para el lunes, 1 táper para Karen el jueves y 1 al congelador.",
+            "recipe": "albondigas-en-salsa",
+            "text": "Albóndigas en salsa, 4 raciones."
+          },
+          {
+            "how": "Empiézala en el otro fuego cuando las albóndigas estén en el paso 8 (tapadas a nivel 3). Cambios: sin acelgas; los 2 puerros que quedan, las zanahorias que quedan, 1 calabacín y patata. Sin fideo: el fideo solo al servir. 2 raciones para el lunes y el resto para el miércoles.",
+            "recipe": "sopa-de-verduras",
+            "text": "Sopa de verduras para 4."
+          },
+          {
+            "how": "Mitad de la receta: 180 g de arroz bomba, 200 g de sepia, 100 g de gamba, 600 ml de caldo (los 400 ml de fumet + 200 ml de agua; pruébalo de sal antes) y 100 g de tomate de lata. En la salmorreta, 1 cdta rasa de carne de pimiento choricero en lugar de las ñoras (entra con el pimentón, 10 segundos). Con media cantidad, el paso 9 son 7 minutos y el 10, 6-7.",
+            "recipe": "arroz-a-banda",
+            "text": "Arroz a banda para comer, a las 13:00."
+          }
+        ],
+        "title": "Albóndigas y sopa, 1 hora 30 minutos; arroz a las 13:00",
+        "when": "Domingo 13 · 10:30"
+      }
+    ],
     "servings": 2,
+    "shopping": [
+      {
+        "what": "Muslos y contramuslos de pollo (600 g), carne picada de cerdo (400 g), sepia limpia (200 g), huevos L (18), patata Monalisa (700 g), alcachofas (3), arroz bomba (180 g), arroz redondo (300 g) y cerveza rubia (200 ml). Y salmón en bandeja para Marcos.",
+        "when": "Sábado 12",
+        "where": "El Corte Inglés"
+      }
+    ],
     "start": "2026-12-12",
-    "summary": "De momento solo la comida del sábado con Ximena y Marcos. El resto de la semana, pendiente de planificar.",
+    "summary": "Sábado con Ximena y Marcos. Domingo se adelantan albóndigas y sopa y se hace arroz a banda. Se gastan primero la calabaza, los puerros y las setas. Sin horno. Jueves y viernes Javier come en la oficina: Karen tiene táper.",
     "title": "Semana del 12 al 18 de diciembre",
-    "updatedAt": "2026-12-11T17:22:00.000Z"
+    "updatedAt": "2026-12-12T11:20:00.000Z"
   }
 }
