@@ -29,6 +29,7 @@
           },
           {
             "name": "Vino blanco seco",
+            "note": "o agua o leche",
             "qty": 45,
             "unit": "ml"
           },
@@ -119,7 +120,7 @@
         "name": "Masa",
         "steps": [
           {
-            "text": "En un bol, el huevo batido con el ajo, el perejil, los 45 ml de vino blanco, el pan rallado y la sal. Añade la carne y mezcla con la mano lo justo para que quede uniforme: amasada de más, la albóndiga queda prieta."
+            "text": "En un bol, el huevo batido con el ajo, el perejil, los 45 ml de vino blanco (si no hay, la misma cantidad de agua o de leche), el pan rallado y la sal. Añade la carne y mezcla con la mano lo justo para que quede uniforme: amasada de más, la albóndiga queda prieta."
           },
           {
             "text": "Con las manos mojadas, forma unas 20 bolas de 35 g (como una nuez grande). Pásalas por harina y sacude el exceso."
@@ -151,7 +152,7 @@
           },
           {
             "level": "9",
-            "text": "Vierte 350 ml de agua, sal y lleva a hervor. Pasa la salsa a un vaso y tritúrala con la batidora."
+            "text": "Vierte 350 ml del agua directamente en la sartén, sobre el sofrito de cebolla, pimiento y tomate; sala y lleva a hervor, rascando el fondo. Pasa todo, agua incluida, a un vaso alto y tritúralo con la batidora hasta que quede fino: esa es la salsa. Los otros 50 ml de agua son para el azafrán del paso siguiente."
           },
           {
             "text": "Tuesta las hebras de azafrán 10 segundos en la sartén vacía y templada, deshazlas con los dedos sobre los 50 ml de agua restantes, calientes, y añádelo a la salsa."
@@ -202,7 +203,7 @@
     ],
     "time": "1 h",
     "title": "Albóndigas en salsa",
-    "updatedAt": "2026-11-22T12:52:00+01:00"
+    "updatedAt": "2026-12-13T19:40:00.000Z"
   },
   "alcachofas-salteadas-con-huevo-escalfado": {
     "equipment": [
@@ -686,6 +687,225 @@
     "time": "50 min",
     "title": "Arroz a banda",
     "updatedAt": "2026-11-13T13:50:00+01:00"
+  },
+  "arroz-a-banda-de-gambas": {
+    "equipment": [
+      "Paellera 36 cm",
+      "Cazo",
+      "Inducción"
+    ],
+    "ingredients": [
+      {
+        "group": "Arroz",
+        "items": [
+          {
+            "name": "Gamba pelada cruda",
+            "note": "descongelada y bien seca",
+            "qty": 200,
+            "unit": "g"
+          },
+          {
+            "name": "Arroz bomba",
+            "qty": 180,
+            "unit": "g"
+          },
+          {
+            "name": "Fumet de pescado",
+            "qty": 400,
+            "unit": "ml"
+          },
+          {
+            "name": "Agua",
+            "qty": 300,
+            "unit": "ml"
+          },
+          {
+            "name": "AOVE",
+            "qty": 40,
+            "unit": "ml"
+          },
+          {
+            "amount": "al gusto",
+            "name": "Sal"
+          }
+        ]
+      },
+      {
+        "group": "Salmorreta",
+        "items": [
+          {
+            "name": "Ajo",
+            "note": "laminados",
+            "qty": 2,
+            "unit": "dientes"
+          },
+          {
+            "name": "Ñoras secas",
+            "note": "sin rabo ni semillas",
+            "qty": 2,
+            "unit": "ud"
+          },
+          {
+            "name": "Tomate de pera maduro",
+            "note": "2 ud, rallados, sin piel",
+            "qty": 200,
+            "unit": "g"
+          },
+          {
+            "name": "Pimentón dulce",
+            "note": "media cucharadita",
+            "qty": 3,
+            "unit": "g"
+          }
+        ]
+      },
+      {
+        "group": "Mesa",
+        "items": [
+          {
+            "amount": "al gusto",
+            "name": "Alioli"
+          },
+          {
+            "name": "Lima o limón",
+            "note": "en cuartos",
+            "qty": 1,
+            "unit": "ud"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "text": "Sin sepia, que a Karen no le gusta mucho: la gamba se marca al principio para dejar su sabor en el aceite y vuelve al final para no pasarse. Cantidades para 2. Tomate fresco rallado en lugar del de lata.",
+        "title": "Cambios respecto al arroz a banda"
+      },
+      {
+        "text": "Con 180 g de arroz en la paellera de 36 cm la capa es muy fina y evapora deprisa: el 13 de diciembre de 2026, con 600 ml, se quedó seco a falta de 5 minutos y hubo que añadir 80-100 ml de fumet caliente. Por eso se preparan 700 ml y se reservan 100. Con 400 ml de fumet y el resto de agua queda algo más suave; el marcado de la gamba lo compensa.",
+        "title": "Caldo"
+      },
+      {
+        "text": "Doble de todo: 360 g de arroz, 1,2 L de caldo (más 100 ml de reserva), 400 g de gamba, 3 ñoras. Fuego fuerte 8 minutos y suave 6-8.",
+        "title": "Para 4"
+      },
+      {
+        "text": "Proyecto Cocina y recetas · variante del arroz a banda, 13 de diciembre de 2026.",
+        "title": "Origen"
+      }
+    ],
+    "origin": "Proyecto Cocina y recetas · variante del arroz a banda, 13 de diciembre de 2026",
+    "phases": [
+      {
+        "name": "Preparación previa",
+        "steps": [
+          {
+            "text": "Si la gamba sigue congelada: en su bolsa cerrada, en un bol de agua fría, 20 minutos. Escúrrela y sécala a conciencia con papel: mojada, se cuece en vez de dorarse.",
+            "timer": 1200
+          },
+          {
+            "level": "9",
+            "text": "Calienta el fumet con el agua en un cazo (700 ml en total) y pruébalo de sal: se corrige ahí, nunca sobre el arroz. Tiene que estar hirviendo cuando lo viertas, y el cazo se queda a nivel 2 hasta el final."
+          },
+          {
+            "text": "Abre las ñoras, quítales el rabo y las semillas y cúbrelas con un cucharón del caldo caliente en un cuenco. A los 15 minutos, raspa la carne con una cucharilla y tira la piel; el caldo del remojo vuelve al cazo.",
+            "timer": 900
+          }
+        ]
+      },
+      {
+        "name": "Gambas y salmorreta",
+        "steps": [
+          {
+            "level": "8",
+            "text": "Paellera con los 40 ml de AOVE. Marca las gambas con una pizca de sal, 30 segundos por cara: solo color, se terminan sobre el arroz. Retíralas a un plato.",
+            "timer": 60
+          },
+          {
+            "level": "4",
+            "text": "Baja el fuego. En el mismo aceite, los ajos laminados hasta que empiecen a dorarse.",
+            "timer": 90
+          },
+          {
+            "level": "4",
+            "text": "Añade la carne de ñora y el pimentón, 10 segundos removiendo, y enseguida el tomate rallado: si el pimentón se quema, amarga.",
+            "timer": 10
+          },
+          {
+            "level": "5",
+            "text": "Sofríe el tomate, removiendo de vez en cuando, hasta que pierda toda el agua, oscurezca y el aceite se separe por los bordes, casi punto de mermelada. El fresco suelta más agua que el de lata: no lo des por hecho antes de tiempo.",
+            "timer": 540
+          }
+        ]
+      },
+      {
+        "name": "El arroz",
+        "steps": [
+          {
+            "level": "6",
+            "text": "Añade el arroz y nacáralo removiendo, hasta que el grano se vuelva translúcido en los bordes.",
+            "timer": 90
+          },
+          {
+            "text": "Vierte 600 ml del caldo hirviendo y deja el resto (unos 100 ml) caliente en el cazo. Reparte el arroz en capa uniforme con la rasera y no lo toques más."
+          },
+          {
+            "level": "9",
+            "text": "Fuego fuerte, girando la paellera 90° cada 2 minutos, deslizándola sin levantarla.",
+            "timer": 420
+          },
+          {
+            "level": "4",
+            "text": "Baja el fuego. A los 3 minutos, reparte las gambas por encima con el jugo que hayan soltado. Si el arroz se queda sin caldo a la vista cuando aún faltan minutos, riega con los 100 ml de caldo caliente del cazo, repartidos y sin remover. Prueba un grano del borde al final: hecho por fuera, con un punto mínimo de resistencia dentro.",
+            "timer": 390
+          },
+          {
+            "level": "9",
+            "text": "Socarrat: al máximo, a oído. Cuando el borboteo pase a crepitar seco, apaga.",
+            "timer": 75
+          },
+          {
+            "text": "Reposo bajo un paño limpio, fuera de la zona de cocción. Alioli y lima a la mesa.",
+            "timer": 300
+          }
+        ]
+      }
+    ],
+    "protein": 25,
+    "scaleWarning": "La paellera de 36 cm admite hasta 4 raciones (360 g de arroz).",
+    "servings": 2,
+    "servingsNote": "90 g de arroz por persona",
+    "shopping": [
+      {
+        "detail": "Pelada y cruda, congelada: gamba roja o langostino. Sin glaseado excesivo (que no venga envuelta en una capa gruesa de hielo). Si la compras fresca y entera, 400 g: las cabezas, doradas y hervidas 15 minutos en el agua, mejoran mucho el caldo.",
+        "item": "Gamba"
+      },
+      {
+        "detail": "Bomba con D.O. Calasparra o Delta de l'Ebre: aguanta el punto y perdona un minuto de más.",
+        "item": "Arroz"
+      },
+      {
+        "detail": "El de la pescadería o el casero del congelador. De supermercado, refrigerado y sin aromas añadidos.",
+        "item": "Fumet"
+      },
+      {
+        "detail": "Enteras, flexibles al tacto, no quebradizas, de color granate oscuro y brillante. Alternativa: 1 cucharadita rasa de carne de pimiento choricero en tarro (amarga más: no pases de ahí); una vez abierto el tarro, dura poco en la nevera.",
+        "item": "Ñoras"
+      },
+      {
+        "detail": "De pera, maduro y blando al tacto. Rállalo partido por la mitad contra el rallador grueso y tira la piel. Alternativa: 100 g de pulpa de tomate entero pelado en lata, escurrida (sofrito de 6 minutos). Tomate frito no: lleva azúcar y cambia el sabor.",
+        "item": "Tomate"
+      }
+    ],
+    "short": "Arroz de gambas",
+    "summary": "Arroz seco para dos con gamba pelada, salmorreta de ñora y tomate fresco, y fumet, sin sepia; con alioli.",
+    "tags": [
+      "arroz",
+      "marisco",
+      "plato único"
+    ],
+    "time": "45 min",
+    "title": "Arroz a banda de gambas",
+    "updatedAt": "2026-12-13T15:55:00.000Z"
   },
   "arroz-caldoso-de-rape-y-alcachofas": {
     "equipment": [

@@ -519,5 +519,52 @@
     "recipe": "lentejas-de-la-tia-ameli",
     "slot": "Comida",
     "text": "Las lentejas que sobraban"
+  },
+  "2026-12-12-cena-revuelto-de-setas": {
+    "createdAt": "2026-12-13T08:30:00.000Z",
+    "date": "2026-12-12",
+    "recipe": "revuelto-de-setas",
+    "slot": "Cena",
+    "text": "Cena para 5, con Abel, Ximena y Marcos: revuelto con las setas que había en casa y ensalada de tomate y lechuga con granada"
+  },
+  "2026-12-12-comida-carne-guisada-con-vino-tinto": {
+    "createdAt": "2026-12-13T08:31:46.643Z",
+    "date": "2026-12-12",
+    "recipe": "carne-guisada-con-vino-tinto",
+    "slot": "Comida",
+    "text": "Para 3 (Javier, Karen y Ximena): carne guisada con vino tinto ya hecha; recalentar en cazuela tapada a nivel 3, 10-15 minutos, removiendo de vez en cuando"
+  },
+  "2026-12-12-comida-entremes-para-todos-la-escalivada-de-la-nevera-con-un-hilo-d": {
+    "createdAt": "2026-12-13T08:31:45.321Z",
+    "date": "2026-12-12",
+    "slot": "Comida",
+    "text": "Entremés para todos: la escalivada de la nevera (con un hilo de AOVE y sal en escamas) y las empanadillas de la madre de Marcos, recalentadas en sartén tapada a nivel 4, 4-5 minutos por cada lado"
+  },
+  "2026-12-12-comida-salmon-a-la-plancha-con-lima": {
+    "createdAt": "2026-12-13T08:31:56.947Z",
+    "date": "2026-12-12",
+    "recipe": "salmon-a-la-plancha-con-lima",
+    "slot": "Comida",
+    "text": "Para Marcos (y para Ximena si no le apetece la carne): salmón a la plancha con lima"
+  },
+  "2026-12-13-cena-crema-de-calabaza-y-puerro": {
+    "createdAt": "2026-12-13T21:14:56.476Z",
+    "date": "2026-12-13",
+    "recipe": "crema-de-calabaza-y-puerro",
+    "slot": "Cena",
+    "text": "Crema de calabaza y puerro (la prevista para el sábado), con la media calabaza y los 2 puerros más gruesos"
+  },
+  "2026-12-13-cena-tosta-de-ventresca-con-huevo-duro-picado-1-huevo-por-persona": {
+    "createdAt": "2026-12-13T21:15:04.795Z",
+    "date": "2026-12-13",
+    "slot": "Cena",
+    "text": "Tosta de ventresca con huevo duro picado (1 huevo por persona)"
+  },
+  "2026-12-13-comida-arroz-a-banda-de-gambas": {
+    "createdAt": "2026-12-13T14:13:10.743Z",
+    "date": "2026-12-13",
+    "recipe": "arroz-a-banda-de-gambas",
+    "slot": "Comida",
+    "text": "Arroz a banda de gambas para 2, sin sepia: las gambas y el fumet del congelador"
   }
 }

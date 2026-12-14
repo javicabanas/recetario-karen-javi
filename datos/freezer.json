@@ -97,13 +97,6 @@
     "servings": 1,
     "text": "Pimentón dulce"
   },
-  "2026-11-21-alioli": {
-    "createdAt": "2026-11-21T12:45:00+01:00",
-    "date": "2026-11-21",
-    "place": "despensa",
-    "servings": 1,
-    "text": "Alioli (tarro)"
-  },
   "2026-11-21-bonito-en-aceite-de-oliva": {
     "createdAt": "2026-11-21T12:45:00+01:00",
     "date": "2026-11-21",
@@ -125,13 +118,6 @@
     "servings": 1,
     "text": "Pan rallado (paquete)"
   },
-  "2026-11-21-tomate-entero-pelado": {
-    "createdAt": "2026-11-21T12:45:00+01:00",
-    "date": "2026-11-21",
-    "place": "despensa",
-    "servings": 1,
-    "text": "Tomate entero pelado (lata de 400 g)"
-  },
   "2026-11-21-ventresca": {
     "createdAt": "2026-11-21T12:45:00+01:00",
     "date": "2026-11-21",
@@ -152,13 +138,6 @@
     "place": "congelador",
     "servings": 1,
     "text": "Carne picada de cerdo ibérico (100 g)"
-  },
-  "2026-11-22-fumet-de-pescado": {
-    "createdAt": "2026-11-22T18:13:00+01:00",
-    "date": "2026-11-22",
-    "place": "congelador",
-    "servings": 1,
-    "text": "Fumet de pescado (400 ml)"
   },
   "2026-11-27-aceite-de-girasol": {
     "createdAt": "2026-11-27T23:40:00+01:00",
@@ -265,13 +244,6 @@
     "servings": 1,
     "text": "Vinagre de Jerez"
   },
-  "2026-12-12-arroz-bomba-calasparra": {
-    "createdAt": "2026-12-12T12:15:00+01:00",
-    "date": "2026-12-12",
-    "place": "despensa",
-    "servings": 1,
-    "text": "Arroz bomba D.O. Calasparra (saco de tela, casi vacío)"
-  },
   "2026-12-12-calamares-rebozados": {
     "createdAt": "2026-12-12T11:40:00+01:00",
     "date": "2026-12-12",
@@ -320,6 +292,27 @@
     "place": "despensa",
     "servings": 1,
     "text": "Sal gorda"
+  },
+  "2026-12-12-salmon": {
+    "createdAt": "2026-12-13T12:32:00+01:00",
+    "date": "2026-12-12",
+    "place": "congelador",
+    "servings": 2,
+    "text": "Salmón (2 piezas)"
+  },
+  "2026-12-13-jamoncitos-de-pollo": {
+    "createdAt": "2026-12-13T13:25:00+01:00",
+    "date": "2026-12-13",
+    "place": "congelador",
+    "servings": 1,
+    "text": "Jamoncitos de pollo (528 g)"
+  },
+  "2026-12-13-noras": {
+    "createdAt": "2026-12-13T16:55:00+01:00",
+    "date": "2026-12-13",
+    "place": "despensa",
+    "servings": 1,
+    "text": "Ñoras secas (tarro)"
   },
   "mwzjewul-mvsze3": {
     "createdAt": "2026-11-27T22:12:49.485Z",

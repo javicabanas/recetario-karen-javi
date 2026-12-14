@@ -1575,8 +1575,32 @@
           {
             "items": [
               {
+                "recipe": "revuelto-de-setas",
+                "text": "Cena para 5, con Abel, Ximena y Marcos: revuelto con las setas de casa y ensalada de tomate y lechuga con granada"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ],
+        "night": "No dio tiempo a cocinar (instalación del horno): todo el adelanto pasa al domingo."
+      },
+      {
+        "date": "2026-12-13",
+        "meals": [
+          {
+            "items": [
+              {
+                "recipe": "arroz-a-banda-de-gambas",
+                "text": "Arroz a banda de gambas para 2, sin sepia: las gambas y el fumet del congelador"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
                 "recipe": "crema-de-calabaza-y-puerro",
-                "text": "Crema de calabaza y puerro, hecha esta tarde con la media calabaza y los 2 puerros más gruesos"
+                "text": "Crema de calabaza y puerro (la prevista para el sábado), con la media calabaza y los 2 puerros más gruesos"
               },
               {
                 "protein": 16,
@@ -1586,31 +1610,7 @@
             "slot": "Cena"
           }
         ],
-        "night": "Fumet de pescado (400 ml) y unos 100 g de gambas del congelador a la nevera, para el arroz de mañana."
-      },
-      {
-        "date": "2026-12-13",
-        "meals": [
-          {
-            "items": [
-              {
-                "recipe": "arroz-a-banda",
-                "text": "Arroz a banda para 2 (mitad de la receta): 180 g de arroz bomba, 200 g de sepia, 100 g de gambas, los 400 ml de fumet del congelador + 200 ml de agua, y 1 cdta rasa de carne de pimiento choricero en lugar de las ñoras"
-              }
-            ],
-            "slot": "Comida"
-          },
-          {
-            "items": [
-              {
-                "recipe": "revuelto-de-setas",
-                "text": "Revuelto de setas (las dos bandejas Laumont) con ensalada de lechuga, tomate y pepino"
-              }
-            ],
-            "slot": "Cena"
-          }
-        ],
-        "night": "Muslos de pollo (los 314 g del congelador) a la nevera, para el martes."
+        "night": "Jamoncitos de pollo (528 g) al congelador hoy. Los contramuslos (933 g) se quedan en la nevera para el martes."
       },
       {
         "date": "2026-12-14",
@@ -1649,7 +1649,7 @@
             "items": [
               {
                 "recipe": "pollo-guisado-con-cerveza-y-cebolla",
-                "text": "Pollo guisado con cerveza y cebolla, 3 raciones (los 314 g del congelador + 600 g comprados): con chalotas de la despensa en lugar de cebolla (unos 350 g, en rodajas de 3 mm), y 300 ml de cerveza. 2 para hoy con arroz blanco y 1 táper para Karen el viernes"
+                "text": "Pollo guisado con cerveza y cebolla, 3 raciones, con los 933 g de contramuslos frescos (sin piel: dóralos 3 minutos por cara en vez de 8, solo color): con chalotas de la despensa en lugar de cebolla (unos 350 g, en rodajas de 3 mm) y 300 ml de cerveza. 2 para hoy con arroz blanco y 1 táper para Karen el viernes"
               }
             ],
             "slot": "Comida"
@@ -1718,7 +1718,7 @@
             "slot": "Cena"
           }
         ],
-        "night": "Crema de calabaza del congelador y unos 200 g de gambas a la nevera, para mañana."
+        "night": "Crema de calabaza del congelador a la nevera, para mañana."
       },
       {
         "date": "2026-12-18",
@@ -1736,13 +1736,13 @@
           {
             "items": [
               {
-                "protein": 20,
-                "text": "Gambas rojas a la plancha con ajo y perejil (unos 100 g por persona; sartén muy caliente, 1-2 minutos a nivel 8)"
+                "protein": 13,
+                "text": "Tortilla francesa (2 huevos por persona); si quedan gambas en la bolsa, a la plancha con ajo y perejil (1-2 minutos a nivel 8)"
               },
               {
                 "leftover": true,
                 "recipe": "crema-de-calabaza-y-puerro",
-                "text": "Crema de calabaza y puerro del sábado, del congelador"
+                "text": "Crema de calabaza y puerro del domingo, del congelador"
               }
             ],
             "slot": "Cena"
@@ -1757,19 +1757,19 @@
         "title": "Marcos"
       },
       {
-        "text": "Hasta que lo cambien, solo placa.",
-        "title": "Sin horno"
+        "text": "Horno nuevo desde el sábado 12 (Bosch HBA574ES3). El menú de esta semana se pensó sin horno y va todo en la placa.",
+        "title": "Horno"
       },
       {
         "text": "Javier come en la oficina: Karen tiene táper (albóndigas el jueves, pollo guisado el viernes).",
         "title": "Jueves y viernes"
       },
       {
-        "text": "De casa: calabaza, puerros, zanahorias, calabacín, pimiento verde, cebolleta, setas, lechuga, tomates, pepino, alcachofas, limas, granadas, escalivada, empanadillas y carne de pimiento choricero. Del congelador: muslos, carne picada de añojo, fumet, gambas, bacalao, solomillo y guisantes. De la despensa: fideo, bonito, ventresca, tomate de lata, maicena.",
+        "text": "De casa: calabaza, puerros, zanahorias, calabacín, pimiento verde, cebolleta, setas, lechuga, tomates, pepino, alcachofas, limas, granadas, escalivada y empanadillas. Del congelador: muslos, carne picada de añojo, fumet, gambas, bacalao, solomillo y guisantes. De la despensa: fideo, bonito, ventresca, tomate de lata, maicena.",
         "title": "Aprovechado"
       },
       {
-        "text": "Si sobra crema de calabaza el sábado y queda 1 ración de albóndigas el domingo, apúntalas en «Despensa y congelador».",
+        "text": "Si sobra crema de calabaza y queda 1 ración de albóndigas el domingo, apúntalas en «Despensa y congelador».",
         "title": "Al congelador"
       },
       {
@@ -1779,6 +1779,10 @@
       {
         "text": "Comidas de 30-40 g por persona y cenas de 15-30 g.",
         "title": "Proteína"
+      },
+      {
+        "text": "A Karen no le gusta mucho: el arroz del domingo va solo con gambas. No se llegó a comprar.",
+        "title": "Sepia"
       }
     ],
     "origin": "Proyecto Cocina y recetas · menú del 12 al 18 de diciembre de 2026",
@@ -1795,38 +1799,61 @@
       {
         "steps": [
           {
-            "how": "Receta tal cual, con lo de casa: toda la media calabaza (unos 500 g limpia), los 2 puerros más gruesos (lo blanco y lo verde tierno) y 2 zanahorias; agua hasta dos tercios de la altura de las verduras. 2 raciones para la cena; lo que sobre, frío, al congelador para el viernes.",
-            "recipe": "crema-de-calabaza-y-puerro",
-            "text": "Crema de calabaza y puerro, unas 3 raciones."
+            "how": "En su bolsa bien cerrada, en un bol de agua fría, 30-40 minutos; aplasta el bloque para que quede fino y cambia el agua a mitad. Si ya está descongelada, sáltate este paso.",
+            "text": "Descongelar la carne picada de añojo (200 g)."
           },
           {
-            "how": "4 huevos L en agua hirviendo a nivel 9; al volver a hervir, nivel 6 y 10 minutos. A agua con hielo 5 minutos. 2 para la tosta de hoy; 2 sin pelar a la nevera, para el jueves.",
-            "text": "Huevos duros para la cena y el jueves."
+            "how": "Crema: la media calabaza pelada en dados de 3 cm, los 2 puerros más gruesos en rodajas y 1 zanahoria en rodajas. Albóndigas: 150 g de cebolleta dulce y 1 pimiento verde picados, 2 tomates de pera rallados, 1 ajo y perejil picados. Sopa: los otros 2 puerros en medias lunas, 2 zanahorias en rodajas, 1 calabacín en dados y 200 g de patata chascada, 1 ajo laminado.",
+            "text": "Cortar toda la verdura de una vez, en tres montones."
           }
         ],
-        "title": "Crema para esta noche y el viernes, 45 minutos",
-        "when": "Sábado 12 · 17:30"
+        "title": "Descongelar y cortar, 15 minutos",
+        "when": "Domingo 13 · 17:00"
       },
       {
         "steps": [
           {
-            "how": "Receta con estos cambios: carne de 200 g de añojo (del congelador, descongelada el sábado por la noche en la nevera) + 400 g de cerdo; 45 ml de agua o leche en vez del vino blanco; 1 cdta de carne de pimiento choricero con el tomate (paso 5). 2 raciones para el lunes, 1 táper para Karen el jueves y 1 al congelador.",
+            "how": "Receta tal cual con lo cortado; agua hasta dos tercios de la altura de las verduras. Mientras cuece tapada (unos 20 minutos) no necesita nada: aprovecha para los huevos y la masa de las albóndigas. Al triturarla, hacia las 17:50, pásala a un bol o a tápers: la olla hace falta para la sopa. 2 raciones para la cena; lo que sobre, frío, al congelador para el viernes.",
+            "recipe": "crema-de-calabaza-y-puerro",
+            "text": "Crema de calabaza y puerro, unas 3 raciones, en la olla grande."
+          },
+          {
+            "how": "4 huevos L en agua hirviendo a nivel 9; al volver a hervir, nivel 6 y 10 minutos. A agua con hielo 5 minutos. 2 para la tosta de ventresca de esta noche; 2 sin pelar a la nevera, para el jueves.",
+            "text": "Huevos duros, en el fuego de al lado."
+          }
+        ],
+        "title": "Crema de calabaza y huevos duros, 40 minutos",
+        "when": "Domingo 13 · 17:15"
+      },
+      {
+        "steps": [
+          {
+            "how": "La masa (pasos 1-2) mientras cuece la crema; a dorar hacia las 17:55, cuando el cazo de los huevos deje libre el fuego. Cambios: 200 g de añojo + 400 g de cerdo ibérico; 45 ml de agua o leche en vez del vino blanco; cebolleta dulce en lugar de cebolla. Tapadas a nivel 3 hacia las 18:30. 2 raciones para el lunes, 1 táper para Karen el jueves y 1 al congelador.",
             "recipe": "albondigas-en-salsa",
             "text": "Albóndigas en salsa, 4 raciones."
           },
           {
-            "how": "Empiézala en el otro fuego cuando las albóndigas estén en el paso 8 (tapadas a nivel 3). Cambios: sin acelgas; los 2 puerros que quedan, las zanahorias que quedan, 1 calabacín y patata. Sin fideo: el fideo solo al servir. 2 raciones para el lunes y el resto para el miércoles.",
+            "how": "Empiézala cuando las albóndigas estén en el paso 8 (tapadas a nivel 3), hacia las 18:30; está hacia las 19:10. Sin acelgas. Sin fideo: el fideo solo al servir. 2 raciones para el lunes y el resto para el miércoles.",
             "recipe": "sopa-de-verduras",
-            "text": "Sopa de verduras para 4."
+            "text": "Sopa de verduras para 4, en la olla de la crema ya lavada."
           },
           {
-            "how": "Mitad de la receta: 180 g de arroz bomba, 200 g de sepia, 100 g de gamba, 600 ml de caldo (los 400 ml de fumet + 200 ml de agua; pruébalo de sal antes) y 100 g de tomate de lata. En la salmorreta, 1 cdta rasa de carne de pimiento choricero en lugar de las ñoras (entra con el pimentón, 10 segundos). Con media cantidad, el paso 9 son 7 minutos y el 10, 6-7.",
-            "recipe": "arroz-a-banda",
-            "text": "Arroz a banda para comer, a las 13:00."
+            "how": "Albóndigas y sopa en tápers, destapados hasta que dejen de humear y a la nevera antes de 2 horas (hacia las 21:00 como tarde). La ración de albóndigas y la crema que sobre, al congelador mañana, ya frías de nevera. Apúntalas en «Despensa».",
+            "text": "Enfriar y guardar."
           }
         ],
-        "title": "Albóndigas y sopa, 1 hora 30 minutos; arroz a las 13:00",
-        "when": "Domingo 13 · 10:30"
+        "title": "Albóndigas y sopa, 1 hora 30 minutos",
+        "when": "Domingo 13 · 17:40"
+      },
+      {
+        "steps": [
+          {
+            "how": "La crema, 4-5 minutos a nivel 5 removiendo. Pan tostado, ventresca escurrida y 1 huevo duro picado por persona, con un hilo de AOVE.",
+            "text": "Crema de calabaza y tosta de ventresca con huevo duro."
+          }
+        ],
+        "title": "Cena, 10 minutos",
+        "when": "Domingo 13 · 21:00"
       }
     ],
     "servings": 2,
@@ -1838,8 +1865,8 @@
       }
     ],
     "start": "2026-12-12",
-    "summary": "Sábado con Ximena y Marcos. Domingo se adelantan albóndigas y sopa y se hace arroz a banda. Se gastan primero la calabaza, los puerros y las setas. Sin horno. Jueves y viernes Javier come en la oficina: Karen tiene táper.",
+    "summary": "Sábado con Ximena y Marcos. Domingo: arroz a banda de gambas para comer y, por la tarde, crema de calabaza, albóndigas y sopa. Jueves y viernes Javier come en la oficina: Karen tiene táper.",
     "title": "Semana del 12 al 18 de diciembre",
-    "updatedAt": "2026-12-12T11:20:00.000Z"
+    "updatedAt": "2026-12-13T15:55:00.000Z"
   }
 }
