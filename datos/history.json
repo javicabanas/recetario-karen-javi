@@ -566,5 +566,19 @@
     "recipe": "arroz-a-banda-de-gambas",
     "slot": "Comida",
     "text": "Arroz a banda de gambas para 2, sin sepia: las gambas y el fumet del congelador"
+  },
+  "2026-12-14-comida-albondigas-en-salsa": {
+    "createdAt": "2026-12-14T13:46:00.925Z",
+    "date": "2026-12-14",
+    "recipe": "albondigas-en-salsa",
+    "slot": "Comida",
+    "text": "Albóndigas en salsa del domingo, con la sopa de verduras de primero"
+  },
+  "2026-12-14-comida-sopa-de-verduras": {
+    "createdAt": "2026-12-14T13:50:00.000Z",
+    "date": "2026-12-14",
+    "recipe": "sopa-de-verduras",
+    "slot": "Comida",
+    "text": "Sopa de verduras del domingo"
   }
 }

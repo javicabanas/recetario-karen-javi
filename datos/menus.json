@@ -1619,8 +1619,13 @@
             "items": [
               {
                 "leftover": true,
+                "recipe": "sopa-de-verduras",
+                "text": "Sopa de verduras del domingo, con fideo"
+              },
+              {
+                "leftover": true,
                 "recipe": "albondigas-en-salsa",
-                "text": "Albóndigas en salsa del domingo, con arroz blanco recién hecho"
+                "text": "Albóndigas en salsa del domingo"
               }
             ],
             "slot": "Comida"
@@ -1628,19 +1633,14 @@
           {
             "items": [
               {
-                "leftover": true,
-                "recipe": "sopa-de-verduras",
-                "text": "Sopa de verduras del domingo, con fideo"
-              },
-              {
-                "protein": 13,
-                "text": "Tortilla francesa (2 huevos por persona)"
+                "protein": 15,
+                "text": "Tortilla francesa (2 huevos por persona) con ensalada de lechuga, tomate y pepino"
               }
             ],
             "slot": "Cena"
           }
         ],
-        "night": "Solomillo de cerdo (300 g) del congelador a la nevera, para mañana."
+        "night": "Solomillo de ternera (300 g) del congelador a la nevera, para mañana."
       },
       {
         "date": "2026-12-15",
@@ -1657,8 +1657,8 @@
           {
             "items": [
               {
-                "protein": 30,
-                "text": "Solomillo de cerdo a la plancha (300 g, en medallones de 3 cm; sartén precalentada a nivel 8, 2-3 minutos por cara a nivel 7, reposo 3 minutos) con calabacín, pimiento verde y cebolleta dulce en tiras salteados 6-7 minutos a nivel 7, sal al final"
+                "protein": 32,
+                "text": "Solomillo de ternera a la plancha (300 g, fuera de la nevera 30 minutos antes y bien seco; De Buyer precalentada 2 min 30 s a nivel 8, 2 minutos por cara a nivel 8 para poco hecho o 3 para al punto, sal en escamas y reposo de 3 minutos) con patatas fritas (400 g de patata en bastones, lavados y bien secos; en 500 ml de aceite de girasol, 6 minutos a nivel 6 hasta que estén tiernas y 2-3 minutos a nivel 8 para dorarlas)"
               }
             ],
             "slot": "Cena"
@@ -1867,6 +1867,6 @@
     "start": "2026-12-12",
     "summary": "Sábado con Ximena y Marcos. Domingo: arroz a banda de gambas para comer y, por la tarde, crema de calabaza, albóndigas y sopa. Jueves y viernes Javier come en la oficina: Karen tiene táper.",
     "title": "Semana del 12 al 18 de diciembre",
-    "updatedAt": "2026-12-13T15:55:00.000Z"
+    "updatedAt": "2026-12-14T13:55:00.000Z"
   }
 }
