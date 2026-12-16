@@ -251,13 +251,6 @@
     "servings": 1,
     "text": "Anillas de calamar rebozadas (bolsa)"
   },
-  "2026-12-12-chalotas": {
-    "createdAt": "2026-12-12T12:20:00+01:00",
-    "date": "2026-12-12",
-    "place": "despensa",
-    "servings": 1,
-    "text": "Chalotas"
-  },
   "2026-12-12-fideo-fino": {
     "createdAt": "2026-12-12T11:45:00+01:00",
     "date": "2026-12-12",
@@ -318,7 +311,7 @@
     "createdAt": "2026-11-27T22:12:49.485Z",
     "date": "2026-11-27",
     "place": "despensa",
-    "servings": 3,
+    "servings": 2,
     "text": "Zanahoria"
   }
 }

@@ -8429,6 +8429,179 @@
     "title": "Pollo guisado con cerveza y cebolla",
     "updatedAt": "2026-11-15T13:53:00+01:00"
   },
+  "pollo-guisado-con-cerveza-y-chalotas": {
+    "equipment": [
+      "Cocotte Le Creuset",
+      "Cazo con tapa",
+      "Inducción"
+    ],
+    "ingredients": [
+      {
+        "group": "Guiso",
+        "items": [
+          {
+            "name": "Contramuslos de pollo sin piel, con hueso",
+            "qty": 930,
+            "unit": "g"
+          },
+          {
+            "name": "Chalotas",
+            "note": "en rodajas de 3 mm; o cebolla",
+            "qty": 350,
+            "unit": "g"
+          },
+          {
+            "name": "Cerveza rubia suave",
+            "qty": 300,
+            "unit": "ml"
+          },
+          {
+            "name": "AOVE",
+            "qty": 40,
+            "unit": "ml"
+          },
+          {
+            "name": "Laurel",
+            "qty": 1,
+            "unit": "hoja"
+          },
+          {
+            "name": "Maicena",
+            "note": "disuelta en 15 ml de agua fría",
+            "qty": 1,
+            "unit": "cdta"
+          },
+          {
+            "amount": "al gusto",
+            "name": "Sal y pimienta negra"
+          }
+        ]
+      },
+      {
+        "group": "Guarnición",
+        "items": [
+          {
+            "name": "Arroz redondo",
+            "note": "por persona",
+            "qty": 75,
+            "unit": "g"
+          },
+          {
+            "name": "Agua",
+            "note": "por cada 75 g de arroz",
+            "qty": 175,
+            "unit": "ml"
+          },
+          {
+            "amount": "una pizca",
+            "name": "Sal"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "text": "Contramuslos sin piel en vez de muslos con piel: se doran 3 minutos por cara en lugar de 8 y el guiso baja de 30 a 25 minutos. Chalotas en lugar de cebolla, laurel, y cantidades para 3.",
+        "title": "Cambios respecto al pollo guisado con cerveza y cebolla"
+      },
+      {
+        "text": "Reposado gana. En la nevera, 3 días con su salsa; congela bien, sin el arroz. Para calentarlo: tapado 10 minutos a nivel 4 con un chorrito de agua, o 3 minutos de microondas tapado. El arroz, siempre recién hecho.",
+        "title": "Conservación"
+      },
+      {
+        "text": "Proyecto Cocina y recetas · comida del martes 15 de diciembre de 2026, para Abril. Adaptación de «1080 recetas de cocina» (Simone Ortega) a partir del pollo guisado con cerveza y cebolla del recetario.",
+        "title": "Origen"
+      }
+    ],
+    "origin": "Proyecto Cocina y recetas · comida del martes 15 de diciembre de 2026",
+    "phases": [
+      {
+        "name": "Dorar",
+        "steps": [
+          {
+            "text": "Saca el pollo de la nevera 20 minutos antes. Sécalo bien con papel y salpimiéntalo. Pela las chalotas y córtalas en rodajas de 3 mm.",
+            "timer": 1200
+          },
+          {
+            "level": "7",
+            "text": "Cocotte con el AOVE (el aceite, antes de encender: el esmalte no se calienta vacío). Dora los contramuslos en una sola capa, sin moverlos hasta que se despeguen solos: sin piel solo buscan color, no hacerse.",
+            "timer": 180
+          },
+          {
+            "level": "7",
+            "text": "Dales la vuelta y dora la otra cara. Retíralos a un plato.",
+            "timer": 180
+          }
+        ]
+      },
+      {
+        "name": "Guiso",
+        "steps": [
+          {
+            "level": "5",
+            "text": "En el mismo aceite, las chalotas con una pizca de sal, rascando el fondo tostado con la cuchara de madera, hasta que estén transparentes y empiecen a dorarse.",
+            "timer": 480
+          },
+          {
+            "level": "9",
+            "text": "Devuelve el pollo con el jugo que haya soltado. Añade la cerveza y el laurel y lleva a hervor: 2 minutos destapado, para que se vaya el alcohol.",
+            "timer": 120
+          },
+          {
+            "level": "3",
+            "text": "Tapa y deja a hervor suave. A mitad de tiempo, da la vuelta al pollo y riégalo con el líquido. Está cuando la carne se separa del hueso al tirar con un tenedor.",
+            "timer": 1500
+          },
+          {
+            "level": "4",
+            "text": "Mientras, el arroz: agua con sal a hervor a nivel 9, añade el arroz, tapa y baja; al acabar, 5 minutos de reposo tapado, fuera del fuego.",
+            "timer": 900
+          }
+        ]
+      },
+      {
+        "name": "Salsa",
+        "steps": [
+          {
+            "level": "6",
+            "text": "Saca el pollo a una fuente y retira el laurel. Añade la maicena disuelta y hierve sin tapa, removiendo, hasta que la salsa nape la cuchara. Rectifica de sal.",
+            "timer": 120
+          },
+          {
+            "text": "Sirve el pollo con las chalotas y la salsa por encima, y el arroz al lado. Lo que no se coma hoy, en tápers con su salsa: enfría destapado y a la nevera antes de 2 horas."
+          }
+        ]
+      }
+    ],
+    "protein": 40,
+    "servings": 3,
+    "servingsNote": "unos 300 g de contramuslo con hueso por persona",
+    "shopping": [
+      {
+        "detail": "Contramuslos con hueso: el hueso da sabor al guiso y la carne no se seca. De corral o amarillo si lo hay, carne rosada y firme, sin olor ni líquido en la bandeja. Sin piel se doran menos tiempo; con piel vale la receta de pollo guisado con cerveza y cebolla.",
+        "item": "Pollo"
+      },
+      {
+        "detail": "Firmes, de piel seca y brillante, sin brotes verdes ni zonas blandas. Son más dulces y finas que la cebolla. Alternativa: la misma cantidad de cebolla seca; la cebolleta suelta demasiada agua.",
+        "item": "Chalotas"
+      },
+      {
+        "detail": "Rubia tipo lager. Ni tostadas ni muy amargas: al reducir, el amargor se concentra. Si no hay: 300 ml de caldo de pollo o de agua con 10 ml de vinagre de Jerez.",
+        "item": "Cerveza"
+      }
+    ],
+    "short": "Pollo con cerveza",
+    "summary": "Contramuslos sin piel dorados y guisados con chalotas en rodajas y cerveza rubia, con la salsa ligada al final; para tres raciones, con arroz blanco.",
+    "tags": [
+      "guiso",
+      "carne",
+      "pollo",
+      "plato único"
+    ],
+    "time": "55 min",
+    "title": "Pollo guisado con cerveza y chalotas",
+    "updatedAt": "2026-12-15T06:50:00.000Z"
+  },
   "potaje-de-garbanzos-espinacas-y-bacalao": {
     "equipment": [
       "Cazuela u olla 3 L",
@@ -9356,6 +9529,156 @@
     "time": "35 min",
     "title": "Solomillo de cerdo con salsa de granada",
     "updatedAt": "2026-11-21T17:25:00+01:00"
+  },
+  "solomillo-de-ternera-con-patatas-fritas": {
+    "equipment": [
+      "Sartén De Buyer 28 cm",
+      "Cazo hondo 20 cm",
+      "Espumadera",
+      "Inducción"
+    ],
+    "ingredients": [
+      {
+        "group": "Solomillo",
+        "items": [
+          {
+            "name": "Solomillo de ternera",
+            "note": "en 2 medallones de 3-4 cm",
+            "qty": 300,
+            "unit": "g"
+          },
+          {
+            "name": "AOVE",
+            "qty": 10,
+            "unit": "ml"
+          },
+          {
+            "amount": "al gusto",
+            "name": "Sal en escamas y pimienta negra"
+          }
+        ]
+      },
+      {
+        "group": "Patatas fritas",
+        "items": [
+          {
+            "name": "Patata Monalisa",
+            "note": "en bastones de 1 cm",
+            "qty": 400,
+            "unit": "g"
+          },
+          {
+            "name": "Aceite de girasol",
+            "note": "3 cm de altura en el cazo",
+            "qty": 700,
+            "unit": "ml"
+          },
+          {
+            "amount": "al gusto",
+            "name": "Sal fina"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "text": "Con termómetro, en el centro: 50 °C poco hecho, 55 °C al punto, antes del reposo (sube 3-4 °C). Medallones de menos de 3 cm: 1 min 30 s por cara.",
+        "title": "Punto"
+      },
+      {
+        "text": "Primera fritura de las patatas, luego el solomillo, y la segunda fritura durante el reposo de la carne: todo llega caliente a la mesa.",
+        "title": "Orden"
+      },
+      {
+        "text": "Proyecto Cocina y recetas · comida del martes 15 de diciembre de 2026.",
+        "title": "Origen"
+      }
+    ],
+    "origin": "Proyecto Cocina y recetas · comida del martes 15 de diciembre de 2026",
+    "phases": [
+      {
+        "name": "Preparación",
+        "steps": [
+          {
+            "text": "Saca el solomillo de la nevera 30 minutos antes y sécalo bien con papel: frío y húmedo, se cuece en vez de dorarse.",
+            "timer": 1800
+          },
+          {
+            "text": "Pela las patatas y córtalas en bastones de 1 cm. Lávalas en agua fría hasta que salga clara, para quitar el almidón, y sécalas a conciencia con un paño: mojadas, salpican y no se doran."
+          }
+        ]
+      },
+      {
+        "name": "Patatas",
+        "steps": [
+          {
+            "level": "6",
+            "text": "Cazo con el aceite y las patatas desde templado. Fríelas despacio, moviéndolas un par de veces, hasta que estén tiernas y pálidas: se atraviesan sin resistencia.",
+            "timer": 480
+          },
+          {
+            "level": "8",
+            "text": "Sácalas con la espumadera a un plato. Sube el fuego y espera a que el aceite esté bien caliente: un bastón debe chisporrotear al entrar.",
+            "timer": 120
+          },
+          {
+            "level": "8",
+            "text": "Devuélvelas al aceite, en dos tandas si no caben holgadas, hasta que estén doradas y crujientes. A papel de cocina y sal en el momento. Haz este paso mientras reposa el solomillo.",
+            "timer": 150
+          }
+        ]
+      },
+      {
+        "name": "Solomillo",
+        "steps": [
+          {
+            "level": "8",
+            "text": "Precalienta la De Buyer en seco hasta que una gota de agua ruede por la superficie.",
+            "timer": 150
+          },
+          {
+            "level": "8",
+            "text": "Sala el solomillo, 10 ml de AOVE a la sartén y los medallones separados. No los toques hasta darles la vuelta.",
+            "timer": 120
+          },
+          {
+            "level": "8",
+            "text": "Vuelta y otros 2 minutos para poco hecho (rojo y tibio en el centro); 3 minutos por cara para al punto. Sella los bordes 20 segundos, sujetándolos con unas pinzas.",
+            "timer": 120
+          },
+          {
+            "text": "Reposo en un plato caliente, sin tapar: los jugos se reparten y no se pierden al cortar. Sal en escamas y pimienta al servir, con las patatas recién fritas.",
+            "timer": 180
+          }
+        ]
+      }
+    ],
+    "protein": 35,
+    "servings": 2,
+    "servingsNote": "150 g de solomillo por persona",
+    "shopping": [
+      {
+        "detail": "Del centro de la pieza, de grosor parejo, rojo cereza y sin líquido en la bandeja. Si viene del congelador, a la nevera la noche antes, sobre un plato.",
+        "item": "Solomillo"
+      },
+      {
+        "detail": "Monalisa o Agria, para freír: firme, sin brotes ni zonas verdes. Las patatas nuevas o las de cocer quedan blandas.",
+        "item": "Patata"
+      },
+      {
+        "detail": "Girasol alto oleico u oliva suave. Se cuela y sirve para 2-3 frituras más.",
+        "item": "Aceite"
+      }
+    ],
+    "short": "Solomillo y patatas",
+    "summary": "Medallones de solomillo marcados en sartén de hierro muy caliente y reposados, con patatas fritas en dos temperaturas.",
+    "tags": [
+      "carne",
+      "plancha"
+    ],
+    "time": "40 min",
+    "title": "Solomillo de ternera a la plancha con patatas fritas",
+    "updatedAt": "2026-12-15T06:50:00.000Z"
   },
   "sopa-de-verduras": {
     "equipment": [

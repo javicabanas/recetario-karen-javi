@@ -1648,8 +1648,17 @@
           {
             "items": [
               {
-                "recipe": "pollo-guisado-con-cerveza-y-cebolla",
-                "text": "Pollo guisado con cerveza y cebolla, 3 raciones, con los 933 g de contramuslos frescos (sin piel: dóralos 3 minutos por cara en vez de 8, solo color): con chalotas de la despensa en lugar de cebolla (unos 350 g, en rodajas de 3 mm) y 300 ml de cerveza. 2 para hoy con arroz blanco y 1 táper para Karen el viernes"
+                "leftover": true,
+                "recipe": "sopa-de-verduras",
+                "text": "De primero, para los 3: la sopa de verduras del domingo, la que queda, con fideo (20 g por ración, 3 minutos a nivel 8)"
+              },
+              {
+                "recipe": "pollo-guisado-con-cerveza-y-chalotas",
+                "text": "Para Abril: pollo guisado con cerveza y chalotas, con arroz blanco. Se hacen las 3 raciones: 1 para ella y 2 para la comida del viernes"
+              },
+              {
+                "recipe": "solomillo-de-ternera-con-patatas-fritas",
+                "text": "Javier y Karen: solomillo de ternera a la plancha con patatas fritas"
               }
             ],
             "slot": "Comida"
@@ -1657,14 +1666,13 @@
           {
             "items": [
               {
-                "protein": 32,
-                "text": "Solomillo de ternera a la plancha (300 g, fuera de la nevera 30 minutos antes y bien seco; De Buyer precalentada 2 min 30 s a nivel 8, 2 minutos por cara a nivel 8 para poco hecho o 3 para al punto, sal en escamas y reposo de 3 minutos) con patatas fritas (400 g de patata en bastones, lavados y bien secos; en 500 ml de aceite de girasol, 6 minutos a nivel 6 hasta que estén tiernas y 2-3 minutos a nivel 8 para dorarlas)"
+                "protein": 14,
+                "text": "Calabacín, pimiento verde y cebolleta dulce en tiras, salteados 6-7 minutos a nivel 7 con sal al final, con 2 huevos a la plancha por persona"
               }
             ],
             "slot": "Cena"
           }
-        ],
-        "night": "Bacalao desalado (280 g) del congelador a la nevera, en un colador sobre un plato."
+        ]
       },
       {
         "date": "2026-12-16",
@@ -1672,9 +1680,9 @@
           {
             "items": [
               {
-                "protein": 26,
-                "recipe": "rape-a-la-plancha-con-refrito-de-ajo",
-                "text": "Bacalao desalado del congelador a la plancha con refrito de ajo, patata y guisantes (el método del rape): bien seco, piel abajo 3-4 minutos a nivel 7 sin tocarlo, vuelta 2 minutos; guisantes del congelador"
+                "leftover": true,
+                "recipe": "albondigas-en-salsa",
+                "text": "Solo Karen (Javier come en la oficina): táper de albóndigas; 2-3 minutos de microondas, tapadas, removiendo a la mitad"
               }
             ],
             "slot": "Comida"
@@ -1684,16 +1692,12 @@
               {
                 "recipe": "alcachofas-salteadas-con-huevo-escalfado",
                 "text": "Alcachofas salteadas con huevo escalfado (las 2 de casa + 3 compradas), con lima en lugar de limón"
-              },
-              {
-                "leftover": true,
-                "recipe": "sopa-de-verduras",
-                "text": "Lo que queda de la sopa de verduras"
               }
             ],
             "slot": "Cena"
           }
-        ]
+        ],
+        "night": "Bacalao desalado (280 g) del congelador a la nevera, en un colador sobre un plato, para mañana."
       },
       {
         "date": "2026-12-17",
@@ -1701,9 +1705,9 @@
           {
             "items": [
               {
-                "leftover": true,
-                "recipe": "albondigas-en-salsa",
-                "text": "Solo Karen (Javier come en la oficina): táper de albóndigas; 2-3 minutos de microondas, tapadas, removiendo a la mitad"
+                "protein": 26,
+                "recipe": "rape-a-la-plancha-con-refrito-de-ajo",
+                "text": "Bacalao desalado del congelador a la plancha con refrito de ajo, patata y guisantes (el método del rape): bien seco, piel abajo 3-4 minutos a nivel 7 sin tocarlo, vuelta 2 minutos; guisantes del congelador"
               }
             ],
             "slot": "Comida"
@@ -1727,8 +1731,8 @@
             "items": [
               {
                 "leftover": true,
-                "recipe": "pollo-guisado-con-cerveza-y-cebolla",
-                "text": "Solo Karen (Javier come en la oficina): táper de pollo guisado del martes; 3 minutos de microondas, tapado, con un chorrito de agua"
+                "recipe": "pollo-guisado-con-cerveza-y-chalotas",
+                "text": "Pollo guisado con cerveza y chalotas del martes, las 2 raciones: tapado 10 minutos a nivel 4 con un chorrito de agua, con arroz blanco recién hecho"
               }
             ],
             "slot": "Comida"
@@ -1761,8 +1765,8 @@
         "title": "Horno"
       },
       {
-        "text": "Javier come en la oficina: Karen tiene táper (albóndigas el jueves, pollo guisado el viernes).",
-        "title": "Jueves y viernes"
+        "text": "Javier come en la oficina: Karen tiene el táper de albóndigas. El viernes coméis los dos en casa.",
+        "title": "Miércoles"
       },
       {
         "text": "De casa: calabaza, puerros, zanahorias, calabacín, pimiento verde, cebolleta, setas, lechuga, tomates, pepino, alcachofas, limas, granadas, escalivada y empanadillas. Del congelador: muslos, carne picada de añojo, fumet, gambas, bacalao, solomillo y guisantes. De la despensa: fideo, bonito, ventresca, tomate de lata, maicena.",
@@ -1865,8 +1869,8 @@
       }
     ],
     "start": "2026-12-12",
-    "summary": "Sábado con Ximena y Marcos. Domingo: arroz a banda de gambas para comer y, por la tarde, crema de calabaza, albóndigas y sopa. Jueves y viernes Javier come en la oficina: Karen tiene táper.",
+    "summary": "Sábado con Ximena y Marcos. Domingo: arroz a banda de gambas para comer y, por la tarde, crema de calabaza, albóndigas y sopa. El miércoles Javier come en la oficina: Karen tiene táper.",
     "title": "Semana del 12 al 18 de diciembre",
-    "updatedAt": "2026-12-14T13:55:00.000Z"
+    "updatedAt": "2026-12-15T12:05:00.000Z"
   }
 }
