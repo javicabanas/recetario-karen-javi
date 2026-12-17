@@ -125,13 +125,6 @@
     "servings": 1,
     "text": "Ventresca (lata)"
   },
-  "2026-11-22-carne-picada-de-anojo": {
-    "createdAt": "2026-11-22T11:30:00+01:00",
-    "date": "2026-11-22",
-    "place": "congelador",
-    "servings": 1,
-    "text": "Carne picada de añojo (200 g)"
-  },
   "2026-11-22-carne-picada-de-cerdo-iberico": {
     "createdAt": "2026-11-22T11:30:00+01:00",
     "date": "2026-11-22",
@@ -187,13 +180,6 @@
     "place": "congelador",
     "servings": 2,
     "text": "Bacalao desalado Pairó (280 g)"
-  },
-  "2026-11-30-solomillo-de-cerdo": {
-    "createdAt": "2026-11-30T12:54:00.000Z",
-    "date": "2026-11-30",
-    "place": "congelador",
-    "servings": 1,
-    "text": "Solomillo de ternera (300 g)"
   },
   "2026-12-04-aove": {
     "createdAt": "2026-12-04T22:55:00+01:00",

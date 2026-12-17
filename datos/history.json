@@ -607,5 +607,12 @@
     "recipe": "sopa-de-verduras",
     "slot": "Comida",
     "text": "De primero, para los 3: la sopa de verduras del domingo, la que queda, con fideo (20 g por ración, 3 minutos a nivel 8)"
+  },
+  "2026-12-16-comida-albondigas-en-salsa": {
+    "createdAt": "2026-12-16T18:42:28.226Z",
+    "date": "2026-12-16",
+    "recipe": "albondigas-en-salsa",
+    "slot": "Comida",
+    "text": "Solo Karen (Javier come en la oficina): táper de albóndigas; 2-3 minutos de microondas, tapadas, removiendo a la mitad"
   }
 }

@@ -1666,8 +1666,14 @@
           {
             "items": [
               {
-                "protein": 14,
-                "text": "Calabacín, pimiento verde y cebolleta dulce en tiras, salteados 6-7 minutos a nivel 7 con sal al final, con 2 huevos a la plancha por persona"
+                "leftover": true,
+                "protein": 12,
+                "recipe": "carne-guisada-con-vino-tinto",
+                "text": "Lo que sobró de la carne guisada con vino tinto, recalentada tapada a nivel 3"
+              },
+              {
+                "protein": 8,
+                "text": "Huevo frito (1 por persona) y ensalada"
               }
             ],
             "slot": "Cena"
@@ -1871,6 +1877,6 @@
     "start": "2026-12-12",
     "summary": "Sábado con Ximena y Marcos. Domingo: arroz a banda de gambas para comer y, por la tarde, crema de calabaza, albóndigas y sopa. El miércoles Javier come en la oficina: Karen tiene táper.",
     "title": "Semana del 12 al 18 de diciembre",
-    "updatedAt": "2026-12-15T12:05:00.000Z"
+    "updatedAt": "2026-12-15T17:45:00.000Z"
   }
 }
