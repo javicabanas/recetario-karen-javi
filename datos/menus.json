@@ -1711,9 +1711,12 @@
           {
             "items": [
               {
-                "protein": 26,
-                "recipe": "rape-a-la-plancha-con-refrito-de-ajo",
-                "text": "Bacalao desalado del congelador a la plancha con refrito de ajo, patata y guisantes (el método del rape): bien seco, piel abajo 3-4 minutos a nivel 7 sin tocarlo, vuelta 2 minutos; guisantes del congelador"
+                "recipe": "sopa-de-verduras",
+                "text": "Sopa de verduras, de primero"
+              },
+              {
+                "recipe": "albondigas-en-salsa",
+                "text": "Albóndigas en salsa, de segundo"
               }
             ],
             "slot": "Comida"
@@ -1877,6 +1880,77 @@
     "start": "2026-12-12",
     "summary": "Sábado con Ximena y Marcos. Domingo: arroz a banda de gambas para comer y, por la tarde, crema de calabaza, albóndigas y sopa. El miércoles Javier come en la oficina: Karen tiene táper.",
     "title": "Semana del 12 al 18 de diciembre",
-    "updatedAt": "2026-12-15T17:45:00.000Z"
+    "updatedAt": "2026-12-17T09:17:00.000Z"
+  },
+  "2026-12-19": {
+    "days": [
+      {
+        "date": "2026-12-19",
+        "meals": []
+      },
+      {
+        "date": "2026-12-20",
+        "meals": []
+      },
+      {
+        "date": "2026-12-21",
+        "meals": []
+      },
+      {
+        "date": "2026-12-22",
+        "meals": []
+      },
+      {
+        "date": "2026-12-23",
+        "meals": [],
+        "night": "Crema de arroz con leche hecha, repartida y en la nevera con film a piel, para mañana."
+      },
+      {
+        "date": "2026-12-24",
+        "meals": [
+          {
+            "items": [
+              {
+                "leftover": true,
+                "recipe": "crema-de-arroz-con-leche",
+                "text": "Crema de arroz con leche, de postre (hecha el miércoles; fuera de la nevera 30 minutos antes). La cena la traen los invitados"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "meals": []
+      }
+    ],
+    "end": "2026-12-25",
+    "notes": [
+      {
+        "text": "Jueves 24, cena para 7: Javier, Karen, Marcos y sus padres, Ximena y Abril. La comida la traen ellos; de casa solo sale el postre.",
+        "title": "Nochebuena"
+      }
+    ],
+    "origin": "Proyecto Cocina y recetas · Nochebuena de 2026",
+    "prep": [
+      {
+        "steps": [
+          {
+            "how": "Receta completa, unas 2 horas casi sin separarte del fuego. Reparte en cuencos para la cena y lo que sobre, en tarros para llevar; film a piel y a la nevera.",
+            "recipe": "crema-de-arroz-con-leche",
+            "text": "Hacer la crema de arroz con leche, 10 raciones"
+          }
+        ],
+        "title": "Arroz con leche para Nochebuena",
+        "when": "Miércoles 23 · tarde"
+      }
+    ],
+    "servings": 2,
+    "shopping": [],
+    "start": "2026-12-19",
+    "summary": "Nochebuena en casa, 7 a cenar: la cena la traen los invitados y aquí se hace la crema de arroz con leche, el miércoles 23. El resto de la semana está por planificar.",
+    "title": "Semana del 19 al 25 de diciembre",
+    "updatedAt": "2026-12-17T09:30:00.000Z"
   }
 }

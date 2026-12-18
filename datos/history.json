@@ -608,6 +608,12 @@
     "slot": "Comida",
     "text": "De primero, para los 3: la sopa de verduras del domingo, la que queda, con fideo (20 g por ración, 3 minutos a nivel 8)"
   },
+  "2026-12-16-cena-jamon-serrano-con-pan-con-tomate-y-queso-de-tetilla": {
+    "createdAt": "2026-12-17T09:17:00.000Z",
+    "date": "2026-12-16",
+    "slot": "Cena",
+    "text": "Jamón serrano con pan con tomate y queso de tetilla"
+  },
   "2026-12-16-comida-albondigas-en-salsa": {
     "createdAt": "2026-12-16T18:42:28.226Z",
     "date": "2026-12-16",

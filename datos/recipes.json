@@ -3002,9 +3002,8 @@
   },
   "crema-de-arroz-con-leche": {
     "equipment": [
-      "Cocotte Le Creuset",
-      "Cazo",
-      "Soplete o gratinador",
+      "Olla ancha de 5 L o cocotte Le Creuset",
+      "Cazo grande",
       "Inducción"
     ],
     "ingredients": [
@@ -3014,39 +3013,39 @@
           {
             "name": "Arroz redondo",
             "note": "no bomba",
-            "qty": 120,
+            "qty": 240,
             "unit": "g"
           },
           {
             "name": "Agua",
-            "qty": 400,
+            "qty": 800,
             "unit": "ml"
           },
           {
             "name": "Leche entera fresca",
-            "qty": 1.2,
+            "qty": 2.4,
             "unit": "L"
           },
           {
             "name": "Mantequilla sin sal",
             "note": "en dados",
-            "qty": 50,
+            "qty": 100,
             "unit": "g"
           },
           {
             "name": "Azúcar",
-            "qty": 150,
+            "qty": 300,
             "unit": "g"
           },
           {
             "name": "Canela en rama",
-            "qty": 2,
+            "qty": 3,
             "unit": "ud"
           },
           {
             "name": "Vainilla",
             "note": "opcional",
-            "qty": 0.5,
+            "qty": 1,
             "unit": "vaina"
           },
           {
@@ -3059,44 +3058,52 @@
         "group": "Al servir",
         "items": [
           {
-            "name": "Azúcar para quemar",
-            "qty": 60,
-            "unit": "g"
+            "amount": "al gusto",
+            "name": "Canela molida",
+            "note": "opcional"
           }
         ]
       }
     ],
     "notes": [
       {
-        "text": "Gratinador del horno al máximo, cuencos lo más cerca posible, 2-3 minutos vigilando. Si no, canela molida.",
-        "title": "Sin soplete"
+        "text": "Se hace la víspera: una noche de nevera la deja más cremosa y con el sabor asentado. Se saca 30 minutos antes de servir, para que no esté helada.",
+        "title": "El día antes"
       },
       {
-        "text": "Cambia 200 ml de leche por nata de 35 %.",
+        "text": "Opcional, justo antes de servir: una capa fina de azúcar (unos 15 g por cuenco) quemada con soplete, y 1 minuto para que cristalice. Sin soplete, gratinador del horno al máximo, 2-3 minutos vigilando. No aguanta: no se hace en lo que se vaya a llevar.",
+        "title": "Con costra de azúcar quemado"
+      },
+      {
+        "text": "Cambia 400 ml de leche por nata de 35 %.",
         "title": "Más untuoso"
       },
       {
-        "text": "La versión cedida por el restaurante no lleva nata y escurre el agua del arroz; la casera de Directo al Paladar añade nata y más azúcar. Aquí: sin nata, sin escurrir el agua (se pierde almidón) y con 150 g de azúcar, porque la costra quemada ya endulza.",
+        "text": "Para 10 con ración de casa (unos 200 g): pensada para 7 comensales y que sobre para llevar. La versión anterior, para 4, usaba 1,2 L de leche y 120 g de arroz, con raciones más grandes.",
+        "title": "Raciones"
+      },
+      {
+        "text": "La versión cedida por el restaurante no lleva nata y escurre el agua del arroz; la casera de Directo al Paladar añade nata y más azúcar. Aquí: sin nata, sin escurrir el agua (se pierde almidón), azúcar contenido y sin la costra quemada.",
         "title": "Cambios respecto a las fuentes"
       },
       {
-        "text": "3 días en nevera, sin la costra. No se congela.",
+        "text": "3 días en nevera, tapada. No se congela.",
         "title": "Conservación"
       }
     ],
-    "origin": "Proyecto Cocina y recetas · comida del 14 de noviembre de 2026. Fuentes: receta cedida por Casa Gerardo (Explore Parts Unknown) y Directo al Paladar, adaptada a casa",
+    "origin": "Proyecto Cocina y recetas · comida del 14 de noviembre de 2026; ajustada a 10 raciones y sin costra para la Nochebuena de 2026. Fuentes: receta cedida por Casa Gerardo (Explore Parts Unknown) y Directo al Paladar, adaptada a casa",
     "phases": [
       {
         "name": "Pasta de arroz",
         "steps": [
           {
             "level": "7",
-            "text": "Arroz, agua, canela y vainilla en un cazo. Lleva a hervor."
+            "text": "Arroz, agua, canela y vainilla en un cazo grande (2 L o más). Lleva a hervor."
           },
           {
             "level": "4",
-            "text": "Cuece **15-18 minutos** removiendo, hasta que el grano se abra y quede casi una pasta. Si se seca antes, añade un chorro de agua caliente.",
-            "timer": 1020
+            "text": "Cuece **18-20 minutos** removiendo, hasta que el grano se abra y quede casi una pasta. Si se seca antes, añade un chorro de agua caliente.",
+            "timer": 1140
           }
         ]
       },
@@ -3105,8 +3112,8 @@
         "steps": [
           {
             "level": "6",
-            "text": "Mientras, calienta la leche en la cocotte hasta que esté a punto de hervir. No la dejes sola: se sube.",
-            "timer": 480
+            "text": "Mientras, calienta la leche en la olla ancha hasta que esté a punto de hervir. No la dejes sola: se sube.",
+            "timer": 840
           },
           {
             "level": "5",
@@ -3114,16 +3121,16 @@
           },
           {
             "level": "4",
-            "text": "Cuece **50-60 minutos**. Remueve con cuchara de madera cada 2-3 minutos rascando el fondo; los últimos 15 minutos, sin parar. Está cuando la crema nape la cuchara (la cubra sin escurrir).",
-            "timer": 3300
+            "text": "Cuece **65-75 minutos**. Remueve con cuchara de madera cada 2-3 minutos rascando el fondo; los últimos 15 minutos, sin parar. Está cuando la crema nape la cuchara (la cubra sin escurrir). Déjala un punto más suelta de lo que la quieres: en la nevera espesa.",
+            "timer": 4200
           },
           {
             "level": "3",
             "text": "Añade la mantequilla en dados, poco a poco, removiendo hasta que se integre.",
-            "timer": 180
+            "timer": 240
           },
           {
-            "text": "Fuera del fuego, añade la sal y el azúcar en lluvia sin dejar de remover. El azúcar va al final: si entra antes, el arroz no se deshace y se agarra más."
+            "text": "Fuera del fuego, añade la sal y el azúcar en lluvia sin dejar de remover. El azúcar va al final: si entra antes, el arroz no se deshace y se agarra más. Prueba: sin costra admite hasta 40 g más de azúcar."
           },
           {
             "level": "3",
@@ -3133,33 +3140,33 @@
         ]
       },
       {
-        "name": "Frío y costra",
+        "name": "Frío y servicio",
         "steps": [
           {
-            "text": "Retira canela y vainilla, reparte en platos hondos o cuencos bajos (capa de 2-3 cm) y deja templar 30 minutos.",
+            "text": "Retira canela y vainilla. Reparte en cuencos pequeños (o en una fuente para servir en la mesa) y lo que vaya a sobrar, directamente en tarros o táperes para llevar. Deja templar 30 minutos.",
             "timer": 1800
           },
           {
             "text": "Tapa con film a piel (tocando la superficie, para que no haga costra) y a la nevera hasta el día siguiente."
           },
           {
-            "text": "Justo antes de servir: sácalo 30 minutos antes, espolvorea una capa fina de azúcar y quémala con soplete. Deja 1 minuto para que cristalice.",
-            "timer": 60
+            "text": "El día de servir: sácalo de la nevera 30 minutos antes. Si apetece, canela molida por encima en el momento.",
+            "timer": 1800
           }
         ]
       }
     ],
-    "protein": 12,
-    "scaleWarning": "Con más de 2 L de leche, alarga la cocción 15-20 minutos y usa la olla más ancha.",
-    "servings": 4,
-    "servingsNote": "cuencos bajos, capa de 2-3 cm",
+    "protein": 10,
+    "scaleWarning": "Con 2,4 L de leche hace falta una olla de 5 L: si la cocotte se queda justa, usa la olla más ancha. Con menos de 2 L de leche, la cocción en leche baja a 50-60 minutos.",
+    "servings": 10,
+    "servingsNote": "cuencos pequeños, unos 200 g; se hace el día antes",
     "shopping": [
       {
         "detail": "Redondo normal, no bomba: tiene que deshacerse y soltar almidón.",
         "item": "Arroz"
       },
       {
-        "detail": "Entera y fresca (de nevera, pasteurizada), no UHT ni semidesnatada.",
+        "detail": "Entera y fresca (de nevera, pasteurizada), no UHT ni semidesnatada. Mira la fecha: que aguante al menos 4 días más.",
         "item": "Leche"
       },
       {
@@ -3172,16 +3179,16 @@
       }
     ],
     "short": "Arroz con leche",
-    "summary": "Arroz con leche asturiano muy cremoso: el arroz se deshace primero en agua, cuece una hora en leche, se liga con mantequilla y se sirve con costra de azúcar quemado. Se hace la víspera.",
+    "summary": "Arroz con leche asturiano muy cremoso: el arroz se deshace primero en agua, cuece más de una hora en leche y se liga con mantequilla. Se hace el día antes y se sirve sin costra, con canela molida si apetece.",
     "tags": [
       "postre",
       "asturiana",
       "arroz",
       "invitados"
     ],
-    "time": "1 h 30 min + frío",
+    "time": "2 h + frío",
     "title": "Crema de arroz con leche al estilo Casa Gerardo",
-    "updatedAt": "2026-11-13T07:55:00+01:00"
+    "updatedAt": "2026-12-17T10:30:00+01:00"
   },
   "crema-de-calabacin-y-puerro": {
     "equipment": [
