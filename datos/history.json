@@ -499,7 +499,7 @@
     "date": "2026-12-10",
     "recipe": "lentejas-de-la-tia-ameli",
     "slot": "Comida",
-    "text": "Solo Javier: lentejas sobrantes, con el chorizo cocido aparte hoy"
+    "text": "Solo Javi: lentejas sobrantes, con el chorizo cocido aparte hoy"
   },
   "2026-12-10-comida-solo-karen-empanadillas-de-la-madre-de-marcos-recalentadas-e": {
     "createdAt": "2026-12-10T16:57:23.753Z",
@@ -532,7 +532,7 @@
     "date": "2026-12-12",
     "recipe": "carne-guisada-con-vino-tinto",
     "slot": "Comida",
-    "text": "Para 3 (Javier, Karen y Ximena): carne guisada con vino tinto ya hecha; recalentar en cazuela tapada a nivel 3, 10-15 minutos, removiendo de vez en cuando"
+    "text": "Para 3 (Javi, Karen y Ximena): carne guisada con vino tinto ya hecha; recalentar en cazuela tapada a nivel 3, 10-15 minutos, removiendo de vez en cuando"
   },
   "2026-12-12-comida-entremes-para-todos-la-escalivada-de-la-nevera-con-un-hilo-d": {
     "createdAt": "2026-12-13T08:31:45.321Z",
@@ -599,7 +599,7 @@
     "date": "2026-12-15",
     "recipe": "solomillo-de-ternera-con-patatas-fritas",
     "slot": "Comida",
-    "text": "Javier y Karen: solomillo de ternera a la plancha con patatas fritas"
+    "text": "Javi y Karen: solomillo de ternera a la plancha con patatas fritas"
   },
   "2026-12-15-comida-sopa-de-verduras": {
     "createdAt": "2026-12-15T17:14:46.794Z",
@@ -619,6 +619,40 @@
     "date": "2026-12-16",
     "recipe": "albondigas-en-salsa",
     "slot": "Comida",
-    "text": "Solo Karen (Javier come en la oficina): táper de albóndigas; 2-3 minutos de microondas, tapadas, removiendo a la mitad"
+    "text": "Solo Karen (Javi come en la oficina): táper de albóndigas; 2-3 minutos de microondas, tapadas, removiendo a la mitad"
+  },
+  "2026-12-17-cena-jamon-serrano-con-queso-y-pan-solo-javi-karen-ceno-fuera": {
+    "createdAt": "2026-12-18T09:40:00.000Z",
+    "date": "2026-12-17",
+    "slot": "Cena",
+    "text": "Jamón serrano con queso y pan (solo Javi; Karen cenó fuera)"
+  },
+  "2026-12-17-comida-albondigas-en-salsa": {
+    "createdAt": "2026-12-18T09:41:36.723Z",
+    "date": "2026-12-17",
+    "recipe": "albondigas-en-salsa",
+    "slot": "Comida",
+    "text": "Albóndigas en salsa, de segundo"
+  },
+  "2026-12-17-comida-sopa-de-verduras": {
+    "createdAt": "2026-12-18T09:41:34.124Z",
+    "date": "2026-12-17",
+    "recipe": "sopa-de-verduras",
+    "slot": "Comida",
+    "text": "Sopa de verduras, de primero"
+  },
+  "2026-12-18-comida-crema-de-calabaza-y-puerro": {
+    "createdAt": "2026-12-18T17:34:02.141Z",
+    "date": "2026-12-18",
+    "recipe": "crema-de-calabaza-y-puerro",
+    "slot": "Comida",
+    "text": "De primero: crema de calabaza y puerro del domingo, del congelador; 4-5 minutos a nivel 5 removiendo"
+  },
+  "2026-12-18-comida-pollo-guisado-con-cerveza-y-chalotas": {
+    "createdAt": "2026-12-18T17:35:00.000Z",
+    "date": "2026-12-18",
+    "recipe": "pollo-guisado-con-cerveza-y-chalotas",
+    "slot": "Comida",
+    "text": "Pollo guisado con cerveza y chalotas, lo que quedaba del martes"
   }
 }

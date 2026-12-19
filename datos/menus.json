@@ -1563,7 +1563,7 @@
               {
                 "leftover": true,
                 "recipe": "carne-guisada-con-vino-tinto",
-                "text": "Para 3 (Javier, Karen y Ximena): carne guisada con vino tinto ya hecha; recalentar en cazuela tapada a nivel 3, 10-15 minutos, removiendo de vez en cuando"
+                "text": "Para 3 (Javi, Karen y Ximena): carne guisada con vino tinto ya hecha; recalentar en cazuela tapada a nivel 3, 10-15 minutos, removiendo de vez en cuando"
               },
               {
                 "recipe": "salmon-a-la-plancha-con-lima",
@@ -1658,7 +1658,7 @@
               },
               {
                 "recipe": "solomillo-de-ternera-con-patatas-fritas",
-                "text": "Javier y Karen: solomillo de ternera a la plancha con patatas fritas"
+                "text": "Javi y Karen: solomillo de ternera a la plancha con patatas fritas"
               }
             ],
             "slot": "Comida"
@@ -1688,7 +1688,7 @@
               {
                 "leftover": true,
                 "recipe": "albondigas-en-salsa",
-                "text": "Solo Karen (Javier come en la oficina): táper de albóndigas; 2-3 minutos de microondas, tapadas, removiendo a la mitad"
+                "text": "Solo Karen (Javi come en la oficina): táper de albóndigas; 2-3 minutos de microondas, tapadas, removiendo a la mitad"
               }
             ],
             "slot": "Comida"
@@ -1696,8 +1696,8 @@
           {
             "items": [
               {
-                "recipe": "alcachofas-salteadas-con-huevo-escalfado",
-                "text": "Alcachofas salteadas con huevo escalfado (las 2 de casa + 3 compradas), con lima en lugar de limón"
+                "protein": 22,
+                "text": "Jamón serrano con pan con tomate y queso de tetilla"
               }
             ],
             "slot": "Cena"
@@ -1724,8 +1724,8 @@
           {
             "items": [
               {
-                "protein": 20,
-                "text": "Ensalada de lechuga y tomate con bonito en aceite, huevo duro (1 por persona) y granada"
+                "protein": 18,
+                "text": "Jamón serrano con queso y pan (solo Javi; Karen cenó fuera)"
               }
             ],
             "slot": "Cena"
@@ -1740,6 +1740,11 @@
             "items": [
               {
                 "leftover": true,
+                "recipe": "crema-de-calabaza-y-puerro",
+                "text": "De primero: crema de calabaza y puerro del domingo, del congelador; 4-5 minutos a nivel 5 removiendo"
+              },
+              {
+                "leftover": true,
                 "recipe": "pollo-guisado-con-cerveza-y-chalotas",
                 "text": "Pollo guisado con cerveza y chalotas del martes, las 2 raciones: tapado 10 minutos a nivel 4 con un chorrito de agua, con arroz blanco recién hecho"
               }
@@ -1750,12 +1755,7 @@
             "items": [
               {
                 "protein": 13,
-                "text": "Tortilla francesa (2 huevos por persona); si quedan gambas en la bolsa, a la plancha con ajo y perejil (1-2 minutos a nivel 8)"
-              },
-              {
-                "leftover": true,
-                "recipe": "crema-de-calabaza-y-puerro",
-                "text": "Crema de calabaza y puerro del domingo, del congelador"
+                "text": "Solo Javi (Karen cena fuera): tortilla francesa de 2 huevos; si quedan gambas en la bolsa, un puñado a la plancha con ajo y perejil (1-2 minutos a nivel 8)"
               }
             ],
             "slot": "Cena"
@@ -1774,7 +1774,7 @@
         "title": "Horno"
       },
       {
-        "text": "Javier come en la oficina: Karen tiene el táper de albóndigas. El viernes coméis los dos en casa.",
+        "text": "Javi come en la oficina: Karen tiene el táper de albóndigas. El viernes coméis los dos en casa.",
         "title": "Miércoles"
       },
       {
@@ -1878,36 +1878,173 @@
       }
     ],
     "start": "2026-12-12",
-    "summary": "Sábado con Ximena y Marcos. Domingo: arroz a banda de gambas para comer y, por la tarde, crema de calabaza, albóndigas y sopa. El miércoles Javier come en la oficina: Karen tiene táper.",
+    "summary": "Sábado con Ximena y Marcos. Domingo: arroz a banda de gambas para comer y, por la tarde, crema de calabaza, albóndigas y sopa. El miércoles Javi come en la oficina: Karen tiene táper.",
     "title": "Semana del 12 al 18 de diciembre",
-    "updatedAt": "2026-12-17T09:17:00.000Z"
+    "updatedAt": "2026-12-18T12:03:00.000Z"
   },
   "2026-12-19": {
     "days": [
       {
         "date": "2026-12-19",
-        "meals": []
+        "errand": "Compra en El Corte Inglés por la mañana: el rape y su cabeza hacen falta hoy.",
+        "meals": [
+          {
+            "items": [
+              {
+                "protein": 30,
+                "text": "Para 4, con Mary Nelly y Yaco: pluma ibérica a la plancha con patatas al horno y ensalada de lechuga, tomate, pepino y granada"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
+                "protein": 25,
+                "text": "Tosta de aguacate con ventresca y la bolsa de ensalada (caduca el 22)"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ]
       },
       {
         "date": "2026-12-20",
-        "meals": []
+        "meals": [
+          {
+            "items": [
+              {
+                "protein": 38,
+                "recipe": "arroz-caldoso-de-rape-y-alcachofas",
+                "text": "Arroz caldoso de rape y alcachofas, con las 4 alcachofas de la nevera y arroz de Calasparra"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
+                "protein": 18,
+                "recipe": "crema-de-calabacin-y-puerro",
+                "text": "Crema de calabacín y puerro con huevo duro y un poco de queso"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ],
+        "night": "Bacalao, jamoncitos y muslos de pollo, del congelador a la nevera."
       },
       {
         "date": "2026-12-21",
-        "meals": []
+        "meals": [
+          {
+            "items": [
+              {
+                "protein": 40,
+                "recipe": "potaje-de-garbanzos-espinacas-y-bacalao",
+                "text": "Potaje de garbanzos, espinacas y bacalao"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
+                "protein": 20,
+                "text": "Revuelto de patata, huevo y guisantes, con los guisantes congelados (Simone Ortega n.º 243, pendiente de adaptar con la foto)"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ],
+        "night": "Deshuesar el pollo y dejarlo en la marinada del pollo a la coreana."
       },
       {
         "date": "2026-12-22",
-        "meals": []
+        "errand": "Comprar o recoger la lubina y las doradas hoy o mañana.",
+        "meals": [
+          {
+            "items": [
+              {
+                "protein": 40,
+                "recipe": "pollo-a-la-coreana",
+                "text": "Pollo a la coreana con arroz, con los jamoncitos y los muslos deshuesados"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
+                "leftover": true,
+                "protein": 4,
+                "recipe": "crema-de-calabacin-y-puerro",
+                "text": "Crema de calabacín y puerro del domingo"
+              },
+              {
+                "protein": 14,
+                "text": "Anillas de calamar rebozadas del congelador"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ]
       },
       {
         "date": "2026-12-23",
-        "meals": [],
+        "meals": [
+          {
+            "items": [
+              {
+                "leftover": true,
+                "protein": 4,
+                "recipe": "crema-de-calabacin-y-puerro",
+                "text": "De primero, crema de calabacín y puerro del domingo"
+              },
+              {
+                "protein": 40,
+                "recipe": "ensalada-de-garbanzos-con-bonito-y-huevo",
+                "text": "Ensalada de garbanzos con bonito y huevo"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
+                "leftover": true,
+                "protein": 13,
+                "recipe": "pollo-a-la-coreana",
+                "text": "La ración que sobra del pollo a la coreana, a medias"
+              },
+              {
+                "protein": 12,
+                "text": "Verdura salteada (calabacín, pimiento verde, cebolleta) con huevo a la plancha"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ],
         "night": "Crema de arroz con leche hecha, repartida y en la nevera con film a piel, para mañana."
       },
       {
         "date": "2026-12-24",
         "meals": [
+          {
+            "items": [
+              {
+                "protein": 30,
+                "recipe": "lubina-en-papillote",
+                "text": "Lubina en papillote"
+              },
+              {
+                "protein": 10,
+                "recipe": "ensalada-de-tomate-con-arzua",
+                "text": "Ensalada de tomate con Arzúa"
+              }
+            ],
+            "slot": "Comida"
+          },
           {
             "items": [
               {
@@ -1922,18 +2059,87 @@
       },
       {
         "date": "2026-12-25",
-        "meals": []
+        "meals": [
+          {
+            "items": [
+              {
+                "protein": 42,
+                "recipe": "dorada-al-horno-con-panadera",
+                "text": "Comida de Navidad: dorada al horno con panadera"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
+                "leftover": true,
+                "text": "Lo que sobre de la cena de Nochebuena"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ]
       }
     ],
     "end": "2026-12-25",
     "notes": [
       {
-        "text": "Jueves 24, cena para 7: Javier, Karen, Marcos y sus padres, Ximena y Abril. La comida la traen ellos; de casa solo sale el postre.",
+        "text": "Jueves 24, cena para 7: Javi, Karen, Marcos y sus padres, Ximena y Abril. Los padres de Marcos traen ensaladilla de pulpo y canapés; Abril, Marcos y Ximena, empanada de atún, escalivada y ensaladilla rusa de atún. De casa salen el postre y los embutidos y turrones de la cesta de Navidad.",
         "title": "Nochebuena"
+      },
+      {
+        "text": "Los dos en casa toda la semana: Javi no va a la oficina hasta después de Reyes. Sábado 19, comida para 4.",
+        "title": "Comensales"
+      },
+      {
+        "text": "El arroz caldoso del domingo va con el arroz de Calasparra (bomba) de la despensa. Para la crema de arroz con leche, arroz redondo corriente, que suelta más almidón.",
+        "title": "Arroces"
+      },
+      {
+        "text": "Quedan 2 piezas; a Karen no le gusta, así que no entra en el menú.",
+        "title": "Salmón del congelador"
       }
     ],
-    "origin": "Proyecto Cocina y recetas · Nochebuena de 2026",
+    "origin": "Proyecto Cocina y recetas · ronda semanal del 18 de diciembre de 2026",
     "prep": [
+      {
+        "steps": [
+          {
+            "how": "Fase «Caldo (víspera)» de la receta. Colado y a la nevera.",
+            "recipe": "arroz-caldoso-de-rape-y-alcachofas",
+            "text": "Hacer el caldo de rape con la cabeza"
+          }
+        ],
+        "title": "Caldo de rape",
+        "when": "Sábado 19 · tarde"
+      },
+      {
+        "steps": [
+          {
+            "how": "Receta multiplicada por 1,5: 900 g de calabacín, 3 puerros, 1 cebolleta grande, 225 g de patata, 45 ml de AOVE y 600 ml de agua. Dos raciones para la cena de hoy; el resto, a la nevera en dos recipientes (martes y miércoles).",
+            "recipe": "crema-de-calabacin-y-puerro",
+            "text": "Crema de calabacín y puerro, 6 raciones"
+          },
+          {
+            "how": "10 minutos desde que hierve el agua, a nivel 6. Dos para la crema de hoy y dos para la ensalada de garbanzos del miércoles.",
+            "text": "Cocer 4 huevos"
+          }
+        ],
+        "title": "Crema para tres días y huevos duros",
+        "when": "Domingo 20 · tarde"
+      },
+      {
+        "steps": [
+          {
+            "how": "Fase de marinada de la receta. Tapado y a la nevera hasta el martes.",
+            "recipe": "pollo-a-la-coreana",
+            "text": "Deshuesar los jamoncitos y los muslos y marinarlos"
+          }
+        ],
+        "title": "Marinar el pollo",
+        "when": "Lunes 21 · noche"
+      },
       {
         "steps": [
           {
@@ -1947,10 +2153,21 @@
       }
     ],
     "servings": 2,
-    "shopping": [],
+    "shopping": [
+      {
+        "what": "Pescado: cola de rape limpia (300 g) y cabeza de rape (1). Verdura: espinacas (600 g), puerros (4), calabacín (3, unos 850 g), cebolletas (4), pepinos (2), tomate de ensalada (750 g), tomate de pera (1), pera conferencia (1), jengibre (15 g). Además: garbanzo cocido (1 tarro de 400 g), pimiento asado (1 lata pequeña), queso Arzúa-Ulloa (80 g), leche entera fresca (2,4 L), huevos (1 docena) y arroz redondo (500 g).",
+        "when": "Sábado 19 por la mañana",
+        "where": "El Corte Inglés"
+      },
+      {
+        "what": "Lomos de lubina (2 de 150 g) y doradas limpias (2 de 350 a 400 g). Mejor encargarlas.",
+        "when": "Martes 22 o miércoles 23",
+        "where": "El Corte Inglés, pescadería"
+      }
+    ],
     "start": "2026-12-19",
-    "summary": "Nochebuena en casa, 7 a cenar: la cena la traen los invitados y aquí se hace la crema de arroz con leche, el miércoles 23. El resto de la semana está por planificar.",
+    "summary": "Semana de Navidad para dos, con pescado, verdura y guisos: arroz caldoso de rape el domingo, potaje de bacalao el lunes, pollo a la coreana el martes, lubina el jueves y dorada al horno el día 25. Sábado 19, comida para 4; Nochebuena en casa, 7 a cenar, con la cena que traen los invitados y la crema de arroz con leche del miércoles 23.",
     "title": "Semana del 19 al 25 de diciembre",
-    "updatedAt": "2026-12-17T09:30:00.000Z"
+    "updatedAt": "2026-12-18T17:55:00.000Z"
   }
 }

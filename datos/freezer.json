@@ -188,13 +188,6 @@
     "servings": 1,
     "text": "AOVE"
   },
-  "2026-12-04-gamba-roja-pelada": {
-    "createdAt": "2026-12-04T23:00:00+01:00",
-    "date": "2026-12-04",
-    "place": "congelador",
-    "servings": 1,
-    "text": "Gamba roja del Índico pelada Pescanova (bolsa)"
-  },
   "2026-12-04-garbanzo-cocido": {
     "createdAt": "2026-12-04T22:55:00+01:00",
     "date": "2026-12-04",
@@ -292,6 +285,55 @@
     "place": "despensa",
     "servings": 1,
     "text": "Ñoras secas (tarro)"
+  },
+  "2026-12-18-aove-arbequina-nos": {
+    "createdAt": "2026-12-18T17:45:00.000Z",
+    "date": "2026-12-18",
+    "place": "despensa",
+    "servings": 1,
+    "text": "AOVE arbequina NOS (botella, de la cesta de Navidad)"
+  },
+  "2026-12-18-arroz-de-calasparra": {
+    "createdAt": "2026-12-18T17:50:00.000Z",
+    "date": "2026-12-18",
+    "place": "despensa",
+    "servings": 1,
+    "text": "Arroz de Calasparra (casi 1 kg)"
+  },
+  "2026-12-18-embutidos-cesta": {
+    "createdAt": "2026-12-18T17:45:00.000Z",
+    "date": "2026-12-18",
+    "place": "despensa",
+    "servings": 1,
+    "text": "Paleta ibérica loncheada (100 g), chorizo y salchichón (cesta de Navidad; para la cena del 24)"
+  },
+  "2026-12-18-frutos-secos-y-crema-de-queso": {
+    "createdAt": "2026-12-18T17:45:00.000Z",
+    "date": "2026-12-18",
+    "place": "despensa",
+    "servings": 1,
+    "text": "Frutos secos (bolsa) y crema de queso (tarro pequeño), de la cesta de Navidad"
+  },
+  "2026-12-18-turrones-y-dulces-cesta": {
+    "createdAt": "2026-12-18T17:45:00.000Z",
+    "date": "2026-12-18",
+    "place": "despensa",
+    "servings": 1,
+    "text": "Turrones (2), barquillos y bombones (cesta de Navidad; turrones para la cena del 24)"
+  },
+  "2026-12-18-vino-blanco-gessami": {
+    "createdAt": "2026-12-18T17:45:00.000Z",
+    "date": "2026-12-18",
+    "place": "despensa",
+    "servings": 1,
+    "text": "Vino blanco Gessamí (1 botella, cesta de Navidad)"
+  },
+  "2026-12-18-vino-tinto-marques-de-riscal-xr": {
+    "createdAt": "2026-12-18T17:45:00.000Z",
+    "date": "2026-12-18",
+    "place": "despensa",
+    "servings": 1,
+    "text": "Vino tinto Marqués de Riscal XR Reserva (1 botella, cesta de Navidad)"
   },
   "mwzjewul-mvsze3": {
     "createdAt": "2026-11-27T22:12:49.485Z",
