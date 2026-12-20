@@ -7469,6 +7469,105 @@
     "title": "Panqué de plátano macho de Carol",
     "updatedAt": "2026-11-13T13:07:00Z"
   },
+  "patatas-panaderas": {
+    "equipment": [
+      "Horno",
+      "Bandeja de horno"
+    ],
+    "ingredients": [
+      {
+        "group": "Panadera",
+        "items": [
+          {
+            "name": "Patata Monalisa",
+            "note": "en rodajas de 3-4 mm",
+            "qty": 1000,
+            "unit": "g"
+          },
+          {
+            "name": "Cebolla",
+            "note": "2 medianas, en juliana fina",
+            "qty": 300,
+            "unit": "g"
+          },
+          {
+            "name": "AOVE",
+            "qty": 80,
+            "unit": "ml"
+          },
+          {
+            "name": "Agua",
+            "qty": 120,
+            "unit": "ml"
+          },
+          {
+            "amount": "al gusto",
+            "name": "Sal y pimienta"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "text": "Bosch HBA574ES3. Con aire caliente 3D, 180 °C; a 200 °C con ventilador la cebolla se quema antes de que la patata esté tierna. Con calor superior e inferior, 200 °C y los mismos tiempos.",
+        "title": "Horno"
+      },
+      {
+        "text": "Es la panadera de la «Dorada al horno con panadera». Con pescado entero, el pescado se pone encima cuando a la patata le quedan 15-18 minutos; con carne a la plancha, como la pluma ibérica, la carne se termina encima los últimos 5 minutos.",
+        "title": "Con qué va"
+      },
+      {
+        "text": "Proyecto Cocina y recetas · separada de la receta de la dorada el 19 de diciembre de 2026, a petición de Javi.",
+        "title": "Origen"
+      }
+    ],
+    "origin": "Proyecto Cocina y recetas · separada de la dorada al horno con panadera, 19 de diciembre de 2026",
+    "phases": [
+      {
+        "name": "Panadera",
+        "steps": [
+          {
+            "text": "Precalienta el horno a **180 °C** con **aire caliente 3D** (el símbolo del ventilador), bandeja a media altura (nivel 3).",
+            "timer": 600
+          },
+          {
+            "text": "Patata en rodajas de 3-4 mm y cebolla en juliana. Mezcla en la bandeja con 80 ml de AOVE, 120 ml de agua, sal y pimienta. Extiende en una capa de no más de 2 cm."
+          },
+          {
+            "text": "Al horno **20 minutos**.",
+            "timer": 1200
+          },
+          {
+            "text": "Remueve con cuidado, de abajo arriba, y **15-20 minutos** más, hasta que la patata esté tierna y dorada por los bordes.",
+            "timer": 1050
+          }
+        ]
+      }
+    ],
+    "protein": 5,
+    "scaleWarning": "Con más de 1 kg de patata, usa dos bandejas: en capa gruesa se cuece en vez de dorarse.",
+    "servings": 4,
+    "servingsNote": "250 g de patata por persona, de guarnición",
+    "shopping": [
+      {
+        "detail": "Monalisa o Kennebec: aguantan en rodajas sin deshacerse. Firmes, sin brotes ni zonas verdes.",
+        "item": "Patata"
+      },
+      {
+        "detail": "Firme, de piel seca y crujiente, sin brotes.",
+        "item": "Cebolla"
+      }
+    ],
+    "short": "Patatas panaderas",
+    "summary": "Patata en rodajas finas con cebolla, aceite y un poco de agua, asada al horno hasta quedar tierna y dorada por los bordes. Guarnición para carnes y pescados.",
+    "tags": [
+      "base",
+      "verdura"
+    ],
+    "time": "50 min",
+    "title": "Patatas panaderas",
+    "updatedAt": "2026-12-19T12:45:00.000Z"
+  },
   "pechuga-a-la-plancha-con-ajos-fritos": {
     "equipment": [
       "Sartén De Buyer 28 cm",
@@ -7744,6 +7843,160 @@
     "time": "10 min",
     "title": "Piñada",
     "updatedAt": "2026-11-12T19:10:00+01:00"
+  },
+  "pluma-iberica-con-patatas-al-horno": {
+    "equipment": [
+      "Sartén De Buyer de 28 cm",
+      "Inducción",
+      "Horno"
+    ],
+    "ingredients": [
+      {
+        "group": "Pluma",
+        "items": [
+          {
+            "name": "Pluma ibérica",
+            "note": "fuera de la nevera 30 minutos antes",
+            "qty": 550,
+            "unit": "g"
+          },
+          {
+            "amount": "al gusto",
+            "name": "Sal en escamas"
+          },
+          {
+            "amount": "al gusto",
+            "name": "Pimienta negra"
+          }
+        ]
+      },
+      {
+        "group": "Ensalada",
+        "items": [
+          {
+            "name": "Lechuga",
+            "qty": 1,
+            "unit": "ud"
+          },
+          {
+            "name": "Tomate",
+            "qty": 300,
+            "unit": "g"
+          },
+          {
+            "name": "Pepino",
+            "qty": 1,
+            "unit": "ud"
+          },
+          {
+            "name": "Granada",
+            "note": "desgranada",
+            "qty": 1,
+            "unit": "ud"
+          },
+          {
+            "name": "AOVE",
+            "qty": 40,
+            "unit": "ml"
+          },
+          {
+            "name": "Vinagre de Jerez",
+            "qty": 10,
+            "unit": "ml"
+          },
+          {
+            "amount": "al gusto",
+            "name": "Sal"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "text": "La pluma ibérica se come rosada: muy hecha se seca y pierde la gracia. Si alguien la quiere más hecha, deja sus lonchas 1 minuto más en la bandeja caliente.",
+        "title": "Punto"
+      },
+      {
+        "text": "Va con la receta «Patatas panaderas» del recetario. Sin horno, termina la pluma en la sartén: 1 minuto más por cara a nivel 6.",
+        "title": "Guarnición"
+      },
+      {
+        "text": "Proyecto Cocina y recetas · comida del sábado 19 de diciembre de 2026, para 4 con Mary Nelly y Yaco.",
+        "title": "Origen"
+      }
+    ],
+    "origin": "Proyecto Cocina y recetas · comida del sábado 19 de diciembre de 2026",
+    "phases": [
+      {
+        "name": "Antes de empezar",
+        "steps": [
+          {
+            "text": "Saca la pluma de la nevera 30 minutos antes y ten en el horno las patatas de la receta «Patatas panaderas». La pluma se empieza cuando a las patatas les quedan 10 minutos."
+          }
+        ]
+      },
+      {
+        "name": "Ensalada",
+        "steps": [
+          {
+            "text": "Mientras se hacen las patatas, lava y trocea la lechuga, corta el tomate y el pepino y desgrana la granada. Aliña con el AOVE, el vinagre y sal justo antes de servir."
+          }
+        ]
+      },
+      {
+        "name": "Pluma",
+        "steps": [
+          {
+            "level": "8",
+            "text": "Cuando a las patatas les queden 10 minutos, seca la pluma con papel y sálala. Precalienta la De Buyer en seco hasta que una gota de agua ruede por la superficie. No hace falta aceite: la pluma suelta su grasa.",
+            "timer": 150
+          },
+          {
+            "level": "8",
+            "text": "Marca la pluma por la primera cara sin moverla, hasta que tenga costra dorada.",
+            "timer": 150
+          },
+          {
+            "level": "8",
+            "text": "Dale la vuelta y marca la otra cara.",
+            "timer": 120
+          },
+          {
+            "text": "Pásala a la bandeja, encima de las patatas, y termínala en el horno **4-5 minutos** a 180 °C. Queda rosada en el centro; con termómetro, 60-62 °C.",
+            "timer": 270
+          },
+          {
+            "text": "Sácala a una tabla y déjala reposar; las patatas pueden esperar en el horno apagado con la puerta entreabierta.",
+            "timer": 300
+          },
+          {
+            "text": "Córtala en lonchas de 1 cm en diagonal, a contrafibra, y sírvela con sal en escamas, pimienta, las patatas y la ensalada."
+          }
+        ]
+      }
+    ],
+    "protein": 25,
+    "servings": 4,
+    "servingsNote": "unos 140 g de pluma en crudo por persona",
+    "shopping": [
+      {
+        "detail": "De cebo de campo o de bellota, con la grasa infiltrada bien repartida y color rojo intenso. Piezas enteras de 250-300 g, mejor que fileteada.",
+        "item": "Pluma ibérica"
+      },
+      {
+        "detail": "Pesada para su tamaño y de piel tersa. Si no hay, unas nueces.",
+        "item": "Granada"
+      }
+    ],
+    "short": "Pluma ibérica",
+    "summary": "Pluma ibérica marcada en la sartén y terminada 5 minutos en el horno encima de las patatas panaderas, con ensalada de lechuga, tomate, pepino y granada.",
+    "tags": [
+      "carne",
+      "invitados"
+    ],
+    "time": "25 min",
+    "title": "Pluma ibérica a la plancha",
+    "updatedAt": "2026-12-19T12:45:00.000Z"
   },
   "pollo-a-la-coreana": {
     "equipment": [

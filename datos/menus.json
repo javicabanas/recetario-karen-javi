@@ -1891,8 +1891,14 @@
           {
             "items": [
               {
-                "protein": 30,
-                "text": "Para 4, con Mary Nelly y Yaco: pluma ibérica a la plancha con patatas al horno y ensalada de lechuga, tomate, pepino y granada"
+                "protein": 25,
+                "recipe": "pluma-iberica-con-patatas-al-horno",
+                "text": "Para 4, con Mary Nelly y Yaco: pluma ibérica a la plancha, con ensalada de lechuga, tomate, pepino y granada"
+              },
+              {
+                "protein": 5,
+                "recipe": "patatas-panaderas",
+                "text": "De guarnición, para 4"
               }
             ],
             "slot": "Comida"
@@ -1914,9 +1920,7 @@
           {
             "items": [
               {
-                "protein": 38,
-                "recipe": "arroz-caldoso-de-rape-y-alcachofas",
-                "text": "Arroz caldoso de rape y alcachofas, con las 4 alcachofas de la nevera y arroz de Calasparra"
+                "text": "Fuera de casa: actividad del GID (cagatió)"
               }
             ],
             "slot": "Comida"
@@ -1924,9 +1928,9 @@
           {
             "items": [
               {
-                "protein": 18,
-                "recipe": "crema-de-calabacin-y-puerro",
-                "text": "Crema de calabacín y puerro con huevo duro y un poco de queso"
+                "protein": 38,
+                "recipe": "arroz-caldoso-de-rape-y-alcachofas",
+                "text": "Arroz caldoso de rape y alcachofas, con las 4 alcachofas de la nevera y arroz de Calasparra"
               }
             ],
             "slot": "Cena"
@@ -1949,6 +1953,11 @@
           },
           {
             "items": [
+              {
+                "protein": 4,
+                "recipe": "crema-de-calabacin-y-puerro",
+                "text": "De primero, crema de calabacín y puerro, hecha esta tarde"
+              },
               {
                 "protein": 20,
                 "text": "Revuelto de patata, huevo y guisantes, con los guisantes congelados (Simone Ortega n.º 243, pendiente de adaptar con la foto)"
@@ -2106,7 +2115,7 @@
       {
         "steps": [
           {
-            "how": "Fase «Caldo (víspera)» de la receta. Colado y a la nevera.",
+            "how": "Fase «Caldo (víspera)» de la receta. Colado y a la nevera; el arroz se hace el domingo para cenar.",
             "recipe": "arroz-caldoso-de-rape-y-alcachofas",
             "text": "Hacer el caldo de rape con la cabeza"
           }
@@ -2122,12 +2131,12 @@
             "text": "Crema de calabacín y puerro, 6 raciones"
           },
           {
-            "how": "10 minutos desde que hierve el agua, a nivel 6. Dos para la crema de hoy y dos para la ensalada de garbanzos del miércoles.",
+            "how": "10 minutos desde que hierve el agua, a nivel 6. Dos para la crema y dos para la ensalada de garbanzos del miércoles.",
             "text": "Cocer 4 huevos"
           }
         ],
         "title": "Crema para tres días y huevos duros",
-        "when": "Domingo 20 · tarde"
+        "when": "Lunes 21 · tarde"
       },
       {
         "steps": [
@@ -2166,8 +2175,8 @@
       }
     ],
     "start": "2026-12-19",
-    "summary": "Semana de Navidad para dos, con pescado, verdura y guisos: arroz caldoso de rape el domingo, potaje de bacalao el lunes, pollo a la coreana el martes, lubina el jueves y dorada al horno el día 25. Sábado 19, comida para 4; Nochebuena en casa, 7 a cenar, con la cena que traen los invitados y la crema de arroz con leche del miércoles 23.",
+    "summary": "Semana de Navidad para dos, con pescado, verdura y guisos: arroz caldoso de rape el domingo para cenar (la comida es fuera), potaje de bacalao el lunes, pollo a la coreana el martes, lubina el jueves y dorada al horno el día 25. Sábado 19, comida para 4, pluma ibérica con patatas panaderas; Nochebuena en casa, 7 a cenar, con la cena que traen los invitados y la crema de arroz con leche del miércoles 23.",
     "title": "Semana del 19 al 25 de diciembre",
-    "updatedAt": "2026-12-18T17:55:00.000Z"
+    "updatedAt": "2026-12-19T12:47:00.000Z"
   }
 }

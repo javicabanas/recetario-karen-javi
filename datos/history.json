@@ -654,5 +654,19 @@
     "recipe": "pollo-guisado-con-cerveza-y-chalotas",
     "slot": "Comida",
     "text": "Pollo guisado con cerveza y chalotas, lo que quedaba del martes"
+  },
+  "2026-12-19-comida-patatas-panaderas": {
+    "createdAt": "2026-12-19T18:44:03.357Z",
+    "date": "2026-12-19",
+    "recipe": "patatas-panaderas",
+    "slot": "Comida",
+    "text": "De guarnición, para 4"
+  },
+  "2026-12-19-comida-pluma-iberica-con-patatas-al-horno": {
+    "createdAt": "2026-12-19T18:43:55.284Z",
+    "date": "2026-12-19",
+    "recipe": "pluma-iberica-con-patatas-al-horno",
+    "slot": "Comida",
+    "text": "Para 4, con Mary Nelly y Yaco: pluma ibérica a la plancha, con ensalada de lechuga, tomate, pepino y granada"
   }
 }
