@@ -668,5 +668,18 @@
     "recipe": "pluma-iberica-con-patatas-al-horno",
     "slot": "Comida",
     "text": "Para 4, con Mary Nelly y Yaco: pluma ibérica a la plancha, con ensalada de lechuga, tomate, pepino y granada"
+  },
+  "2026-12-20-cena-arroz-caldoso-de-rape-y-alcachofas": {
+    "createdAt": "2026-12-20T20:35:44.717Z",
+    "date": "2026-12-20",
+    "recipe": "arroz-caldoso-de-rape-y-alcachofas",
+    "slot": "Cena",
+    "text": "Arroz caldoso de rape y alcachofas, con las 4 alcachofas de la nevera y arroz de Calasparra"
+  },
+  "2026-12-20-comida-fuera-de-casa-actividad-del-gid-cagatio": {
+    "createdAt": "2026-12-20T17:58:16.209Z",
+    "date": "2026-12-20",
+    "slot": "Comida",
+    "text": "Fuera de casa: actividad del GID (cagatió)"
   }
 }
