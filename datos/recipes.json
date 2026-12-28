@@ -3258,6 +3258,10 @@
     ],
     "notes": [
       {
+        "text": "1,2 kg de calabacín (2 grandes, con piel; si el centro está esponjoso o con pepitas duras, quítaselo), 3 puerros, 2 cebolletas grandes, 300 g de patata, 60 ml de AOVE y 600 ml de agua; como mucho 800 ml, sin pasar de la mitad de la altura de las verduras. Puerro y cebolleta, 8-10 minutos a nivel 5; calabacín y patata, 5 minutos a nivel 5; hervor, 15 minutos a nivel 4, igual que siempre. Los temporizadores de los pasos son los de 4 raciones. La olla de 4 L va bastante llena: si no cabe, añade el calabacín en dos tandas, que baja enseguida.",
+        "title": "Doble cantidad (8 raciones)"
+      },
+      {
         "text": "Acompáñala de proteína: huevo duro picado por encima, tortilla o una tabla de jamón y queso.",
         "title": "Cena completa"
       },
@@ -3317,6 +3321,7 @@
       }
     ],
     "protein": 4,
+    "scaleWarning": "Para 8 raciones cambian el agua y dos tiempos: mira la nota «Doble cantidad (8 raciones)».",
     "servings": 4,
     "servingsNote": "unos 300 ml por ración",
     "shopping": [
@@ -3338,7 +3343,7 @@
     ],
     "time": "35 min",
     "title": "Crema de calabacín y puerro",
-    "updatedAt": "2026-11-13T19:55:00+01:00"
+    "updatedAt": "2026-12-27T11:36:00.000Z"
   },
   "crema-de-calabaza-y-puerro": {
     "equipment": [

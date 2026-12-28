@@ -2178,5 +2178,61 @@
     "summary": "Semana de Navidad para dos, con pescado, verdura y guisos: arroz caldoso de rape el domingo para cenar (la comida es fuera), potaje de bacalao el lunes, pollo a la coreana el martes, lubina el jueves y dorada al horno el día 25. Sábado 19, comida para 4, pluma ibérica con patatas panaderas; Nochebuena en casa, 7 a cenar, con la cena que traen los invitados y la crema de arroz con leche del miércoles 23.",
     "title": "Semana del 19 al 25 de diciembre",
     "updatedAt": "2026-12-19T12:47:00.000Z"
+  },
+  "2026-12-26": {
+    "days": [
+      {
+        "date": "2026-12-26",
+        "meals": []
+      },
+      {
+        "date": "2026-12-27",
+        "meals": [
+          {
+            "items": [
+              {
+                "recipe": "crema-de-calabacin-y-puerro",
+                "text": "De primero, crema de calabacín y puerro. Hoy, doble cantidad (8 raciones) con los 2 calabacines: cantidades y tiempos en la nota «Doble cantidad» de la receta. Lo que sobre, al congelador"
+              },
+              {
+                "protein": 25,
+                "text": "De segundo, pastel de carne, regalo de Vito"
+              }
+            ],
+            "slot": "Comida"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-28",
+        "meals": []
+      },
+      {
+        "date": "2026-12-29",
+        "meals": []
+      },
+      {
+        "date": "2026-12-30",
+        "meals": []
+      },
+      {
+        "date": "2026-12-31",
+        "meals": []
+      },
+      {
+        "date": "2027-01-01",
+        "meals": []
+      }
+    ],
+    "end": "2027-01-01",
+    "notes": [],
+    "origin": "Proyecto Cocina y recetas · comida del 27 de diciembre de 2026",
+    "prep": [],
+    "servings": 2,
+    "shopping": [],
+    "start": "2026-12-26",
+    "summary": "Domingo 27: crema de calabacín y puerro, y pastel de carne de Vito.",
+    "title": "Semana del 26 de diciembre al 1 de enero",
+    "updatedAt": "2026-12-27T11:36:00.000Z"
   }
 }

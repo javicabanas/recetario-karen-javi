@@ -47,6 +47,10 @@ Crema ligera de calabacín con su piel, puerro, cebolleta y una patata para dar 
 
 ## Notas
 
+**Doble cantidad (8 raciones)**
+
+1,2 kg de calabacín (2 grandes, con piel; si el centro está esponjoso o con pepitas duras, quítaselo), 3 puerros, 2 cebolletas grandes, 300 g de patata, 60 ml de AOVE y 600 ml de agua; como mucho 800 ml, sin pasar de la mitad de la altura de las verduras. Puerro y cebolleta, 8-10 minutos a nivel 5; calabacín y patata, 5 minutos a nivel 5; hervor, 15 minutos a nivel 4, igual que siempre. Los temporizadores de los pasos son los de 4 raciones. La olla de 4 L va bastante llena: si no cabe, añade el calabacín en dos tandas, que baja enseguida.
+
 **Cena completa**
 
 Acompáñala de proteína: huevo duro picado por encima, tortilla o una tabla de jamón y queso.
@@ -58,5 +62,9 @@ Acompáñala de proteína: huevo duro picado por encima, tortilla o una tabla de
 **Si queda clara**
 
 Destapada a nivel 5-6, 5-10 minutos, removiendo, hasta que nape la cuchara.
+
+**Al cambiar raciones**
+
+Para 8 raciones cambian el agua y dos tiempos: mira la nota «Doble cantidad (8 raciones)».
 
 _Origen: Proyecto Cocina y recetas · menú del 14 al 20 de noviembre de 2026._
