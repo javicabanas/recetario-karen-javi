@@ -2213,11 +2213,36 @@
       },
       {
         "date": "2026-12-30",
-        "meals": []
+        "errand": "Compra de Nochevieja: queso de raclette, chistorra, verduras y lo que falte para los huevos y el arroz con leche",
+        "meals": [],
+        "night": "Arroz con leche a la nevera, con film tocando la superficie"
       },
       {
         "date": "2026-12-31",
-        "meals": []
+        "meals": [
+          {
+            "items": [
+              {
+                "recipe": "huevos-rellenos-de-bonito",
+                "text": "De entrante, huevos rellenos, para 5"
+              },
+              {
+                "protein": 45,
+                "text": "Raclette con patatas, verduras y chistorra (la chistorra, aparte: Marcos no come carne)"
+              },
+              {
+                "protein": 2,
+                "text": "Ensalada de manzana, la traen hecha"
+              },
+              {
+                "leftover": true,
+                "recipe": "crema-de-arroz-con-leche",
+                "text": "De postre, arroz con leche hecho el miércoles (5 raciones)"
+              }
+            ],
+            "slot": "Cena"
+          }
+        ]
       },
       {
         "date": "2027-01-01",
@@ -2227,12 +2252,65 @@
     "end": "2027-01-01",
     "notes": [],
     "origin": "Proyecto Cocina y recetas · comida del 27 de diciembre de 2026",
-    "prep": [],
+    "prep": [
+      {
+        "steps": [
+          {
+            "how": "Pon la receta en 5 raciones: 120 g de arroz, 400 ml de agua, 1,2 L de leche, 50 g de mantequilla y 150 g de azúcar. Cabe en la cocotte de 24 cm. La cocción en leche (nivel 4) baja a 50-60 minutos: guíate por la cuchara napada.",
+            "recipe": "crema-de-arroz-con-leche",
+            "text": "Hacer el arroz con leche para 5"
+          }
+        ],
+        "title": "Arroz con leche",
+        "when": "Miércoles 30 · tarde"
+      },
+      {
+        "steps": [
+          {
+            "how": "Todos los pasos menos rallar la yema, que va al servir.",
+            "recipe": "huevos-rellenos-de-bonito",
+            "text": "Hacer los huevos rellenos"
+          },
+          {
+            "how": "1,2 kg de kennebec medianas (unos 150 g cada una), enteras y con piel, en agua fría con 10 g de sal por litro. Nivel 9 hasta que hierva y nivel 5 durante 25-30 minutos, hasta que el cuchillo entre con una ligera resistencia: si se pasan, se rompen al cortarlas. Escurre, deja templar unos 30 minutos, pela y corta en rodajas de 1 cm. Úntalas con un poco de aceite. En la mesa se doran en la plancha de la raclette; o, antes de cenar, en sartén a nivel 7, 3-4 minutos por lado.",
+            "text": "Cocer y cortar las patatas kennebec"
+          },
+          {
+            "how": "En ramilletes pequeños, 2 minutos en agua hirviendo con sal (nivel 9). A agua con hielo y a secar bien sobre un paño: mojado no se dora en la raclette.",
+            "text": "Escaldar el brócoli"
+          },
+          {
+            "how": "Champiñones en láminas de 5 mm, pimientos en tiras de 1 cm, calabacín en rodajas de 5 mm y cherry por la mitad. Todo seco y en cuencos, a la nevera.",
+            "text": "Cortar las verduras"
+          },
+          {
+            "how": "Queso sin corteza en lonchas de 4-5 mm, si no viene cortado. Chistorra en trozos de 3 cm, en un plato aparte y con sus propias pinzas.",
+            "text": "Preparar el queso y la chistorra"
+          }
+        ],
+        "title": "Dejar lista la cena",
+        "when": "Jueves 31 · 17:00"
+      },
+      {
+        "steps": [
+          {
+            "how": "Sartén sin aceite, nivel 6, 6-8 minutos dándole vueltas, hasta que esté hecha por dentro. Escurre la grasa. En la raclette solo se mantiene caliente, en un lado, lejos de lo de Marcos.",
+            "text": "Hacer la chistorra"
+          },
+          {
+            "how": "30 minutos antes del postre, cuando la raclette vaya terminando.",
+            "text": "Sacar el arroz con leche de la nevera"
+          }
+        ],
+        "title": "Justo antes de cenar",
+        "when": "Jueves 31 · 21:00"
+      }
+    ],
     "servings": 2,
     "shopping": [],
     "start": "2026-12-26",
-    "summary": "Domingo 27: crema de calabacín y puerro, y pastel de carne de Vito.",
+    "summary": "Domingo 27: crema de calabacín y puerro, y pastel de carne de Vito. Jueves 31: Nochevieja para 5, con raclette.",
     "title": "Semana del 26 de diciembre al 1 de enero",
-    "updatedAt": "2026-12-27T11:36:00.000Z"
+    "updatedAt": "2026-12-30T17:16:00+01:00"
   }
 }

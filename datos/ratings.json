@@ -44,6 +44,11 @@
     "karen": 5,
     "updatedAt": "2026-11-15T15:10:57.388Z"
   },
+  "crema-de-arroz-con-leche": {
+    "javier": 5,
+    "karen": 5,
+    "updatedAt": "2026-12-30T20:08:17.126Z"
+  },
   "crema-de-calabacin-y-puerro": {
     "javier": 4,
     "karen": 5,
@@ -83,6 +88,11 @@
     "javier": 5,
     "karen": 5,
     "updatedAt": "2026-12-10T20:10:00+01:00"
+  },
+  "huevos-rellenos-de-bonito": {
+    "javier": 5,
+    "karen": 5,
+    "updatedAt": "2026-12-30T20:08:10.258Z"
   },
   "judias-blancas-con-sepia": {
     "javier": 5,

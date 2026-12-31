@@ -5204,6 +5204,148 @@
     "title": "Hojaldras tlaxcaltecas (pan de muerto)",
     "updatedAt": "2026-11-13T13:07:00Z"
   },
+  "huevos-rellenos-de-bonito": {
+    "equipment": [
+      "Cazo grande",
+      "Inducción",
+      "Rallador fino"
+    ],
+    "ingredients": [
+      {
+        "group": "Huevos",
+        "items": [
+          {
+            "name": "Huevos L",
+            "qty": 8,
+            "unit": "ud"
+          }
+        ]
+      },
+      {
+        "group": "Relleno",
+        "items": [
+          {
+            "name": "Bonito en aceite de oliva",
+            "note": "peso escurrido",
+            "qty": 110,
+            "unit": "g"
+          },
+          {
+            "name": "Mayonesa",
+            "qty": 80,
+            "unit": "g"
+          },
+          {
+            "name": "Pimientos del piquillo",
+            "note": "2 para el relleno y 1 para decorar",
+            "qty": 3,
+            "unit": "ud"
+          },
+          {
+            "name": "Vinagre de Jerez",
+            "qty": 1,
+            "unit": "cdta"
+          },
+          {
+            "amount": "al gusto",
+            "name": "Sal y pimienta negra"
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "text": "Se rellenan la misma tarde. Los huevos cocidos y sin pelar aguantan en la nevera desde el día anterior. La yema se ralla al final para que no se reseque.",
+        "title": "Adelantar"
+      },
+      {
+        "text": "En la nevera, tapados, hasta el día siguiente. No los dejes más de 2 horas fuera. No se congelan.",
+        "title": "Conservación"
+      },
+      {
+        "text": "Sin bonito: gambas cocidas y picadas, en la misma cantidad. Sin piquillo: pimiento rojo asado de tarro.",
+        "title": "Alternativas"
+      }
+    ],
+    "origin": "Proyecto Cocina y recetas · Nochevieja de 2026",
+    "phases": [
+      {
+        "name": "Cocer los huevos",
+        "steps": [
+          {
+            "level": "9",
+            "text": "Lleva a ebullición agua que cubra los huevos un dedo."
+          },
+          {
+            "level": "7",
+            "text": "Baja los huevos con una cuchara y cuécelos **10 minutos** con hervor suave. Remueve con cuidado los 2 primeros minutos para que la yema quede centrada.",
+            "timer": 600
+          },
+          {
+            "text": "Pásalos a agua con hielo 10 minutos. Pélalos bajo el grifo, empezando por la parte ancha.",
+            "timer": 600
+          }
+        ]
+      },
+      {
+        "name": "Rellenar",
+        "steps": [
+          {
+            "text": "Corta los huevos por la mitad a lo largo y saca las yemas. Reserva 2 yemas enteras para rallar."
+          },
+          {
+            "text": "Aplasta las otras 6 yemas con un tenedor. Mezcla con el bonito bien escurrido y desmigado, 2 piquillos secos y picados finos, la mayonesa y el vinagre. Prueba antes de salar: el bonito ya lleva sal."
+          },
+          {
+            "text": "Rellena las mitades con dos cucharillas, formando un montoncito."
+          }
+        ]
+      },
+      {
+        "name": "Terminar",
+        "steps": [
+          {
+            "text": "Pon encima una tira del piquillo restante. Tapa sin aplastar y a la nevera al menos 1 hora.",
+            "timer": 3600
+          },
+          {
+            "text": "Justo antes de servir, ralla por encima las 2 yemas reservadas. Sácalos de la nevera al sentaros a la mesa."
+          }
+        ]
+      }
+    ],
+    "protein": 16,
+    "servings": 5,
+    "servingsNote": "16 mitades, unas 3 por persona, como entrante",
+    "shopping": [
+      {
+        "detail": "Camperos (código que empieza por 0 o 1). Mejor con una semana desde la puesta que recién puestos: se pelan mejor.",
+        "item": "Huevos"
+      },
+      {
+        "detail": "Bonito del norte en aceite de oliva, en tarro o lata. Ventresca o atún claro también valen.",
+        "item": "Bonito"
+      },
+      {
+        "detail": "Enteros, asados y pelados a mano, mejor con D.O. Piquillo de Lodosa.",
+        "item": "Pimientos del piquillo"
+      },
+      {
+        "detail": "De bote: al ser pasteurizada aguanta mejor en una cena larga que la casera con huevo crudo.",
+        "item": "Mayonesa"
+      }
+    ],
+    "short": "Huevos rellenos",
+    "summary": "Huevos duros rellenos de su yema con bonito, mayonesa y piquillo, con yema rallada por encima. Entrante frío que se deja hecho por la tarde.",
+    "tags": [
+      "huevo",
+      "pescado",
+      "invitados"
+    ],
+    "time": "40 min",
+    "title": "Huevos rellenos de bonito",
+    "updatedAt": "2026-12-30T09:20:00+01:00"
+  },
   "judias-blancas-con-sepia": {
     "equipment": [
       "Cocotte Le Creuset",
