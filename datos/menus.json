@@ -2223,6 +2223,15 @@
           {
             "items": [
               {
+                "recipe": "lubina-al-horno-con-patatas-panaderas",
+                "text": "Lubina al horno con patatas panaderas"
+              }
+            ],
+            "slot": "Comida"
+          },
+          {
+            "items": [
+              {
                 "recipe": "huevos-rellenos-de-bonito",
                 "text": "De entrante, huevos rellenos, para 5"
               },
@@ -2309,8 +2318,8 @@
     "servings": 2,
     "shopping": [],
     "start": "2026-12-26",
-    "summary": "Domingo 27: crema de calabacín y puerro, y pastel de carne de Vito. Jueves 31: Nochevieja para 5, con raclette.",
+    "summary": "Domingo 27: crema de calabacín y puerro, y pastel de carne de Vito. Jueves 31: lubina al horno para comer y Nochevieja para 5, con raclette.",
     "title": "Semana del 26 de diciembre al 1 de enero",
-    "updatedAt": "2026-12-30T17:16:00+01:00"
+    "updatedAt": "2026-12-31T12:45:00+01:00"
   }
 }
